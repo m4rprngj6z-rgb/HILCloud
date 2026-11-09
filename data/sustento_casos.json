@@ -1,6 +1,6 @@
 {
  "_fuente": "Redacción de Claude para el sustento de valor 2027 (Tony, 9 nov 2026), a partir de data/kpis_negocio.json (Notion, KPIs de Negocio por SD) y data/casos_estrella.json. Las horas por mes se calculan con los datos citados en cada 'calculo'. Lo marcado como inferencia lo valida el Champion.",
- "dj_horas": "390 a 430",
+ "dj_horas": "410 a 445",
  "ENN": {
   "frase": "ENN revisa cada expediente en 5.5 minutos en lugar de 48 (KPI 1, 88.5% menos tiempo) y pasó de 7 a 2 abogados externos REPSE (KPI 2). Sin Harvey, las 126 revisiones al mes del Validador de Expedientes regresan a trabajo manual.",
   "horas": "~89", "calculo": "42.5 minutos menos por expediente (KPI 1: 48 a 5.5) por 126 ejecuciones del Validador en el mes. Inferencia: cada ejecución es un expediente.",
@@ -10,9 +10,9 @@
   "falta": ["Monto anual de los 5 abogados externos que ya no se contratan.", "Confirmar que cada ejecución del Validador corresponde a un expediente.", "Costo por hora del equipo, para convertir las horas en pesos."]
  },
  "CN": {
-  "frase": "CN redujo 77% el tiempo de revisión de sus carpetas regulatorias de los arts. 326 y 328 de la CUB, con ahorro económico ya reportado, y cumple sus dos KPIs de Wave. Sin Harvey, ese proceso y las 135 ejecuciones de workflow que corre al mes regresan a trabajo manual.",
-  "horas": "~27", "calculo": "Caso Estrella de carpetas: de 34.5 a 7.8 horas al mes (tiempos de Leslie Espinoza, 22 oct 2026).",
-  "h1": "~27 horas al mes solo en carpetas regulatorias; oficios en 7.79 días contra 20 de partida (KPI 3).",
+  "frase": "CN redujo 81% el tiempo de revisión de sus carpetas regulatorias de los arts. 326 y 328 de la CUB, con ahorro económico ya reportado, y cumple sus dos KPIs de Wave. Sin Harvey, ese proceso y las 135 ejecuciones de workflow que corre al mes regresan a trabajo manual.",
+  "horas": "~44", "calculo": "Caso Estrella de carpetas: de 54.5 a 10.3 horas al mes, minutos por revisión con al menos 2 revisiones por carpeta o requerimiento (Leslie Espinoza, 22 oct 2026).",
+  "h1": "~44 horas al mes solo en carpetas regulatorias; oficios en 7.79 días contra 20 de partida (KPI 3).",
   "h2": "Ahorro económico reportado por el caso de carpetas. Falta el monto.",
   "h3": "Respuestas a la CNBV dentro de plazo y carpetas con trazabilidad.",
   "falta": ["Monto del ahorro económico del caso de carpetas (Leslie Espinoza).", "Costo por hora del equipo o del despacho que se sustituye.", "Un segundo caso con tiempo antes y después."]

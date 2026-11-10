@@ -1,73 +1,78 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1200px;background:#fff;font-family:Inter,'Liberation Sans',Arial,sans-serif;color:#1A1F2E;padding:56px 64px 44px}
-.top{display:flex;justify-content:space-between;font-size:15px;color:#6B7385;border-bottom:3px solid #1F3864;padding-bottom:12px}
-h1{font-size:40px;line-height:1.2;color:#1F3864;margin:28px 0 30px;font-weight:700;max-width:1000px}
-.row{display:grid;grid-template-columns:210px 1fr;gap:28px;padding:22px 0;border-top:1px solid #D9DEE7}
-.lab{font-size:17px;font-weight:700;color:#1F3864;padding-top:4px}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.n b.w{font-size:28px;white-space:normal}
-.n b{display:block;font-size:34px;line-height:1.1;color:#1A1F2E;white-space:nowrap}
-.n span{display:block;font-size:15px;color:#5B6478;margin-top:6px;line-height:1.35}
-.n.g b{color:#2E7D4F}
-.n.r b{color:#9B2C2C}
-.sub{margin-top:18px}
-.prop{background:#F2F5FA;margin:0 -64px;padding:22px 64px}
-.prop .n b{color:#1F3864}
-.note{font-size:15px;color:#3A4152;margin-top:14px}
-.pie{margin-top:18px;border-top:1px solid #D9DEE7;padding-top:12px;font-size:12.5px;color:#8A92A3;line-height:1.5}
+body{width:1200px;background:#fff;font-family:Inter,'Liberation Sans',Arial,sans-serif;color:#1A1F2E}
+.hero{background:#14284B;color:#fff;padding:52px 64px 56px}
+.k{font-size:15px;color:#8FA6CC;letter-spacing:.5px}
+h1{font-size:44px;line-height:1.15;margin-top:18px;font-weight:700;max-width:980px}
+.cmp{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:center;margin-top:44px}
+.bar{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:18px;margin:14px 0}
+.bar .l{font-size:18px;color:#C9D6EA;text-align:right}
+.bar .t{height:62px;border-radius:6px;display:flex;align-items:center;padding:0 18px;font-size:30px;font-weight:700;white-space:nowrap}
+.h .t{width:12.3%;background:#3FBF7F;color:#0E2A1C;min-width:150px}
+.d .t{width:100%;background:#43597F;color:#fff}
+.cap{font-size:15px;color:#8FA6CC;margin:6px 0 0 168px}
+.x b{display:block;font-size:110px;line-height:.9;color:#3FBF7F;font-weight:800}
+.x span{display:block;font-size:20px;color:#DCE5F3;margin-top:10px;line-height:1.3}
+.wrap{padding:0 64px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:34px 0;border-bottom:1px solid #DDE2EA}
+.n b{display:block;font-size:46px;line-height:1.05;color:#14284B;font-weight:800;white-space:nowrap}
+.n span{display:block;font-size:16px;color:#4A5366;margin-top:8px;line-height:1.4}
+.n.g b{color:#1F8A55}
+.lab{font-size:14px;font-weight:700;color:#1F8A55;letter-spacing:1px;text-transform:uppercase;padding-top:30px}
+.risk{background:#8E2424;color:#fff;margin-top:34px;padding:34px 64px;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:32px}
+.risk b{display:block;font-size:52px;line-height:1;font-weight:800}
+.risk .w b{font-size:28px;line-height:1.15}
+.risk span{display:block;font-size:16px;color:#F6D9D9;margin-top:10px;line-height:1.4}
+.lic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:28px 0}
+.lic b{font-size:30px;color:#14284B;font-weight:800}
+.lic span{font-size:15px;color:#4A5366;margin-left:8px}
+.pie{border-top:1px solid #DDE2EA;padding:12px 0 32px;font-size:12.5px;color:#8A92A3;line-height:1.5}
 </style></head><body>
-<div class="top"><span>Dirección Jurídica · Harvey · Revisión de gasto 2027</span><span>Noviembre 2026</span></div>
-<h1>No podemos bajar al 60% sin perder el valor que hoy genera Harvey. Proponemos ceder 10 licencias y comprometer 2 recursos externos.</h1>
-
-<div class="row prop">
- <div class="lab">Propuesta</div>
- <div><div class="nums">
-  <div class="n"><b>10 de 60</b><span>licencias pagadas que cedemos</span></div>
-  <div class="n"><b>USD 36,000</b><span>al año (cerca de $629,000), el 17% del gasto</span></div>
-  <div class="n"><b>2 recursos</b><span>externos que comprometemos para mantener el resto</span></div>
- </div><div class="note">Dejaríamos de prestar licencias a otras áreas: primero va Jurídico.</div></div>
+<div class="hero">
+ <div class="k">Dirección Jurídica · Harvey · Revisión de gasto 2027</div>
+ <h1>No podemos bajar al 60% sin perder el valor que hoy genera Harvey.</h1>
+ <div class="cmp">
+  <div>
+   <div class="bar h"><div class="l">Con Harvey</div><div class="t">$740</div></div>
+   <div class="bar d"><div class="l">Con despacho</div><div class="t">$6,035</div></div>
+   <div class="cap">Costo por cada hora de trabajo jurídico</div>
+  </div>
+  <div class="x"><b>8x</b><span>más barato que un despacho por cada hora que libera</span></div>
+ </div>
 </div>
 
-<div class="row">
+<div class="wrap">
  <div class="lab">Ahorros operativos</div>
- <div><div class="nums">
+ <div class="row">
   <div class="n"><b>~5,000 h</b><span>liberadas al año en las seis subdirecciones</span></div>
-  <div class="n"><b>$740</b><span>cuesta cada hora liberada; un despacho cobra $6,035</span></div>
   <div class="n"><b>98%</b><span>del equipo usa Harvey cada semana</span></div>
- </div><div class="nums sub">
+  <div class="n"><b>$3.8 M</b><span>cuesta la licencia anual: menos que 4 carpetas regulatorias con despacho</span></div>
+ </div>
+ <div class="row">
   <div class="n g"><b>48 → 5.5 min</b><span>revisión de un expediente</span></div>
   <div class="n g"><b>3 días → min</b><span>atención de un hit en listas de control</span></div>
   <div class="n g"><b>195 → 28 h</b><span>reportería laboral al mes</span></div>
- </div></div>
-</div>
-
-<div class="row">
- <div class="lab">Ahorro por asunto resuelto</div>
- <div><div class="nums">
+ </div>
+ <div class="lab">Ahorro por asunto resuelto, a tarifa de despacho</div>
+ <div class="row" style="border-bottom:none">
   <div class="n g"><b>$1,000,000</b><span>cotizó un despacho solo por la primera fase de una carpeta 326/328 de la CUB; el equipo las resuelve con Harvey en la mitad del tiempo</span></div>
-  <div class="n"><b>$3.8 M</b><span>cuesta la licencia anual: menos que 4 carpetas con despacho</span></div>
-  <div class="n g"><b>$4,300</b><span>por requerimiento de autoridad o expediente revisado; $2,800 por hit en listas de control, a tarifa de despacho</span></div>
- </div></div>
+  <div class="n g"><b>$4,300</b><span>por requerimiento de autoridad y por expediente revisado</span></div>
+  <div class="n g"><b>$2,800</b><span>por hit en listas de control</span></div>
+ </div>
 </div>
 
-<div class="row">
- <div class="lab">Qué pasa al 60%</div>
- <div><div class="nums">
-  <div class="n r"><b>36 para 67</b><span>licencias para las personas de la Dirección Jurídica</span></div>
-  <div class="n r"><b class="w">Inequidad social</b><span>el mismo trabajo con y sin herramienta, compitiendo por una licencia; contrario a poner a la persona al centro</span></div>
-  <div class="n r"><b class="w">Historial perdido</b><span>quien pierde la licencia pierde lo que generó; compartir vaults y workflows sin gobernanza eleva el error</span></div>
- </div></div>
+<div class="risk">
+ <div><b>36 para 67</b><span>licencias para las personas de la Dirección Jurídica si el gasto baja al 60%</span></div>
+ <div class="w"><b>Inequidad social</b><span>El mismo trabajo con y sin herramienta, compitiendo por una licencia. Contrario a poner a la persona al centro.</span></div>
+ <div class="w"><b>Historial perdido</b><span>Quien pierde la licencia pierde lo que generó. Compartir vaults y workflows sin gobernanza eleva el error.</span></div>
 </div>
 
-<div class="row">
- <div class="lab">Licencias hoy</div>
- <div><div class="nums">
-  <div class="n"><b>70</b><span>60 pagadas y 10 de promoción de Harvey, que podrían no renovarse</span></div>
-  <div class="n"><b>67</b><span>personas en la Dirección Jurídica</span></div>
-  <div class="n"><b>3</b><span>prestadas a otras áreas</span></div>
- </div></div>
+<div class="wrap">
+ <div class="lic">
+  <div><b>70</b><span>licencias: 60 pagadas y 10 de promoción, que podrían no renovarse</span></div>
+  <div><b>67</b><span>personas en la Dirección Jurídica</span></div>
+  <div><b>3</b><span>licencias prestadas a otras áreas</span></div>
+ </div>
+ <div class="pie">Fuentes: KPIs de Negocio por Subdirección en Wave (jun a oct 2026); export de uso de Harvey al 6 nov 2026; cotización de despacho para carpetas 326 y 328; Order Form L0007963. Costo por hora con Harvey: licencia anual entre horas liberadas al año. Tarifa de despacho: $6,035 por hora. Elaboró: José Antonio Bueno Díaz | Gerente Contratos TI &amp; AI.</div>
 </div>
-
-<div class="pie">Fuentes: KPIs de Negocio por Subdirección en Wave (jun a oct 2026); export de uso de Harvey al 6 nov 2026; cotización de despacho para carpetas 326 y 328; Order Form L0007963. Tarifa de despacho $6,035 por hora; tipo de cambio 17.46. Elaboró: José Antonio Bueno Díaz | Gerente Contratos TI &amp; AI.</div>
 </body></html>

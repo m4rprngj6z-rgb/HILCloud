@@ -92,13 +92,6 @@
    "real": "5.5 min (oct 2026)",
    "meta": "6 meses: 10 min | 1 año: 4 min",
    "estado": "Cumple meta de 6 meses (88.5% menos tiempo)"
-  },
-  {
-   "kpi": "KPI 2: ahorro en despachos (REPSE)",
-   "base": "7 abogados externos",
-   "real": "2 abogados (sep 2026)",
-   "meta": "1 año: 2 abogados",
-   "estado": "En meta de 1 año"
   }
  ],
  "casos": [

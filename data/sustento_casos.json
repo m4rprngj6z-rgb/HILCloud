@@ -9,9 +9,9 @@
   "h2": "Por cuantificar.",
   "h3": "Confiabilidad del resultado de Harvey calificada en 8.8 de 10 por el equipo (9.4 en octubre), encuesta semanal de ENN abr-oct 2026.",
   "falta": [
-   "Costo por hora del equipo, para convertir las horas en pesos.",
-   "Tiempo de revisión de contrato con Harvey (sin Harvey: 1 hora)."
-  ]
+   "Tiempo de revisión de contrato con Harvey (sin Harvey: 1 hora) y cuántos contratos al mes."
+  ],
+  "_nota": "ENN no tiene costo por hora del equipo (Karla, 9 nov 2026)."
  },
  "CN": {
   "frase": "CN redujo 81% el tiempo de revisión de sus carpetas regulatorias de los arts. 326 y 328 de la CUB, con ahorro económico ya reportado, y cumple sus dos KPIs de Wave. Sin Harvey, ese proceso y las 135 ejecuciones de workflow que corre al mes regresan a trabajo manual.",

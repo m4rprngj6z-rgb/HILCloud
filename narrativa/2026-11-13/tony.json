@@ -1,0 +1,12 @@
+{
+ "_nota": "Pendientes de Tony para la infografía del corte de caja (presentaciones/infografia_corte/infografia.py).",
+ "contexto": "Semana de Pyxis: cada persona tuvo un día fuera entre el miércoles y el viernes (inferido del export).",
+ "pendientes": [
+  {"cuando": "Hoy", "que": "Enviar los 14 reportes del corte", "urgente": true},
+  {"cuando": "Hoy", "que": "Subir a GitHub los cambios de la semana (bundle)", "urgente": true},
+  {"cuando": "Mar 17", "que": "Recibir los KPIs de los Champions"},
+  {"cuando": "Jue 19", "que": "Sesiones de Harvey con directivos: confirmar horarios"},
+  {"cuando": "Sin fecha", "que": "Decidir la base de costo por hora para todas las SD (160 h; ¿con 1.35?)"}
+ ],
+ "fuera": ["Alejandra Mireles (GC), hasta el 24 nov", "Ana Karen Martínez (PLD), incapacidad hasta el 31 ene"]
+}

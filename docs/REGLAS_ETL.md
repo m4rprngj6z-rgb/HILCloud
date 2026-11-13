@@ -77,6 +77,10 @@ pero no se nombran como workflow ni cuentan para Diversidad.
   excepción. Un inhábil solo, sin ausencia propia, no pone a nadie en excepción.
   Se evaluó sumar el fin de semana a la semana siguiente (oct 2026: 2.8% de las acciones, 12 personas,
   casi la mitad de una sola persona) y Tony lo descartó el 3 nov 2026: mucho ruido para un beneficio aislado.
+  Pyxis (actividad anual de filosofía de Gentera, Tony 13 nov 2026): cada persona sale un día, al azar, entre el
+  mié 11 y el vie 13 nov 2026, y no se sabe cuál. Se infiere del export: el primer día de esa ventana sin ninguna
+  acción de la persona, si tuvo actividad otro día de la semana; cuenta como 1 día personal fuera ("Pyxis
+  (presunto)" en el Motivo) y entra a la regla de 3 días. No se da excepción a todos. Fechas en etl.PYXIS.
 - Una semana es **de excepción** para una persona si: tiene cualquier día de incapacidad, o 3 o
   más días hábiles cubiertos por una excepción personal o de su SD. Los días inhábiles de toda la
   DJ (ej. 16 sep) reducen los días hábiles pero no cuentan como ausencia.

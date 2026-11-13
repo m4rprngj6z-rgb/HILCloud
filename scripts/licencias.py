@@ -76,8 +76,8 @@ def main():
     fin = date.fromisoformat(a.corte_fin)
     roster = json.load(open(os.path.join(REPO, 'data', 'roster.json')))
     P = roster['personas']
-    excs = etl.load_excepciones()
     ev, meta = etl.load_events(a.uploads)
+    excs = etl.load_excepciones() + etl.pyxis_excepciones(ev)
     ev['tool'] = [etl.classify(s, False, v) for s, v in zip(ev['superficie'], ev['vault'])]
     ev = ev[ev['tool'] != 'OTRO']
     ev['fecha'] = ev['ts'].dt.date

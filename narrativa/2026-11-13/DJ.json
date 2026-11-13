@@ -1,0 +1,31 @@
+{
+ "_corte": "9-13 nov 2026",
+ "_redacto": "Claude, sobre out/DJ_2026-11-13.json y out/GL_2026-11-13.json; validado con scripts/validar_narrativa.py",
+ "fibi": {
+  "casos": [
+   "La DJ registró 1309 acciones, 9% más que la semana anterior, con 63 de 65 personas activas, en la semana de Pyxis.",
+   "ENN fue la Subdirección que más creció: 392 acciones, 62% más que la semana anterior.",
+   "JC subió 52%, con 108 acciones y las 7 personas activas."
+  ],
+  "puntos": [
+   "PLD concentra 5 de las 18 personas en atención alta de la DJ.",
+   "Pyxis: cada persona tuvo un día fuera esta semana; se tomó en cuenta al comparar contra su propio ritmo."
+  ]
+ },
+ "licencias": {
+  "notas": [
+   {
+    "titulo": "Noviembre",
+    "texto": "segundo corte del mes: con dos cortes, ya hay candidatos con 2 apariciones."
+   },
+   {
+    "titulo": "Oscar Martínez",
+    "texto": "alta de Control Interno; entra a la evaluación desde este mes."
+   },
+   {
+    "titulo": "Diana Gabriela Castillo Luna",
+    "texto": "licencia de cortesía solicitada por Karla Méndez; su uso se reporta en el Ejecutivo de ENN."
+   }
+  ]
+ }
+}

@@ -145,6 +145,27 @@ def load_excepciones():
     return json.load(open(os.path.join(REPO, 'data', 'excepciones.json')))['excepciones']
 
 
+# Pyxis (actividad anual de filosofia de Gentera): cada persona sale 1 dia, al azar, entre estas fechas, y no se
+# sabe cual. Se presume que es el primer dia de la ventana sin ninguna accion de esa persona, siempre que haya
+# tenido actividad en otro dia de esa semana; cuenta como 1 dia personal fuera (Tony, 13 nov 2026; REGLAS 4).
+PYXIS = [(date(2026, 11, 11), date(2026, 11, 13))]
+
+
+def pyxis_excepciones(ev):
+    out = []
+    dias = ev.assign(_d=pd.to_datetime(ev['ts']).dt.date)
+    for d0, d1 in PYXIS:
+        mon = d0 - timedelta(days=d0.weekday())
+        sem = dias[(dias['_d'] >= mon) & (dias['_d'] <= mon + timedelta(days=4))]
+        activos = sem.groupby('user_id')['_d'].agg(set)
+        for uid, ds in activos.items():
+            libres = [d0 + timedelta(days=i) for i in range((d1 - d0).days + 1) if d0 + timedelta(days=i) not in ds]
+            if libres:
+                out.append({'tipo': 'Pyxis (presunto)', 'desde': libres[0].isoformat(), 'hasta': libres[0].isoformat(),
+                            'personas': [uid], 'sd': None, 'nota': 'Inferido del export'})
+    return out
+
+
 def dias_semana(mon):
     return [mon + timedelta(days=i) for i in range(5)]
 
@@ -222,7 +243,7 @@ def nota_ausencia_parcial(exc):
     partes = []
     for tipo, fechas in exc['por_tipo'].items():
         n = len(fechas)
-        partes.append(f"{n} día{'s' if n > 1 else ''} de {tipo.lower()} ({rango_txt(fechas)})")
+        partes.append(f"{n} día{'s' if n > 1 else ''} de {tipo if tipo.startswith('Pyxis') else tipo.lower()} ({rango_txt(fechas)})")
     if exc['feriados']:
         n = len(exc['feriados'])
         partes.append(f"{n} día{'s' if n > 1 else ''} inhábil{'es' if n > 1 else ''} ({rango_txt(exc['feriados'])})")
@@ -345,8 +366,8 @@ def build(corte_fin, sd, uploads, o_en_a=False, vault_solo_superficie=False):
     roster = json.load(open(os.path.join(REPO, 'data', 'roster.json')))
     personas = {u: p for u, p in roster['personas'].items()
                 if p['sd'] == sd and not p.get('excluido_metricas') and not p.get('fuera_de_semaforo')}
-    excs = load_excepciones()
     ev, meta = load_events(uploads)
+    excs = load_excepciones() + pyxis_excepciones(ev)
     ev['tool'] = [classify(s, o_en_a, v, vault_solo_superficie) for s, v in zip(ev['superficie'], ev['vault'])]
     data_desde = ev['ts'].min().normalize()
 

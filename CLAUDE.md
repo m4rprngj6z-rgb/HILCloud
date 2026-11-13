@@ -110,7 +110,7 @@ sincroniza aqui.
 
 ## Decisiones vigentes que no estan en el codigo (al 14 oct 2026)
 
-Ultimos handoffs: docs/HANDOFF_2026-10-14.md, docs/HANDOFF_2026-10-15.md y docs/HANDOFF_2026-10-20.md (leer los tres al iniciar).
+Ultimos handoffs: docs/HANDOFF_2026-10-14.md, docs/HANDOFF_2026-10-15.md, docs/HANDOFF_2026-10-20.md y docs/HANDOFF_2026-11-13.md (leer los cuatro al iniciar; el del 13 nov primero).
 Decisiones abiertas y pendientes: docs/OPEN_DECISIONS.md (leer al iniciar; actualizar al cerrar cada corte).
 
 - Firma de todos los documentos: "Jose Antonio Bueno Diaz | Gerente Contratos TI & AI". Nunca

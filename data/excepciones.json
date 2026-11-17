@@ -343,6 +343,14 @@
    "tipo": "Fuera de oficina",
    "desde": "2026-11-03",
    "hasta": "2026-11-24"
+  },
+  {
+   "personas": [
+    "farcos"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-11-10",
+   "hasta": "2026-11-26"
   }
  ]
 }

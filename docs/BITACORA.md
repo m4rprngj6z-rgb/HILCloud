@@ -44,3 +44,8 @@ mismo día, con fecha, quién, qué se acordó y qué queda pendiente. Lo más n
 | mar 2026 | Ilham y Tom Howes (Harvey) | Correo | Capacitación el mar 31 mar y kick-off la semana siguiente; logística en oficinas; proceso de pago con Tom e Isis. | Cerrado |
 
 Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chats revisados.
+
+## 18 nov 2026: KPIs reales de noviembre
+- Con Champions (Teams/archivos). Reales de nov de las 6 SD capturados por Tony en Wave y cargados en Notion KPIs de Negocio con folio Wave. JC y RL sin cambios. CN KPI 4 en Wave sigue con contratos de adhesion (28 d). PLD KPI 7 = 0.0208 d (proveedores).
+- Pendiente: confirmar si Wave #49875 es la reporteria contenciosa de RL (hoy duplica el nombre de #49874).
+- Leccion: el KPI mide lo que es; no pedir a Champions datos para el sustento; usar nombres y folios de Wave.

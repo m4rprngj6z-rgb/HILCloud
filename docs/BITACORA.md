@@ -49,3 +49,8 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - Con Champions (Teams/archivos). Reales de nov de las 6 SD capturados por Tony en Wave y cargados en Notion KPIs de Negocio con folio Wave. JC y RL sin cambios. CN KPI 4 en Wave sigue con contratos de adhesion (28 d). PLD KPI 7 = 0.0208 d (proveedores).
 - Pendiente: confirmar si Wave #49875 es la reporteria contenciosa de RL (hoy duplica el nombre de #49874).
 - Leccion: el KPI mide lo que es; no pedir a Champions datos para el sustento; usar nombres y folios de Wave.
+
+## 19 nov 2026: Sesion Harvey II (cierre de capacitacion)
+- Asistencia: 23 virtuales (Teams) + 7 presenciales informados por Tony = 30 de 65. Detalle en data/asistencia_harvey_ii_2026-11-19.json.
+- Tony: aqui cierra la capacitacion; no hay reposicion ("quien lo supo, lo supo").
+- Pendiente: identificar a "Gabriela (JC)" presencial.

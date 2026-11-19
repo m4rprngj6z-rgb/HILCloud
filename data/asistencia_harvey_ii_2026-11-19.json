@@ -1,0 +1,41 @@
+{
+ "sesion": "Harvey II",
+ "fecha": "2026-11-19",
+ "virtual": [
+  "adguillen",
+  "amaqueda",
+  "ceberrelleza",
+  "dfuentes",
+  "dilmendoza",
+  "ealvarez",
+  "fymedina",
+  "gubernal",
+  "imbecerra",
+  "japperez",
+  "jepallares",
+  "jixta",
+  "juagalvez",
+  "kaparicio",
+  "kiguerrero",
+  "kmendez",
+  "kshernandez",
+  "mamanzano",
+  "nerangel",
+  "radimas",
+  "soochoa",
+  "valcruz",
+  "zulgarcia"
+ ],
+ "presencial": [
+  "nsotelo",
+  "kzetina",
+  "amhernandez",
+  "arperez",
+  "jnajera",
+  "lesespinoza",
+  "aksalinas"
+ ],
+ "fuente": "meetingAttendanceList.csv + presenciales informados por Tony",
+ "nota": "Cierra capacitacion; no hay reposicion (Tony, 19 nov)",
+ "pendiente": "Gabriela (JC, presencial): no hay Gabriela en JC en el roster; confirmar con Tony"
+}

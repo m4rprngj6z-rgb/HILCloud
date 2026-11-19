@@ -27,13 +27,14 @@
   "zulgarcia"
  ],
  "presencial": [
-  "nsotelo",
-  "kzetina",
+  "264-   \"sd\": \"ENN\",",
+  "aksalinas",
   "amhernandez",
   "arperez",
   "jnajera",
+  "kzetina",
   "lesespinoza",
-  "aksalinas"
+  "nsotelo"
  ],
  "fuente": "meetingAttendanceList.csv + presenciales informados por Tony",
  "nota": "Cierra capacitacion; no hay reposicion (Tony, 19 nov)",

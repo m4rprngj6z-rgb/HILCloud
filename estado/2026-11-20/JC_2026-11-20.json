@@ -14,8 +14,8 @@
   "personas": 7,
   "personas_activas": 6,
   "workflows": 9,
-  "atencion_alta": 3,
-  "evaluadas": 7
+  "atencion_alta": 2,
+  "evaluadas": 6
  },
  "calidad_datos": {
   "archivos": [
@@ -76,9 +76,9 @@
    "acciones": 25,
    "w": 0,
    "firma": "A>O",
-   "semaforo": "amarillo",
+   "semaforo": "verde",
    "que_pedir": [
-    "Buscar a Andrés Quintero (sin actividad)."
+    "Sin pendiente: sostener el ritmo."
    ],
    "en_transicion": false
   },
@@ -472,70 +472,62 @@
    "total": 0,
    "dias_activos": 0,
    "ultima_actividad": null,
-   "semaforo": "rojo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
-    "sin_conteo": 0,
-    "usadas": 5,
-    "rango_usado": "12 oct-13 nov",
+    "sin_conteo": 1,
+    "usadas": 4,
+    "rango_usado": "12 oct-6 nov",
     "nuevas": null
    },
-   "baseline": 14.6,
-   "baseline_semanas": 5,
+   "baseline": 17.0,
+   "baseline_semanas": 4,
    "ratio": 0.0,
    "baseline_tool": {
-    "A": 12.6,
+    "A": 15.2,
     "Wo": 0.0,
-    "V": 2.0,
+    "V": 1.8,
     "W": 0.0,
     "O": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 4,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 4,
+    "tipos": [
+     "Fuera de oficina"
+    ],
+    "por_tipo": {
+     "Fuera de oficina": [
+      "2026-11-17",
+      "2026-11-18",
+      "2026-11-19",
+      "2026-11-20"
+     ]
+    },
     "feriados": [
      "2026-11-16"
     ],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
    "post_excepcion": false,
    "total_anterior": 5,
-   "racha": 0,
+   "racha": 3,
    "naCiclo": false,
    "diversidadWf": 0.0,
    "firma": "Sin actividad",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
-    },
-    {
-     "text": "Sin actividad esta semana; su herramienta principal es "
-    },
-    {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": "."
-    },
-    {
-     "text": " Ausencia informada por el área después del corte (9 al 20 nov); se califica normal."
+     "text": "Fuera de oficina (9 nov-20 nov 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "A",
@@ -756,13 +748,13 @@
      "viernes": "2026-11-13",
      "con_datos": true,
      "total": 5,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 2,
      "Wo": 0,
      "V": 3,
      "W": 0,
      "O": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     },
@@ -771,13 +763,13 @@
      "viernes": "2026-11-20",
      "con_datos": true,
      "total": 0,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 0,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }

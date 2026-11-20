@@ -357,6 +357,14 @@
    "tipo": "Día inhábil",
    "desde": "2026-11-16",
    "hasta": "2026-11-16"
+  },
+  {
+   "personas": [
+    "aqsordo"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-11-09",
+   "hasta": "2026-11-20"
   }
  ]
 }

@@ -160,23 +160,23 @@
      "viernes": "2026-11-13",
      "total": 5,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     },
     {
      "corte": "16-20 nov 2026",
      "viernes": "2026-11-20",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 0,
    "total_8s": 87,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/aqsordo.png"
   },
@@ -1787,23 +1787,23 @@
      "viernes": "2026-11-13",
      "total": 5,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     },
     {
      "corte": "16-20 nov 2026",
      "viernes": "2026-11-20",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 0,
    "total_8s": 87,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/aqsordo.png"
   },

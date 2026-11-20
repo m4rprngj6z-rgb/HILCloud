@@ -411,3 +411,7 @@ jurídico desde su fecha de alta (antes de su alta no existe la cuenta).
   eventos que Harvey agregó tarde a semanas ya cerradas (el export nuevo trae más acciones que el anterior
   para la misma semana) y por la diversidad.
 - `SEMILLA=<carpeta>` fuerza otra carpeta; `SIN_SEMILLA=1` la apaga.
+
+### Nota metodológica: ausencias informadas tarde (Tony, 20 nov 2026)
+La DJ no es la autoridad de las ausencias. Una ausencia que el área no informa antes del corte no se registra como excepción
+ni se corrigen los reportes ya emitidos; la persona se califica normal y la ausencia queda como nota en docs/BITACORA.md.

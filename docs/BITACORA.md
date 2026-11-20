@@ -54,3 +54,7 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - Asistencia: 23 virtuales (Teams) + 7 presenciales informados por Tony = 31 de 65 (Rodolfo Osuna agregado por Tony). Detalle en data/asistencia_harvey_ii_2026-11-19.json.
 - Tony: aqui cierra la capacitacion; no hay reposicion ("quien lo supo, lo supo").
 - Pendiente: identificar a "Gabriela (JC)" presencial.
+
+## 20 nov 2026: ausencias avisadas después del corte
+- Amed Hernández (JC): Andrés Quintero ausente del 9 al 20 nov. Gustavo Bernal (PLD): Carlos Reyes jue 19 y vie 20; Ana Lilia Ramírez vie 20; Néstor Rangel vie 20 flexible.
+- Decisión de Tony: no se registran como excepción ni se corrigen reportes. Solo nota metodológica: la DJ no es la autoridad de las ausencias; lo que no se informa antes del corte se califica normal.

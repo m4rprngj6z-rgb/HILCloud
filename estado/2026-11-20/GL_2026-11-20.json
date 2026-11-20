@@ -1,0 +1,3849 @@
+{
+ "corte": "16-20 nov 2026",
+ "corte_viernes": "2026-11-20",
+ "semanas": [
+  "28 sep-2 oct 2026",
+  "5-9 oct 2026",
+  "12-16 oct 2026",
+  "19-23 oct 2026",
+  "26-30 oct 2026",
+  "2-6 nov 2026",
+  "9-13 nov 2026",
+  "16-20 nov 2026"
+ ],
+ "cortes_del_mes": [
+  "2-6 nov 2026",
+  "9-13 nov 2026",
+  "16-20 nov 2026"
+ ],
+ "primer_corte_del_sistema": false,
+ "ranking_juridico_top": [
+  {
+   "usuario": "akamartinez",
+   "nombre": "Ana Karen Martínez",
+   "sd": "PLD",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    }
+   ],
+   "total": 0,
+   "total_8s": 0,
+   "excepcion": true,
+   "tipo_excepcion": "Incapacidad por maternidad",
+   "apariciones_mes": 0,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/akamartinez.png"
+  },
+  {
+   "usuario": "aqsordo",
+   "nombre": "Andrés Quintero",
+   "sd": "JC",
+   "nivel": "Líder",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 24,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 14,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 87,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/aqsordo.png"
+  },
+  {
+   "usuario": "farcos",
+   "nombre": "Fehebell Arcos",
+   "sd": "CN",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 32,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 30,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 31,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
+    }
+   ],
+   "total": 0,
+   "total_8s": 128,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/farcos.png"
+  },
+  {
+   "usuario": "kshernandez",
+   "nombre": "Kelly Hernández",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 11,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/kshernandez.png"
+  },
+  {
+   "usuario": "lrobert",
+   "nombre": "Luis Ricardo Robert",
+   "sd": "GC",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 15,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 23,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 98,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/lrobert.png"
+  },
+  {
+   "usuario": "myalvarezf",
+   "nombre": "María Yesenia Álvarez",
+   "sd": "GC",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 29,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 39,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 23,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 15,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 146,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/myalvarezf.png"
+  },
+  {
+   "usuario": "jcenteno",
+   "nombre": "Julián Centeno",
+   "sd": "RL",
+   "nivel": "Director",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 1,
+   "total_8s": 7,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/jcenteno.png"
+  },
+  {
+   "usuario": "omonteverde",
+   "nombre": "Oscar Monteverde",
+   "sd": "JC",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 1,
+   "total_8s": 26,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/omonteverde.png"
+  },
+  {
+   "usuario": "kzetina",
+   "nombre": "Karla Zetina",
+   "sd": "RL",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 46,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/kzetina.png"
+  },
+  {
+   "usuario": "masmora",
+   "nombre": "Marcia Mora",
+   "sd": "JC",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 34,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 2,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/masmora.png"
+  },
+  {
+   "usuario": "zulgarcia",
+   "nombre": "Zuleycka García",
+   "sd": "GC",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 76,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/zulgarcia.png"
+  }
+ ],
+ "ranking_juridico_universo": 65,
+ "ranking_no_juridico": [
+  {
+   "usuario": "omartinez",
+   "nombre": "Oscar Martínez",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Control Interno, Gestión GRC",
+   "nota_licencia": "Alta reciente: acceso confirmado el 29 oct 2026 (Tony). No se evalúa como candidato en octubre; entra al Gobierno de Licencias desde noviembre.",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 0,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/omartinez.png"
+  },
+  {
+   "usuario": "gchirinos",
+   "nombre": "George Chirinos",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Control Interno",
+   "nota_licencia": "Cortesía otorgada por Karla Méndez; su uso aparece en el Ejecutivo de ENN",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 98,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 20,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 19,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 163,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/gchirinos.png"
+  },
+  {
+   "usuario": "digcastillo",
+   "nombre": "Diana Gabriela Castillo Luna",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Compras",
+   "nota_licencia": "Cortesía solicitada por Karla Méndez (30 sep 2026); su uso aparece en el Ejecutivo de ENN",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 3,
+   "total_8s": 15,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 2,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/digcastillo.png"
+  }
+ ],
+ "candidatos": [
+  {
+   "usuario": "masmora",
+   "nombre": "Marcia Mora",
+   "sd": "JC",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 34,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 2,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/masmora.png"
+  },
+  {
+   "usuario": "omonteverde",
+   "nombre": "Oscar Monteverde",
+   "sd": "JC",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 1,
+   "total_8s": 26,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/omonteverde.png"
+  },
+  {
+   "usuario": "kshernandez",
+   "nombre": "Kelly Hernández",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 11,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/kshernandez.png"
+  },
+  {
+   "usuario": "jcenteno",
+   "nombre": "Julián Centeno",
+   "sd": "RL",
+   "nivel": "Director",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 1,
+   "total_8s": 7,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/jcenteno.png"
+  },
+  {
+   "usuario": "digcastillo",
+   "nombre": "Diana Gabriela Castillo Luna",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Compras",
+   "nota_licencia": "Cortesía solicitada por Karla Méndez (30 sep 2026); su uso aparece en el Ejecutivo de ENN",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 3,
+   "total_8s": 15,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 2,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/digcastillo.png"
+  },
+  {
+   "usuario": "omartinez",
+   "nombre": "Oscar Martínez",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Control Interno, Gestión GRC",
+   "nota_licencia": "Alta reciente: acceso confirmado el 29 oct 2026 (Tony). No se evalúa como candidato en octubre; entra al Gobierno de Licencias desde noviembre.",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 0,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/omartinez.png"
+  }
+ ],
+ "radar": [
+  {
+   "usuario": "akamartinez",
+   "nombre": "Ana Karen Martínez",
+   "sd": "PLD",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Incapacidad por maternidad"
+    }
+   ],
+   "total": 0,
+   "total_8s": 0,
+   "excepcion": true,
+   "tipo_excepcion": "Incapacidad por maternidad",
+   "apariciones_mes": 0,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/akamartinez.png"
+  },
+  {
+   "usuario": "aqsordo",
+   "nombre": "Andrés Quintero",
+   "sd": "JC",
+   "nivel": "Líder",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 24,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 14,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 87,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/aqsordo.png"
+  },
+  {
+   "usuario": "farcos",
+   "nombre": "Fehebell Arcos",
+   "sd": "CN",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 32,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 30,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 31,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
+    }
+   ],
+   "total": 0,
+   "total_8s": 128,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/farcos.png"
+  },
+  {
+   "usuario": "kshernandez",
+   "nombre": "Kelly Hernández",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 11,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/kshernandez.png"
+  },
+  {
+   "usuario": "lrobert",
+   "nombre": "Luis Ricardo Robert",
+   "sd": "GC",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 15,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 23,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 98,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/lrobert.png"
+  },
+  {
+   "usuario": "myalvarezf",
+   "nombre": "María Yesenia Álvarez",
+   "sd": "GC",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 29,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 39,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 23,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 15,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 146,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/myalvarezf.png"
+  },
+  {
+   "usuario": "jcenteno",
+   "nombre": "Julián Centeno",
+   "sd": "RL",
+   "nivel": "Director",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 1,
+   "total_8s": 7,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/jcenteno.png"
+  },
+  {
+   "usuario": "omonteverde",
+   "nombre": "Oscar Monteverde",
+   "sd": "JC",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 1,
+   "total_8s": 26,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/omonteverde.png"
+  },
+  {
+   "usuario": "kzetina",
+   "nombre": "Karla Zetina",
+   "sd": "RL",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 46,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/kzetina.png"
+  },
+  {
+   "usuario": "masmora",
+   "nombre": "Marcia Mora",
+   "sd": "JC",
+   "nivel": "Subdirector",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 34,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 2,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/masmora.png"
+  },
+  {
+   "usuario": "zulgarcia",
+   "nombre": "Zuleycka García",
+   "sd": "GC",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 76,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/zulgarcia.png"
+  },
+  {
+   "usuario": "omartinez",
+   "nombre": "Oscar Martínez",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Control Interno, Gestión GRC",
+   "nota_licencia": "Alta reciente: acceso confirmado el 29 oct 2026 (Tony). No se evalúa como candidato en octubre; entra al Gobierno de Licencias desde noviembre.",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 0,
+   "total_8s": 0,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 3,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/omartinez.png"
+  },
+  {
+   "usuario": "gchirinos",
+   "nombre": "George Chirinos",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Control Interno",
+   "nota_licencia": "Cortesía otorgada por Karla Méndez; su uso aparece en el Ejecutivo de ENN",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 98,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 20,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 19,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 2,
+   "total_8s": 163,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/gchirinos.png"
+  },
+  {
+   "usuario": "digcastillo",
+   "nombre": "Diana Gabriela Castillo Luna",
+   "sd": "EXTERNO",
+   "nivel": "-",
+   "area": "Compras",
+   "nota_licencia": "Cortesía solicitada por Karla Méndez (30 sep 2026); su uso aparece en el Ejecutivo de ENN",
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 3,
+   "total_8s": 15,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 2,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/digcastillo.png"
+  },
+  {
+   "usuario": "ceberrelleza",
+   "nombre": "César Berelleza",
+   "sd": "CN",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 20,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 18,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 10,
+   "total_8s": 75,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/ceberrelleza.png"
+  },
+  {
+   "usuario": "dialvarado",
+   "nombre": "Diego Alvarado",
+   "sd": "GC",
+   "nivel": "Analista",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 19,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 20,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 5,
+   "total_8s": 78,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/dialvarado.png"
+  },
+  {
+   "usuario": "juagalvez",
+   "nombre": "Juan Miguel Gálvez",
+   "sd": "GC",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 27,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 12,
+   "total_8s": 95,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/juagalvez.png"
+  },
+  {
+   "usuario": "acasillas",
+   "nombre": "Alejandra Casillas",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 5,
+   "total_8s": 50,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/acasillas.png"
+  },
+  {
+   "usuario": "cjreyes",
+   "nombre": "Carlos Reyes",
+   "sd": "PLD",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 3,
+   "total_8s": 53,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/cjreyes.png"
+  },
+  {
+   "usuario": "mamanzano",
+   "nombre": "Mario Manzano",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 3,
+   "total_8s": 61,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/mamanzano.png"
+  },
+  {
+   "usuario": "msotomayor",
+   "nombre": "Martha Sotomayor",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 15,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 23,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 17,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 6,
+   "total_8s": 96,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/msotomayor.png"
+  },
+  {
+   "usuario": "radimas",
+   "nombre": "Raúl Dimas",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 27,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 44,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 14,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 6,
+   "total_8s": 127,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/radimas.png"
+  },
+  {
+   "usuario": "rcenturion",
+   "nombre": "Ricardo Centurión",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 18,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 19,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 3,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 5,
+   "total_8s": 68,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/rcenturion.png"
+  },
+  {
+   "usuario": "pgodinez",
+   "nombre": "Patsy Godínez",
+   "sd": "RL",
+   "nivel": "Líder",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 14,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 9,
+   "total_8s": 55,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/pgodinez.png"
+  },
+  {
+   "usuario": "valcruz",
+   "nombre": "Valeria Cruz",
+   "sd": "RL",
+   "nivel": "Líder",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 0,
+     "con_datos": true,
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 16,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 15,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 2,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 12,
+   "total_8s": 74,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/valcruz.png"
+  }
+ ],
+ "aparte": [
+  {
+   "usuario": "zmanzur",
+   "nombre": "Zurihe Manzur",
+   "sd": "DJ",
+   "nivel": "Director",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 21,
+   "total_8s": 101,
+   "excepcion": false,
+   "tipo_excepcion": null
+  },
+  {
+   "usuario": "jbueno",
+   "nombre": "Tony Bueno",
+   "sd": "ENN",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "total": 7,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 18,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 9,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 19,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 1,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 4,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 4,
+   "total_8s": 77,
+   "excepcion": false,
+   "tipo_excepcion": null
+  }
+ ],
+ "sin_mapear": [],
+ "calidad_datos": {
+  "archivos": [
+   "harvey-usage-start_2026-09-24_end_2026-10-23.xlsx",
+   "harvey-usage-start_2026-10-01_end_2026-10-30.xlsx",
+   "harvey-usage-start_2026-10-07_end_2026-11-06.xlsx",
+   "harvey-usage-start_2026-10-14_end_2026-11-13.xlsx",
+   "harvey-usage-start_2026-10-21_end_2026-11-20.xlsx"
+  ],
+  "filas_crudas": 31170,
+  "eventos_unicos": 11166,
+  "filas_sin_id": 0,
+  "datos_desde": "2026-09-24 07:47:37",
+  "datos_hasta": "2026-11-20 17:06:06",
+  "semilla": null,
+  "semanas_semilla": []
+ }
+}

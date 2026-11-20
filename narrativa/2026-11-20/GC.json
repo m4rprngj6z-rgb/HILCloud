@@ -1,0 +1,8 @@
+{
+ "_corte": "16-20 nov 2026",
+ "_redacto": "Claude, sobre out/<SD>_2026-11-20.json; validado con scripts/validar_narrativa.py",
+ "ejecutivo": {
+  "recomendacion": "GC registró 40 acciones, 56% menos que la semana anterior (91), con 5 personas activas en una semana de 4 días hábiles y con Alejandra Mireles fuera de oficina hasta el 24 nov.",
+  "accion": "Champion Alejandra Mireles (a su regreso): buscar a Luis Ricardo Robert y María Yesenia Álvarez, sin actividad esta semana, y a Zuleycka García, en atención alta."
+ }
+}

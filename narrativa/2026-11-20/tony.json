@@ -1,0 +1,11 @@
+{
+ "_nota": "Pendientes de Tony para la infografía del corte de caja (presentaciones/infografia_corte/infografia.py).",
+ "contexto": "Semana de 4 días hábiles: el lunes 16 nov fue asueto.",
+ "pendientes": [
+  {"cuando": "Hoy", "que": "Enviar los 14 reportes del corte", "urgente": true},
+  {"cuando": "Sin fecha", "que": "Confirmar en Wave si #49875 es la reportería contenciosa de RL"},
+  {"cuando": "Sin fecha", "que": "Champion de PLD: transición de Gustavo Bernal a Israel Márquez"},
+  {"cuando": "Sin fecha", "que": "Guía 3P de Gabriela Mejía: aprobar e imprimir"}
+ ],
+ "fuera": ["Alejandra Mireles (GC), hasta el 24 nov", "Fehebell Arcos (CN), hasta el 26 nov", "Ana Karen Martínez (PLD), incapacidad hasta el 31 ene"]
+}

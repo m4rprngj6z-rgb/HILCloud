@@ -1,0 +1,3193 @@
+{
+ "sd": "ENN",
+ "sdNombre": "Expansión Nuevos Negocios",
+ "champion": "Karime Sotelo",
+ "subdirector": "Karla Méndez",
+ "corte": "16-20 nov 2026",
+ "corte_lunes": "2026-11-16",
+ "corte_viernes": "2026-11-20",
+ "o_en_a": false,
+ "vault_solo_superficie": false,
+ "totales": {
+  "acciones": 293,
+  "acciones_anterior": 405,
+  "personas": 9,
+  "personas_activas": 9,
+  "workflows": 64,
+  "atencion_alta": 3,
+  "evaluadas": 9
+ },
+ "calidad_datos": {
+  "archivos": [
+   "harvey-usage-start_2026-09-24_end_2026-10-23.xlsx",
+   "harvey-usage-start_2026-10-01_end_2026-10-30.xlsx",
+   "harvey-usage-start_2026-10-07_end_2026-11-06.xlsx",
+   "harvey-usage-start_2026-10-14_end_2026-11-13.xlsx",
+   "harvey-usage-start_2026-10-21_end_2026-11-20.xlsx"
+  ],
+  "filas_crudas": 31170,
+  "eventos_unicos": 11166,
+  "filas_sin_id": 0,
+  "datos_desde": "2026-09-24 07:47:37",
+  "datos_hasta": "2026-11-20 17:06:06",
+  "eventos_fin_de_semana_excluidos": 192,
+  "eventos_superficie_no_clasificada": {},
+  "semilla": "estado/2026-11-13",
+  "semanas_semilla": [
+   "3-7 ago 2026",
+   "10-14 ago 2026",
+   "17-21 ago 2026",
+   "24-28 ago 2026",
+   "31 ago-4 sep 2026",
+   "7-11 sep 2026",
+   "14-18 sep 2026",
+   "21-25 sep 2026"
+  ],
+  "usuarios_activos_fuera_de_roster": []
+ },
+ "etiqueta_subdireccion": "Subdirección",
+ "gerencias": [
+  {
+   "gerencia": "Subdirección",
+   "responsable": "Karla Méndez",
+   "responsable_excluido": false,
+   "personas": 1,
+   "integrantes": [
+    "Karla Méndez"
+   ],
+   "acciones": 23,
+   "w": 0,
+   "firma": "O>A>V",
+   "semaforo": "amarillo",
+   "que_pedir": [
+    "Sin pendiente: sostener el ritmo."
+   ],
+   "en_transicion": false
+  },
+  {
+   "gerencia": "Gerencia Corporativa",
+   "responsable": "Alfredo Duarte",
+   "responsable_excluido": false,
+   "personas": 3,
+   "integrantes": [
+    "Alfredo Duarte",
+    "Miguel Jaimes",
+    "Karime Sotelo"
+   ],
+   "acciones": 146,
+   "w": 45,
+   "firma": "A>W>O>V>Wo",
+   "semaforo": "verde",
+   "que_pedir": [
+    "Buscar a Miguel Jaimes (46% de su ritmo)."
+   ],
+   "en_transicion": false
+  },
+  {
+   "gerencia": "Gerencia Contratos",
+   "responsable": "Rodolfo Osuna",
+   "responsable_excluido": false,
+   "personas": 1,
+   "integrantes": [
+    "Rodolfo Osuna"
+   ],
+   "acciones": 14,
+   "w": 0,
+   "firma": "A>O>Wo",
+   "semaforo": "amarillo",
+   "que_pedir": [
+    "Sin pendiente: sostener el ritmo."
+   ],
+   "en_transicion": false
+  },
+  {
+   "gerencia": "Gerencia Contratos TI",
+   "responsable": "Diana Fuentes",
+   "responsable_excluido": false,
+   "personas": 2,
+   "integrantes": [
+    "Diana Fuentes",
+    "Sofía Ochoa"
+   ],
+   "acciones": 56,
+   "w": 7,
+   "firma": "O>A>W>Wo>V",
+   "semaforo": "amarillo",
+   "que_pedir": [
+    "Sin pendiente: sostener el ritmo."
+   ],
+   "en_transicion": false
+  },
+  {
+   "gerencia": "Gerencia Arrendamientos",
+   "responsable": "Raquel Reyes Cubillo",
+   "responsable_excluido": false,
+   "personas": 1,
+   "integrantes": [
+    "Raquel Reyes Cubillo"
+   ],
+   "acciones": 11,
+   "w": 0,
+   "firma": "V>Wo",
+   "semaforo": "amarillo",
+   "que_pedir": [
+    "Buscar a Raquel Reyes Cubillo (47% de su ritmo)."
+   ],
+   "en_transicion": false
+  },
+  {
+   "gerencia": "Gerencia Contratos TI & AI",
+   "responsable": "Tony Bueno",
+   "responsable_excluido": true,
+   "personas": 1,
+   "integrantes": [
+    "Isis Rodríguez"
+   ],
+   "acciones": 43,
+   "w": 12,
+   "firma": "O>W>V>Wo",
+   "semaforo": "amarillo",
+   "que_pedir": [
+    "Sin pendiente: sostener el ritmo."
+   ],
+   "en_transicion": false
+  }
+ ],
+ "transicion_info": null,
+ "base_previa_info": null,
+ "usos_clave": [
+  {
+   "persona": "Karime Sotelo",
+   "uso": "Contrato de Donación",
+   "veces": 25
+  },
+  {
+   "persona": "Isis Rodríguez",
+   "uso": "Validador de Expedientes Legales",
+   "veces": 7
+  },
+  {
+   "persona": "Diana Fuentes",
+   "uso": "Validador de Expedientes Legales",
+   "veces": 4
+  },
+  {
+   "persona": "Miguel Jaimes",
+   "uso": "Validador de Expedientes Legales",
+   "veces": 4
+  },
+  {
+   "persona": "Alfredo Duarte",
+   "uso": "Validador de Expedientes Legales",
+   "veces": 3
+  },
+  {
+   "persona": "Sofía Ochoa",
+   "uso": "Validador de Expedientes Legales",
+   "veces": 1
+  }
+ ],
+ "cortesias": [
+  {
+   "usuario": "gchirinos",
+   "nombre": "George Chirinos",
+   "area": "Control Interno",
+   "solicito": "Karla Méndez",
+   "alta": null,
+   "total": 2,
+   "firma": "A",
+   "principal": "A",
+   "ultimas": [
+    8,
+    3,
+    9,
+    19,
+    2
+   ],
+   "ultimas_semaforo": [
+    "sin_historial",
+    "rojo",
+    "rojo",
+    "verde",
+    "rojo"
+   ],
+   "semanas_con_cuenta": 5
+  },
+  {
+   "usuario": "digcastillo",
+   "nombre": "Diana Gabriela Castillo Luna",
+   "area": "Compras",
+   "solicito": "Karla Méndez",
+   "alta": "2026-09-30",
+   "total": 3,
+   "firma": "A>W",
+   "principal": "A",
+   "ultimas": [
+    0,
+    5,
+    0,
+    0,
+    3
+   ],
+   "ultimas_semaforo": [
+    "sin_historial",
+    "sin_historial",
+    "rojo",
+    "rojo",
+    "verde"
+   ],
+   "semanas_con_cuenta": 5
+  }
+ ],
+ "rows": [
+  {
+   "usuario": "alduarte",
+   "nombre": "Alfredo Duarte",
+   "nivel": "Gerente",
+   "puesto": "Gerente Corporativo",
+   "champion": false,
+   "f_esperada": "A>W",
+   "reporta_a": "kmendez",
+   "a": 24,
+   "wo": 2,
+   "v": 4,
+   "w": 6,
+   "o": 12,
+   "total": 48,
+   "dias_activos": 4,
+   "ultima_actividad": "2026-11-20 16:53:20",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 49.2,
+   "baseline_semanas": 5,
+   "ratio": 0.976,
+   "baseline_tool": {
+    "A": 13.4,
+    "Wo": 1.8,
+    "V": 0.8,
+    "W": 5.2,
+    "O": 28.0
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 58,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 1.8,
+   "firma": "A>O>W>V>Wo",
+   "urgencia": "Media",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída concentrada en "
+    },
+    {
+     "text": "O",
+     "tool": "O"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "Validador de Expedientes Legales (su workflow más usado, 3x)"
+    }
+   ],
+   "fortaleza_tool": "O",
+   "workflow_top": {
+    "nombre": "Validador de Expedientes Legales",
+    "veces": 3
+   },
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 7,
+     "semaforo": "sin_historial",
+     "A": 7,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 3,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 0,
+     "V": 0,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 4,
+     "semaforo": "amarillo",
+     "A": 1,
+     "Wo": 2,
+     "V": 1,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 24,
+     "semaforo": "verde",
+     "A": 3,
+     "Wo": 2,
+     "V": 5,
+     "W": 5,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 9,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 7,
+     "V": 0,
+     "W": 2,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 0,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 0,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 45,
+     "semaforo": "verde",
+     "A": 4,
+     "Wo": 0,
+     "V": 1,
+     "W": 7,
+     "O": 33,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 16,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 0,
+     "V": 1,
+     "W": 2,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 59,
+     "semaforo": "verde",
+     "A": 17,
+     "Wo": 3,
+     "V": 0,
+     "W": 1,
+     "O": 38,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 61,
+     "semaforo": "verde",
+     "A": 19,
+     "Wo": 0,
+     "V": 0,
+     "W": 2,
+     "O": 40,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 38,
+     "semaforo": "amarillo",
+     "A": 12,
+     "Wo": 3,
+     "V": 0,
+     "W": 4,
+     "O": 19,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 48,
+     "semaforo": "verde",
+     "A": 9,
+     "Wo": 3,
+     "V": 3,
+     "W": 9,
+     "O": 24,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 41,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 0,
+     "V": 0,
+     "W": 2,
+     "O": 30,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 58,
+     "semaforo": "verde",
+     "A": 18,
+     "Wo": 3,
+     "V": 1,
+     "W": 9,
+     "O": 27,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 48,
+     "semaforo": "amarillo",
+     "A": 24,
+     "Wo": 2,
+     "V": 4,
+     "W": 6,
+     "O": 12,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "dfuentes",
+   "nombre": "Diana Fuentes",
+   "nivel": "Gerente",
+   "puesto": "Gerente Contratos TI",
+   "champion": false,
+   "f_esperada": "A>W",
+   "reporta_a": "kmendez",
+   "a": 5,
+   "wo": 0,
+   "v": 1,
+   "w": 6,
+   "o": 10,
+   "total": 22,
+   "dias_activos": 4,
+   "ultima_actividad": "2026-11-20 10:49:14",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 34.8,
+   "baseline_semanas": 5,
+   "ratio": 0.632,
+   "baseline_tool": {
+    "A": 8.2,
+    "Wo": 4.4,
+    "V": 11.8,
+    "W": 5.2,
+    "O": 5.2
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 43,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 1.4,
+   "firma": "O>W>A>V",
+   "urgencia": "Media",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída concentrada en "
+    },
+    {
+     "text": "V",
+     "tool": "V"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "Validador de Expedientes Legales (su workflow más usado, 4x)"
+    }
+   ],
+   "fortaleza_tool": "V",
+   "workflow_top": {
+    "nombre": "Validador de Expedientes Legales",
+    "veces": 4
+   },
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 26,
+     "semaforo": "sin_historial",
+     "A": 0,
+     "Wo": 0,
+     "V": 14,
+     "W": 3,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 20,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 10,
+     "V": 6,
+     "W": 0,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 33,
+     "semaforo": "verde",
+     "A": 0,
+     "Wo": 10,
+     "V": 15,
+     "W": 0,
+     "O": 8,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 44,
+     "semaforo": "verde",
+     "A": 12,
+     "Wo": 10,
+     "V": 7,
+     "W": 6,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 87,
+     "semaforo": "verde",
+     "A": 6,
+     "Wo": 71,
+     "V": 2,
+     "W": 2,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 42,
+     "semaforo": "excepcion",
+     "A": 1,
+     "Wo": 28,
+     "V": 5,
+     "W": 0,
+     "O": 8,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 5,
+     "semaforo": "excepcion",
+     "A": 1,
+     "Wo": 0,
+     "V": 1,
+     "W": 0,
+     "O": 3,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 27,
+     "semaforo": "amarillo",
+     "A": 7,
+     "Wo": 16,
+     "V": 4,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 15,
+     "semaforo": "rojo",
+     "A": 13,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 37,
+     "semaforo": "amarillo",
+     "A": 18,
+     "Wo": 11,
+     "V": 0,
+     "W": 6,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 28,
+     "semaforo": "verde",
+     "A": 10,
+     "Wo": 7,
+     "V": 4,
+     "W": 4,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 32,
+     "semaforo": "verde",
+     "A": 6,
+     "Wo": 4,
+     "V": 16,
+     "W": 1,
+     "O": 5,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 41,
+     "semaforo": "verde",
+     "A": 7,
+     "Wo": 2,
+     "V": 9,
+     "W": 15,
+     "O": 8,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 30,
+     "semaforo": "amarillo",
+     "A": 4,
+     "Wo": 6,
+     "V": 15,
+     "W": 1,
+     "O": 4,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 43,
+     "semaforo": "verde",
+     "A": 14,
+     "Wo": 3,
+     "V": 15,
+     "W": 5,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 22,
+     "semaforo": "amarillo",
+     "A": 5,
+     "Wo": 0,
+     "V": 1,
+     "W": 6,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "isrodriguez",
+   "nombre": "Isis Rodríguez",
+   "nivel": "Coordinador",
+   "puesto": "Coordinadora Contratos",
+   "champion": false,
+   "f_esperada": "W>A",
+   "reporta_a": "jbueno",
+   "a": 0,
+   "wo": 7,
+   "v": 10,
+   "w": 12,
+   "o": 14,
+   "total": 43,
+   "dias_activos": 3,
+   "ultima_actividad": "2026-11-20 15:35:32",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 53.0,
+   "baseline_semanas": 5,
+   "ratio": 0.811,
+   "baseline_tool": {
+    "A": 3.8,
+    "Wo": 14.0,
+    "V": 8.0,
+    "W": 13.4,
+    "O": 13.8
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 36,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 2.4,
+   "firma": "O>W>V>Wo",
+   "urgencia": "Media",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída pareja entre "
+    },
+    {
+     "text": "Wo",
+     "tool": "Wo"
+    },
+    {
+     "text": " y "
+    },
+    {
+     "text": "A",
+     "tool": "A"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "Validador de Expedientes Legales (su workflow más usado, 7x)"
+    }
+   ],
+   "fortaleza_tool": "Wo",
+   "workflow_top": {
+    "nombre": "Validador de Expedientes Legales",
+    "veces": 7
+   },
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 160,
+     "semaforo": "sin_historial",
+     "A": 1,
+     "Wo": 120,
+     "V": 26,
+     "W": 8,
+     "O": 5,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 127,
+     "semaforo": "amarillo",
+     "A": 10,
+     "Wo": 95,
+     "V": 7,
+     "W": 6,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 34,
+     "semaforo": "rojo",
+     "A": 3,
+     "Wo": 13,
+     "V": 1,
+     "W": 5,
+     "O": 12,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 19,
+     "semaforo": "rojo",
+     "A": 1,
+     "Wo": 4,
+     "V": 0,
+     "W": 1,
+     "O": 13,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 38,
+     "semaforo": "amarillo",
+     "A": 4,
+     "Wo": 21,
+     "V": 2,
+     "W": 4,
+     "O": 7,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 38,
+     "semaforo": "amarillo",
+     "A": 14,
+     "Wo": 12,
+     "V": 0,
+     "W": 1,
+     "O": 11,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 13,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 7,
+     "V": 2,
+     "W": 1,
+     "O": 3,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 58,
+     "semaforo": "verde",
+     "A": 26,
+     "Wo": 25,
+     "V": 4,
+     "W": 1,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 31,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 0,
+     "V": 13,
+     "W": 7,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 36,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 4,
+     "V": 15,
+     "W": 9,
+     "O": 8,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 77,
+     "semaforo": "verde",
+     "A": 0,
+     "Wo": 23,
+     "V": 19,
+     "W": 24,
+     "O": 11,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 59,
+     "semaforo": "verde",
+     "A": 0,
+     "Wo": 20,
+     "V": 12,
+     "W": 17,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 61,
+     "semaforo": "verde",
+     "A": 15,
+     "Wo": 11,
+     "V": 2,
+     "W": 10,
+     "O": 23,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 32,
+     "semaforo": "amarillo",
+     "A": 4,
+     "Wo": 6,
+     "V": 2,
+     "W": 4,
+     "O": 16,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 36,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 10,
+     "V": 5,
+     "W": 12,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 43,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 7,
+     "V": 10,
+     "W": 12,
+     "O": 14,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "kmendez",
+   "nombre": "Karla Méndez",
+   "nivel": "Subdirector",
+   "puesto": "Subdirectora ENN",
+   "champion": false,
+   "f_esperada": "A>V",
+   "reporta_a": "zmanzur",
+   "a": 7,
+   "wo": 0,
+   "v": 3,
+   "w": 0,
+   "o": 13,
+   "total": 23,
+   "dias_activos": 4,
+   "ultima_actividad": "2026-11-20 12:11:44",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 53.6,
+   "baseline_semanas": 5,
+   "ratio": 0.429,
+   "baseline_tool": {
+    "A": 8.8,
+    "Wo": 7.4,
+    "V": 9.2,
+    "W": 2.2,
+    "O": 26.0
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 91,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 0.4,
+   "firma": "O>A>V",
+   "urgencia": "Alta",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída pareja entre "
+    },
+    {
+     "text": "O",
+     "tool": "O"
+    },
+    {
+     "text": " y "
+    },
+    {
+     "text": "Wo",
+     "tool": "Wo"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "O",
+     "tool": "O"
+    },
+    {
+     "text": " es su herramienta más consistente históricamente."
+    }
+   ],
+   "fortaleza_tool": "O",
+   "workflow_top": null,
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 45,
+     "semaforo": "sin_historial",
+     "A": 6,
+     "Wo": 2,
+     "V": 0,
+     "W": 0,
+     "O": 37,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 40,
+     "semaforo": "amarillo",
+     "A": 13,
+     "Wo": 3,
+     "V": 8,
+     "W": 2,
+     "O": 14,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 51,
+     "semaforo": "verde",
+     "A": 6,
+     "Wo": 17,
+     "V": 0,
+     "W": 0,
+     "O": 28,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 141,
+     "semaforo": "verde",
+     "A": 14,
+     "Wo": 71,
+     "V": 3,
+     "W": 2,
+     "O": 51,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 42,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 1,
+     "V": 7,
+     "W": 1,
+     "O": 24,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 84,
+     "semaforo": "verde",
+     "A": 14,
+     "Wo": 32,
+     "V": 5,
+     "W": 1,
+     "O": 32,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 49,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 3,
+     "V": 4,
+     "W": 1,
+     "O": 41,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 72,
+     "semaforo": "amarillo",
+     "A": 22,
+     "Wo": 10,
+     "V": 2,
+     "W": 4,
+     "O": 34,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 33,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 1,
+     "V": 0,
+     "W": 0,
+     "O": 29,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 26,
+     "semaforo": "excepcion",
+     "A": 11,
+     "Wo": 4,
+     "V": 0,
+     "W": 0,
+     "O": 11,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 57,
+     "semaforo": "amarillo",
+     "A": 12,
+     "Wo": 15,
+     "V": 5,
+     "W": 1,
+     "O": 24,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 25,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 1,
+     "V": 5,
+     "W": 0,
+     "O": 16,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 60,
+     "semaforo": "verde",
+     "A": 9,
+     "Wo": 5,
+     "V": 16,
+     "W": 1,
+     "O": 29,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 35,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 2,
+     "V": 11,
+     "W": 0,
+     "O": 20,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 91,
+     "semaforo": "verde",
+     "A": 18,
+     "Wo": 14,
+     "V": 9,
+     "W": 9,
+     "O": 41,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 23,
+     "semaforo": "amarillo",
+     "A": 7,
+     "Wo": 0,
+     "V": 3,
+     "W": 0,
+     "O": 13,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "migjaimes",
+   "nombre": "Miguel Jaimes",
+   "nivel": "Coordinador",
+   "puesto": "Coordinador Contratos",
+   "champion": false,
+   "f_esperada": "W>A",
+   "reporta_a": "alduarte",
+   "a": 5,
+   "wo": 0,
+   "v": 0,
+   "w": 4,
+   "o": 8,
+   "total": 17,
+   "dias_activos": 4,
+   "ultima_actividad": "2026-11-20 11:27:45",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 37.2,
+   "baseline_semanas": 5,
+   "ratio": 0.457,
+   "baseline_tool": {
+    "A": 14.0,
+    "Wo": 6.6,
+    "V": 3.6,
+    "W": 3.2,
+    "O": 9.8
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 35,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 1.6,
+   "firma": "O>A>W",
+   "urgencia": "Alta",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída pareja entre "
+    },
+    {
+     "text": "A",
+     "tool": "A"
+    },
+    {
+     "text": " y "
+    },
+    {
+     "text": "Wo",
+     "tool": "Wo"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "Validador de Expedientes Legales (su workflow más usado, 4x)"
+    }
+   ],
+   "fortaleza_tool": "A",
+   "workflow_top": {
+    "nombre": "Validador de Expedientes Legales",
+    "veces": 4
+   },
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 17,
+     "semaforo": "sin_historial",
+     "A": 8,
+     "Wo": 2,
+     "V": 0,
+     "W": 2,
+     "O": 5,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 23,
+     "semaforo": "verde",
+     "A": 10,
+     "Wo": 2,
+     "V": 0,
+     "W": 6,
+     "O": 5,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 21,
+     "semaforo": "verde",
+     "A": 7,
+     "Wo": 6,
+     "V": 0,
+     "W": 5,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 13,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 0,
+     "V": 1,
+     "W": 2,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 12,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 8,
+     "V": 0,
+     "W": 2,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 14,
+     "semaforo": "amarillo",
+     "A": 6,
+     "Wo": 2,
+     "V": 0,
+     "W": 2,
+     "O": 4,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 31,
+     "semaforo": "verde",
+     "A": 4,
+     "Wo": 17,
+     "V": 2,
+     "W": 2,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 77,
+     "semaforo": "verde",
+     "A": 43,
+     "Wo": 31,
+     "V": 0,
+     "W": 2,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 26,
+     "semaforo": "amarillo",
+     "A": 6,
+     "Wo": 3,
+     "V": 1,
+     "W": 0,
+     "O": 16,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 40,
+     "semaforo": "verde",
+     "A": 20,
+     "Wo": 17,
+     "V": 0,
+     "W": 1,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 50,
+     "semaforo": "verde",
+     "A": 28,
+     "Wo": 5,
+     "V": 0,
+     "W": 2,
+     "O": 15,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 40,
+     "semaforo": "amarillo",
+     "A": 20,
+     "Wo": 9,
+     "V": 1,
+     "W": 3,
+     "O": 7,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 33,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 2,
+     "V": 11,
+     "W": 3,
+     "O": 8,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 28,
+     "semaforo": "amarillo",
+     "A": 10,
+     "Wo": 7,
+     "V": 0,
+     "W": 2,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 35,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 10,
+     "V": 6,
+     "W": 6,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 17,
+     "semaforo": "amarillo",
+     "A": 5,
+     "Wo": 0,
+     "V": 0,
+     "W": 4,
+     "O": 8,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "nsotelo",
+   "nombre": "Karime Sotelo",
+   "nivel": "Líder",
+   "puesto": "Líder Contratos",
+   "champion": true,
+   "f_esperada": "W>A",
+   "reporta_a": "alduarte",
+   "a": 19,
+   "wo": 0,
+   "v": 12,
+   "w": 35,
+   "o": 15,
+   "total": 81,
+   "dias_activos": 4,
+   "ultima_actividad": "2026-11-20 01:37:57",
+   "semaforo": "verde",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 42.8,
+   "baseline_semanas": 5,
+   "ratio": 1.893,
+   "baseline_tool": {
+    "A": 15.8,
+    "Wo": 6.4,
+    "V": 12.8,
+    "W": 4.2,
+    "O": 3.6
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 77,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 1.6,
+   "firma": "W>A>O>V",
+   "urgencia": "Baja",
+   "motivo": [
+    {
+     "text": "Aumento concentrado en "
+    },
+    {
+     "text": "W",
+     "tool": "W"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "Contrato de Donación (su workflow más usado, 25x)"
+    }
+   ],
+   "fortaleza_tool": "A",
+   "workflow_top": {
+    "nombre": "Contrato de Donación",
+    "veces": 25
+   },
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 55,
+     "semaforo": "sin_historial",
+     "A": 10,
+     "Wo": 15,
+     "V": 19,
+     "W": 5,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 8,
+     "semaforo": "rojo",
+     "A": 1,
+     "Wo": 4,
+     "V": 0,
+     "W": 1,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 42,
+     "semaforo": "excepcion",
+     "A": 15,
+     "Wo": 3,
+     "V": 22,
+     "W": 2,
+     "O": 0,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 44,
+     "semaforo": "verde",
+     "A": 19,
+     "Wo": 10,
+     "V": 6,
+     "W": 6,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 45,
+     "semaforo": "verde",
+     "A": 15,
+     "Wo": 14,
+     "V": 9,
+     "W": 3,
+     "O": 4,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 29,
+     "semaforo": "amarillo",
+     "A": 12,
+     "Wo": 10,
+     "V": 0,
+     "W": 2,
+     "O": 5,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 27,
+     "semaforo": "amarillo",
+     "A": 6,
+     "Wo": 9,
+     "V": 5,
+     "W": 3,
+     "O": 4,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 30,
+     "semaforo": "amarillo",
+     "A": 19,
+     "Wo": 8,
+     "V": 1,
+     "W": 2,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 25,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 0,
+     "V": 1,
+     "W": 9,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 35,
+     "semaforo": "verde",
+     "A": 15,
+     "Wo": 7,
+     "V": 6,
+     "W": 3,
+     "O": 4,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 25,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 7,
+     "V": 9,
+     "W": 4,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 47,
+     "semaforo": "verde",
+     "A": 17,
+     "Wo": 12,
+     "V": 6,
+     "W": 6,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 38,
+     "semaforo": "verde",
+     "A": 12,
+     "Wo": 1,
+     "V": 13,
+     "W": 6,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 27,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 9,
+     "V": 10,
+     "W": 3,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 77,
+     "semaforo": "verde",
+     "A": 45,
+     "Wo": 3,
+     "V": 26,
+     "W": 2,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 81,
+     "semaforo": "verde",
+     "A": 19,
+     "Wo": 0,
+     "V": 12,
+     "W": 35,
+     "O": 15,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "rodosuna",
+   "nombre": "Rodolfo Osuna",
+   "nivel": "Gerente",
+   "puesto": "Gerente Contratos",
+   "champion": false,
+   "f_esperada": "A>W>V",
+   "reporta_a": "kmendez",
+   "a": 9,
+   "wo": 1,
+   "v": 0,
+   "w": 0,
+   "o": 4,
+   "total": 14,
+   "dias_activos": 3,
+   "ultima_actividad": "2026-11-20 11:32:45",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 17.2,
+   "baseline_semanas": 5,
+   "ratio": 0.814,
+   "baseline_tool": {
+    "A": 5.0,
+    "Wo": 3.2,
+    "V": 3.2,
+    "W": 0.0,
+    "O": 5.8
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 12,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 0.0,
+   "firma": "A>O>Wo",
+   "urgencia": "Media",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída pareja entre "
+    },
+    {
+     "text": "V",
+     "tool": "V"
+    },
+    {
+     "text": " y "
+    },
+    {
+     "text": "Wo",
+     "tool": "Wo"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "O",
+     "tool": "O"
+    },
+    {
+     "text": " es su herramienta más consistente históricamente."
+    }
+   ],
+   "fortaleza_tool": "O",
+   "workflow_top": null,
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 27,
+     "semaforo": "sin_historial",
+     "A": 4,
+     "Wo": 7,
+     "V": 14,
+     "W": 0,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 20,
+     "semaforo": "amarillo",
+     "A": 13,
+     "Wo": 3,
+     "V": 2,
+     "W": 0,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 33,
+     "semaforo": "verde",
+     "A": 6,
+     "Wo": 21,
+     "V": 3,
+     "W": 0,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 38,
+     "semaforo": "verde",
+     "A": 8,
+     "Wo": 15,
+     "V": 5,
+     "W": 0,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 23,
+     "semaforo": "amarillo",
+     "A": 8,
+     "Wo": 14,
+     "V": 0,
+     "W": 0,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 13,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 5,
+     "V": 3,
+     "W": 0,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 15,
+     "semaforo": "amarillo",
+     "A": 8,
+     "Wo": 5,
+     "V": 1,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 10,
+     "semaforo": "amarillo",
+     "A": 5,
+     "Wo": 2,
+     "V": 3,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 16,
+     "semaforo": "amarillo",
+     "A": 5,
+     "Wo": 5,
+     "V": 3,
+     "W": 0,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 17,
+     "semaforo": "verde",
+     "A": 4,
+     "Wo": 3,
+     "V": 4,
+     "W": 0,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 26,
+     "semaforo": "verde",
+     "A": 5,
+     "Wo": 3,
+     "V": 8,
+     "W": 0,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 24,
+     "semaforo": "verde",
+     "A": 7,
+     "Wo": 7,
+     "V": 5,
+     "W": 0,
+     "O": 5,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 13,
+     "semaforo": "amarillo",
+     "A": 3,
+     "Wo": 4,
+     "V": 3,
+     "W": 0,
+     "O": 3,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 11,
+     "semaforo": "amarillo",
+     "A": 1,
+     "Wo": 1,
+     "V": 0,
+     "W": 0,
+     "O": 9,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 12,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 1,
+     "V": 0,
+     "W": 0,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 14,
+     "semaforo": "amarillo",
+     "A": 9,
+     "Wo": 1,
+     "V": 0,
+     "W": 0,
+     "O": 4,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "rrcubillo",
+   "nombre": "Raquel Reyes Cubillo",
+   "nivel": "Gerente",
+   "puesto": "Gerente Arrendamientos (Inmuebles)",
+   "champion": false,
+   "f_esperada": "A>W",
+   "reporta_a": "kmendez",
+   "a": 0,
+   "wo": 5,
+   "v": 6,
+   "w": 0,
+   "o": 0,
+   "total": 11,
+   "dias_activos": 3,
+   "ultima_actividad": "2026-11-20 12:39:06",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 0,
+    "usadas": 5,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 23.6,
+   "baseline_semanas": 5,
+   "ratio": 0.466,
+   "baseline_tool": {
+    "A": 5.0,
+    "Wo": 3.8,
+    "V": 7.8,
+    "W": 2.2,
+    "O": 4.8
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 27,
+   "racha": 5,
+   "naCiclo": false,
+   "diversidadWf": 0.8,
+   "firma": "V>Wo",
+   "urgencia": "Alta",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída pareja entre "
+    },
+    {
+     "text": "A",
+     "tool": "A"
+    },
+    {
+     "text": " y "
+    },
+    {
+     "text": "O",
+     "tool": "O"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "V",
+     "tool": "V"
+    },
+    {
+     "text": " es su herramienta más consistente históricamente."
+    }
+   ],
+   "fortaleza_tool": "V",
+   "workflow_top": null,
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 17,
+     "semaforo": "sin_historial",
+     "A": 6,
+     "Wo": 7,
+     "V": 2,
+     "W": 2,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 22,
+     "semaforo": "verde",
+     "A": 7,
+     "Wo": 11,
+     "V": 2,
+     "W": 1,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 10,
+     "semaforo": "amarillo",
+     "A": 4,
+     "Wo": 4,
+     "V": 1,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 35,
+     "semaforo": "verde",
+     "A": 8,
+     "Wo": 20,
+     "V": 7,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 17,
+     "semaforo": "amarillo",
+     "A": 4,
+     "Wo": 8,
+     "V": 2,
+     "W": 2,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 14,
+     "semaforo": "amarillo",
+     "A": 6,
+     "Wo": 4,
+     "V": 3,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 7,
+     "semaforo": "rojo",
+     "A": 4,
+     "Wo": 0,
+     "V": 2,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 13,
+     "semaforo": "amarillo",
+     "A": 5,
+     "Wo": 5,
+     "V": 2,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 17,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 4,
+     "V": 6,
+     "W": 5,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 11,
+     "semaforo": "amarillo",
+     "A": 2,
+     "Wo": 2,
+     "V": 4,
+     "W": 1,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 27,
+     "semaforo": "verde",
+     "A": 10,
+     "Wo": 8,
+     "V": 8,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 33,
+     "semaforo": "verde",
+     "A": 7,
+     "Wo": 0,
+     "V": 14,
+     "W": 5,
+     "O": 7,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 11,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 5,
+     "V": 3,
+     "W": 2,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 20,
+     "semaforo": "verde",
+     "A": 2,
+     "Wo": 3,
+     "V": 8,
+     "W": 1,
+     "O": 6,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 27,
+     "semaforo": "verde",
+     "A": 6,
+     "Wo": 3,
+     "V": 6,
+     "W": 2,
+     "O": 10,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 11,
+     "semaforo": "amarillo",
+     "A": 0,
+     "Wo": 5,
+     "V": 6,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  },
+  {
+   "usuario": "soochoa",
+   "nombre": "Sofía Ochoa",
+   "nivel": "Coordinador",
+   "puesto": "Coordinadora Jurídico Corporativo",
+   "champion": false,
+   "f_esperada": "W>A",
+   "reporta_a": "dfuentes",
+   "a": 6,
+   "wo": 6,
+   "v": 0,
+   "w": 1,
+   "o": 21,
+   "total": 34,
+   "dias_activos": 4,
+   "ultima_actividad": "2026-11-20 14:40:09",
+   "semaforo": "amarillo",
+   "en_excepcion": false,
+   "transicion": false,
+   "baseline_previa": false,
+   "base_detalle": {
+    "sin_conteo": 1,
+    "usadas": 4,
+    "rango_usado": "12 oct-13 nov",
+    "nuevas": null
+   },
+   "baseline": 64.5,
+   "baseline_semanas": 4,
+   "ratio": 0.527,
+   "baseline_tool": {
+    "A": 2.5,
+    "Wo": 18.8,
+    "V": 9.8,
+    "W": 11.5,
+    "O": 22.0
+   },
+   "excepcion_actual": {
+    "dias_habiles": 4,
+    "dias_ausente": 0,
+    "tipos": [],
+    "por_tipo": {},
+    "feriados": [
+     "2026-11-16"
+    ],
+    "es_excepcion": false,
+    "transicion": false,
+    "de_sd": false
+   },
+   "post_excepcion": false,
+   "total_anterior": 26,
+   "racha": 1,
+   "naCiclo": false,
+   "diversidadWf": 0.8,
+   "firma": "O>A>Wo>W",
+   "urgencia": "Media",
+   "motivo": [
+    {
+     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
+    },
+    {
+     "text": "Caída pareja entre "
+    },
+    {
+     "text": "Wo",
+     "tool": "Wo"
+    },
+    {
+     "text": " y "
+    },
+    {
+     "text": "W",
+     "tool": "W"
+    },
+    {
+     "text": "."
+    }
+   ],
+   "fortaleza": [
+    {
+     "text": "Validador de Expedientes Legales (su workflow más usado, 1x)"
+    }
+   ],
+   "fortaleza_tool": "O",
+   "workflow_top": {
+    "nombre": "Validador de Expedientes Legales",
+    "veces": 1
+   },
+   "historial": [
+    {
+     "corte": "3-7 ago 2026",
+     "viernes": "2026-08-07",
+     "con_datos": true,
+     "total": 0,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "10-14 ago 2026",
+     "viernes": "2026-08-14",
+     "con_datos": true,
+     "total": 0,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "17-21 ago 2026",
+     "viernes": "2026-08-21",
+     "con_datos": true,
+     "total": 0,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "24-28 ago 2026",
+     "viernes": "2026-08-28",
+     "con_datos": true,
+     "total": 51,
+     "semaforo": "sin_historial",
+     "A": 17,
+     "Wo": 24,
+     "V": 0,
+     "W": 10,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "31 ago-4 sep 2026",
+     "viernes": "2026-09-04",
+     "con_datos": true,
+     "total": 57,
+     "semaforo": "verde",
+     "A": 49,
+     "Wo": 3,
+     "V": 4,
+     "W": 1,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "7-11 sep 2026",
+     "viernes": "2026-09-11",
+     "con_datos": true,
+     "total": 51,
+     "semaforo": "amarillo",
+     "A": 25,
+     "Wo": 19,
+     "V": 0,
+     "W": 6,
+     "O": 1,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "14-18 sep 2026",
+     "viernes": "2026-09-18",
+     "con_datos": true,
+     "total": 21,
+     "semaforo": "rojo",
+     "A": 5,
+     "Wo": 13,
+     "V": 1,
+     "W": 0,
+     "O": 2,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "21-25 sep 2026",
+     "viernes": "2026-09-25",
+     "con_datos": true,
+     "total": 11,
+     "semaforo": "rojo",
+     "A": 11,
+     "Wo": 0,
+     "V": 0,
+     "W": 0,
+     "O": 0,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": true
+    },
+    {
+     "corte": "28 sep-2 oct 2026",
+     "viernes": "2026-10-02",
+     "con_datos": true,
+     "total": 61,
+     "semaforo": "verde",
+     "A": 3,
+     "Wo": 4,
+     "V": 22,
+     "W": 18,
+     "O": 14,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "5-9 oct 2026",
+     "viernes": "2026-10-09",
+     "con_datos": true,
+     "total": 50,
+     "semaforo": "verde",
+     "A": 11,
+     "Wo": 10,
+     "V": 9,
+     "W": 5,
+     "O": 15,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "con_datos": true,
+     "total": 100,
+     "semaforo": "verde",
+     "A": 1,
+     "Wo": 10,
+     "V": 27,
+     "W": 40,
+     "O": 22,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "con_datos": true,
+     "total": 54,
+     "semaforo": "verde",
+     "A": 3,
+     "Wo": 22,
+     "V": 12,
+     "W": 0,
+     "O": 17,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "con_datos": true,
+     "total": 78,
+     "semaforo": "verde",
+     "A": 5,
+     "Wo": 39,
+     "V": 0,
+     "W": 1,
+     "O": 33,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "con_datos": true,
+     "total": 18,
+     "semaforo": "excepcion",
+     "A": 0,
+     "Wo": 5,
+     "V": 0,
+     "W": 0,
+     "O": 13,
+     "excepcion": true,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "con_datos": true,
+     "total": 26,
+     "semaforo": "rojo",
+     "A": 1,
+     "Wo": 4,
+     "V": 0,
+     "W": 5,
+     "O": 16,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "con_datos": true,
+     "total": 34,
+     "semaforo": "amarillo",
+     "A": 6,
+     "Wo": 6,
+     "V": 0,
+     "W": 1,
+     "O": 21,
+     "excepcion": false,
+     "cuenta_en_base": false,
+     "semilla": false
+    }
+   ]
+  }
+ ]
+}

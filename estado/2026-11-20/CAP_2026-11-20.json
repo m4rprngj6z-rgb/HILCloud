@@ -1,0 +1,1499 @@
+{
+ "corte_viernes": "2026-11-20",
+ "avisos_fijos": [],
+ "semanas": 8,
+ "personas": 65,
+ "equipos": [
+  {
+   "sd": "ENN",
+   "personas": 9,
+   "acc_ppw": 37.7,
+   "mezcla": {
+    "A": 23,
+    "Wo": 15,
+    "V": 16,
+    "W": 13,
+    "O": 32
+   },
+   "fortaleza": "O",
+   "hueco": "W"
+  },
+  {
+   "sd": "CN",
+   "personas": 15,
+   "acc_ppw": 28.6,
+   "mezcla": {
+    "A": 43,
+    "Wo": 12,
+    "V": 13,
+    "W": 11,
+    "O": 21
+   },
+   "fortaleza": "A",
+   "hueco": "W"
+  },
+  {
+   "sd": "PLD",
+   "personas": 19,
+   "acc_ppw": 14.6,
+   "mezcla": {
+    "A": 44,
+    "Wo": 17,
+    "V": 5,
+    "W": 13,
+    "O": 22
+   },
+   "fortaleza": "A",
+   "hueco": "V"
+  },
+  {
+   "sd": "GC",
+   "personas": 7,
+   "acc_ppw": 14.0,
+   "mezcla": {
+    "A": 44,
+    "Wo": 28,
+    "V": 8,
+    "W": 11,
+    "O": 9
+   },
+   "fortaleza": "A",
+   "hueco": "V"
+  },
+  {
+   "sd": "JC",
+   "personas": 7,
+   "acc_ppw": 14.7,
+   "mezcla": {
+    "A": 32,
+    "Wo": 19,
+    "V": 22,
+    "W": 7,
+    "O": 20
+   },
+   "fortaleza": "A",
+   "hueco": "W"
+  },
+  {
+   "sd": "RL",
+   "personas": 8,
+   "acc_ppw": 8.8,
+   "mezcla": {
+    "A": 57,
+    "Wo": 4,
+    "V": 6,
+    "W": 18,
+    "O": 15
+   },
+   "fortaleza": "A",
+   "hueco": "Wo"
+  }
+ ],
+ "champions": [
+  {
+   "nombre": "Karime Sotelo",
+   "sd": "ENN",
+   "acc_semana": 44.4,
+   "mezcla": {
+    "A": 34,
+    "Wo": 11,
+    "V": 23,
+    "W": 19,
+    "O": 12
+   },
+   "fortaleza": "A",
+   "div_wf": 1.6
+  },
+  {
+   "nombre": "Jorge Belloc",
+   "sd": "CN",
+   "acc_semana": 26.1,
+   "mezcla": {
+    "A": 11,
+    "Wo": 10,
+    "V": 54,
+    "W": 15,
+    "O": 10
+   },
+   "fortaleza": "V",
+   "div_wf": 0.2
+  },
+  {
+   "nombre": "Gustavo Bernal",
+   "sd": "PLD",
+   "acc_semana": 12.9,
+   "mezcla": {
+    "A": 45,
+    "Wo": 2,
+    "V": 47,
+    "W": 5,
+    "O": 2
+   },
+   "fortaleza": "V",
+   "div_wf": 0.0
+  },
+  {
+   "nombre": "Alejandra Mireles",
+   "sd": "GC",
+   "acc_semana": 19.1,
+   "mezcla": {
+    "A": 32,
+    "Wo": 7,
+    "V": 9,
+    "W": 35,
+    "O": 16
+   },
+   "fortaleza": "W",
+   "div_wf": 0.5
+  },
+  {
+   "nombre": "Amed Hernández",
+   "sd": "JC",
+   "acc_semana": 16.4,
+   "mezcla": {
+    "A": 60,
+    "Wo": 0,
+    "V": 29,
+    "W": 0,
+    "O": 11
+   },
+   "fortaleza": "A",
+   "div_wf": 0.0
+  },
+  {
+   "nombre": "Jean Cub Nájera",
+   "sd": "RL",
+   "acc_semana": 10.6,
+   "mezcla": {
+    "A": 18,
+    "Wo": 1,
+    "V": 0,
+    "W": 62,
+    "O": 19
+   },
+   "fortaleza": "W",
+   "div_wf": 2.0
+  }
+ ],
+ "herramientas": [
+  {
+   "herramienta": "A",
+   "nombre": "Assistant",
+   "champion": {
+    "nombre": "Karime Sotelo",
+    "sd": "ENN",
+    "por_semana": 15.2
+   },
+   "referente": {
+    "nombre": "Javier García",
+    "sd": "CN",
+    "nivel": "Gerente",
+    "por_semana": 32.0,
+    "es_champion": false
+   },
+   "sin_uso": 0
+  },
+  {
+   "herramienta": "Wo",
+   "nombre": "Word",
+   "champion": {
+    "nombre": "Karime Sotelo",
+    "sd": "ENN",
+    "por_semana": 4.9
+   },
+   "referente": {
+    "nombre": "Ana Karen Salinas",
+    "sd": "CN",
+    "nivel": "Coordinador",
+    "por_semana": 28.0,
+    "es_champion": false
+   },
+   "sin_uso": 10
+  },
+  {
+   "herramienta": "V",
+   "nombre": "Vault",
+   "champion": {
+    "nombre": "Jorge Belloc",
+    "sd": "CN",
+    "por_semana": 14.1
+   },
+   "referente": {
+    "nombre": "Javier García",
+    "sd": "CN",
+    "nivel": "Gerente",
+    "por_semana": 14.2,
+    "es_champion": false
+   },
+   "sin_uso": 22
+  },
+  {
+   "herramienta": "W",
+   "nombre": "Workflow",
+   "champion": {
+    "nombre": "Karime Sotelo",
+    "sd": "ENN",
+    "por_semana": 8.5
+   },
+   "referente": {
+    "nombre": "Janis Pérez",
+    "sd": "CN",
+    "nivel": "Líder",
+    "por_semana": 9.2,
+    "es_champion": false
+   },
+   "sin_uso": 14
+  },
+  {
+   "herramienta": "O",
+   "nombre": "Outlook",
+   "champion": {
+    "nombre": "Karime Sotelo",
+    "sd": "ENN",
+    "por_semana": 5.4
+   },
+   "referente": {
+    "nombre": "Karla Méndez",
+    "sd": "ENN",
+    "nivel": "Subdirector",
+    "por_semana": 25.8,
+    "es_champion": false
+   },
+   "sin_uso": 9
+  }
+ ],
+ "rangos": [
+  {
+   "nivel": "Subdirector",
+   "personas": 5,
+   "acc_ppw": 21.0,
+   "mezcla": {
+    "A": 39,
+    "Wo": 8,
+    "V": 12,
+    "W": 2,
+    "O": 39
+   },
+   "esperada": "A>V",
+   "sin_uso": {
+    "A": 0,
+    "Wo": 2,
+    "V": 2,
+    "W": 4,
+    "O": 0
+   },
+   "necesidad": "V",
+   "sin_necesidad": 2
+  },
+  {
+   "nivel": "Gerente",
+   "personas": 22,
+   "acc_ppw": 21.7,
+   "mezcla": {
+    "A": 42,
+    "Wo": 14,
+    "V": 13,
+    "W": 6,
+    "O": 25
+   },
+   "esperada": "A>W",
+   "sin_uso": {
+    "A": 0,
+    "Wo": 4,
+    "V": 7,
+    "W": 7,
+    "O": 2
+   },
+   "necesidad": "W",
+   "sin_necesidad": 7
+  },
+  {
+   "nivel": "Líder",
+   "personas": 14,
+   "acc_ppw": 18.0,
+   "mezcla": {
+    "A": 37,
+    "Wo": 10,
+    "V": 15,
+    "W": 21,
+    "O": 17
+   },
+   "esperada": "W>A",
+   "sin_uso": {
+    "A": 0,
+    "Wo": 1,
+    "V": 2,
+    "W": 1,
+    "O": 3
+   },
+   "necesidad": "W",
+   "sin_necesidad": 1
+  },
+  {
+   "nivel": "Coordinador",
+   "personas": 22,
+   "acc_ppw": 21.6,
+   "mezcla": {
+    "A": 34,
+    "Wo": 21,
+    "V": 9,
+    "W": 16,
+    "O": 21
+   },
+   "esperada": "W>A",
+   "sin_uso": {
+    "A": 0,
+    "Wo": 3,
+    "V": 9,
+    "W": 0,
+    "O": 3
+   },
+   "necesidad": "W",
+   "sin_necesidad": 0
+  }
+ ],
+ "rangos_fuera": 2,
+ "sin_outlook": 9,
+ "alertas_personas": [
+  {
+   "nombre": "Isis Rodríguez",
+   "sd": "ENN",
+   "nivel": "Coordinador",
+   "champion": false,
+   "senales": [
+    {
+     "senal": "Instrucciones mínimas",
+     "detalle": "instrucción inicial de 14 palabras en promedio (6 hilos)",
+     "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+    }
+   ]
+  },
+  {
+   "nombre": "Gustavo Bernal",
+   "sd": "PLD",
+   "nivel": "Líder",
+   "champion": true,
+   "senales": [
+    {
+     "senal": "Tarea repetida en Assistant",
+     "detalle": "31 de 44 hilos arrancan igual: \"A continuación te comparto una lista de nombres...\"",
+     "follow_up": "Convertir esa tarea en un Workflow con un experto de Workflow."
+    }
+   ]
+  },
+  {
+   "nombre": "Diana Laura Mendoza Osorio",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "champion": false,
+   "senales": [
+    {
+     "senal": "Instrucciones mínimas",
+     "detalle": "instrucción inicial de 4 palabras en promedio (11 hilos)",
+     "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+    }
+   ]
+  },
+  {
+   "nombre": "Gabriela Mejía Guerrero",
+   "sd": "PLD",
+   "nivel": "Gerente",
+   "champion": false,
+   "senales": [
+    {
+     "senal": "Instrucciones mínimas",
+     "detalle": "instrucción inicial de 12 palabras en promedio (21 hilos)",
+     "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+    }
+   ]
+  },
+  {
+   "nombre": "Jesús Paúl Pallares",
+   "sd": "PLD",
+   "nivel": "Coordinador",
+   "champion": false,
+   "senales": [
+    {
+     "senal": "Tarea repetida en Assistant",
+     "detalle": "37 de 54 hilos arrancan igual: \"Dame: 1. Tipo de entidad, fecha de constitución,...\"",
+     "follow_up": "Convertir esa tarea en un Workflow con un experto de Workflow."
+    }
+   ]
+  },
+  {
+   "nombre": "Cristian Fernández",
+   "sd": "JC",
+   "nivel": "Coordinador",
+   "champion": false,
+   "senales": [
+    {
+     "senal": "Tarea repetida en Assistant",
+     "detalle": "14 de 22 hilos arrancan igual: \"Analiza los documentos adjuntos e identifica, con base...\"",
+     "follow_up": "Convertir esa tarea en un Workflow con un experto de Workflow."
+    }
+   ]
+  },
+  {
+   "nombre": "Valeria Cruz",
+   "sd": "RL",
+   "nivel": "Líder",
+   "champion": false,
+   "senales": [
+    {
+     "senal": "Instrucciones mínimas",
+     "detalle": "instrucción inicial de 10.5 palabras en promedio (20 hilos)",
+     "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+    }
+   ]
+  }
+ ],
+ "alertas_sd": [
+  {
+   "sd": "PLD",
+   "personas": 4,
+   "de": 19,
+   "champion": "Gustavo Bernal"
+  }
+ ],
+ "assistant_calidad": {
+  "evaluadas": 63,
+  "tarea_repetida": [
+   {
+    "nombre": "Jesús Paúl Pallares",
+    "sd": "PLD",
+    "nivel": "Coordinador",
+    "hilos": 54,
+    "hilos_repetidos": 37,
+    "plantilla": "Dame: 1. Tipo de entidad, fecha de constitución,",
+    "pal_inicial": 75.0,
+    "tarea_repetida": true,
+    "instrucciones_minimas": false,
+    "workflow_escrito": 0,
+    "negativos": 0
+   },
+   {
+    "nombre": "Gustavo Bernal",
+    "sd": "PLD",
+    "nivel": "Líder",
+    "hilos": 44,
+    "hilos_repetidos": 31,
+    "plantilla": "A continuación te comparto una lista de nombres",
+    "pal_inicial": 114.5,
+    "tarea_repetida": true,
+    "instrucciones_minimas": false,
+    "workflow_escrito": 0,
+    "negativos": 0
+   },
+   {
+    "nombre": "Cristian Fernández",
+    "sd": "JC",
+    "nivel": "Coordinador",
+    "hilos": 22,
+    "hilos_repetidos": 14,
+    "plantilla": "Analiza los documentos adjuntos e identifica, con base",
+    "pal_inicial": 69.0,
+    "tarea_repetida": true,
+    "instrucciones_minimas": false,
+    "workflow_escrito": 0,
+    "negativos": 0
+   }
+  ],
+  "instrucciones_minimas": [
+   {
+    "nombre": "Isis Rodríguez",
+    "sd": "ENN",
+    "nivel": "Coordinador",
+    "hilos": 6,
+    "hilos_repetidos": 0,
+    "plantilla": null,
+    "pal_inicial": 14.0,
+    "tarea_repetida": false,
+    "instrucciones_minimas": true,
+    "workflow_escrito": 0,
+    "negativos": 0
+   },
+   {
+    "nombre": "Diana Laura Mendoza Osorio",
+    "sd": "PLD",
+    "nivel": "Coordinador",
+    "hilos": 11,
+    "hilos_repetidos": 0,
+    "plantilla": null,
+    "pal_inicial": 4.0,
+    "tarea_repetida": false,
+    "instrucciones_minimas": true,
+    "workflow_escrito": 0,
+    "negativos": 0
+   },
+   {
+    "nombre": "Gabriela Mejía Guerrero",
+    "sd": "PLD",
+    "nivel": "Gerente",
+    "hilos": 21,
+    "hilos_repetidos": 0,
+    "plantilla": null,
+    "pal_inicial": 12.0,
+    "tarea_repetida": false,
+    "instrucciones_minimas": true,
+    "workflow_escrito": 0,
+    "negativos": 0
+   },
+   {
+    "nombre": "Valeria Cruz",
+    "sd": "RL",
+    "nivel": "Líder",
+    "hilos": 20,
+    "hilos_repetidos": 0,
+    "plantilla": null,
+    "pal_inicial": 10.5,
+    "tarea_repetida": false,
+    "instrucciones_minimas": true,
+    "workflow_escrito": 0,
+    "negativos": 0
+   }
+  ]
+ },
+ "calendario": [
+  {
+   "fecha": "2026-10-08",
+   "fecha_txt": "Jue 8 oct",
+   "tema": "Harvey en Outlook",
+   "herramienta": "O",
+   "coordina": "Alejandra Mireles (GC)",
+   "expertos": [
+    "Karla Méndez (ENN, 25.8 por semana)",
+    "Alfredo Duarte (ENN, 25 por semana)",
+    "Sofía Ochoa (ENN, 17.2 por semana)"
+   ],
+   "niveles": [
+    "Coordinador",
+    "Gerente",
+    "Líder",
+    "Subdirector"
+   ],
+   "estado": "Confirmada",
+   "coordina_uid": "amireles",
+   "encuesta": {
+    "estado": "cerrada",
+    "nota": "22 respuestas; infografía enviada 20 oct"
+   },
+   "publico": 63,
+   "publico_sin_uso": 8,
+   "urgentes": [
+    {
+     "nombre": "Javier García",
+     "sd": "CN",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Outlook; 51.5 acciones por semana en otras herramientas"
+    },
+    {
+     "nombre": "Ana Karen Martínez",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Outlook; 18.2 acciones por semana en otras herramientas"
+    },
+    {
+     "nombre": "Andrés Quintero",
+     "sd": "JC",
+     "nivel": "Líder",
+     "motivo": "sin uso de Outlook; 10.9 acciones por semana en otras herramientas"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-12",
+   "fecha_txt": "Jue 15 oct",
+   "tema": "Workflow: de la tarea repetida al workflow",
+   "herramienta": "W",
+   "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+   "niveles": [
+    "Coordinador",
+    "Líder",
+    "Gerente"
+   ],
+   "estado": "Propuesta",
+   "coordina_uid": "jbueno",
+   "nota": "Jean Cub Nájera no puede esta semana; la da Tony (12 oct 2026). Jean conserva su lugar en la rotación. Expertos = guías de mesa (handoff 14 oct).",
+   "dia": "2026-10-15",
+   "fijo": true,
+   "apoyo_uid": [
+    "nsotelo"
+   ],
+   "expertos_uid": [
+    "lesespinoza",
+    "aksalinas",
+    "kaparicio"
+   ],
+   "encuesta": {
+    "estado": "cerrada",
+    "nota": "Enviada mar 20 oct; cerró 23 oct; 8 respuestas (5 asistentes). Resultados en BITACORA 30 oct."
+   },
+   "publico": 58,
+   "publico_sin_uso": 8,
+   "urgentes": [
+    {
+     "nombre": "Jesús Paúl Pallares",
+     "sd": "PLD",
+     "nivel": "Coordinador",
+     "motivo": "repite la misma tarea en Assistant en 37 de 54 hilos"
+    },
+    {
+     "nombre": "Gustavo Bernal",
+     "sd": "PLD",
+     "nivel": "Líder",
+     "motivo": "repite la misma tarea en Assistant en 31 de 44 hilos"
+    },
+    {
+     "nombre": "Cristian Fernández",
+     "sd": "JC",
+     "nivel": "Coordinador",
+     "motivo": "repite la misma tarea en Assistant en 14 de 22 hilos"
+    }
+   ],
+   "expertos": [
+    "Leslie Espinoza (CN, 8.5 por semana)",
+    "Ana Karen Salinas (CN, 5.8 por semana)",
+    "Karla Stephanie Aparicio González (PLD, 8.8 por semana)"
+   ]
+  },
+  {
+   "fecha": "2026-10-19",
+   "fecha_txt": "Semana 19-23 oct",
+   "tema": "Word",
+   "herramienta": "Wo",
+   "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+   "niveles": [
+    "Gerente",
+    "Líder"
+   ],
+   "estado": "Confirmada",
+   "nota": "La da Karime Sotelo sola, Tony de respaldo. Jue 22 oct, 13:00, enteramente remota. Expertos: Heriberto Falcón, María Yesenia Álvarez y Miguel Jaimes (entra por Adriana Rodríguez, ocupada en el horario; Tony, 22 oct) (ConCrédito, remota desde Culiacán; guía un equipo en línea) (Tony, 20 oct 2026).",
+   "fijo": true,
+   "coordina_uid": "nsotelo",
+   "apoyo_uid": [
+    "jbueno"
+   ],
+   "expertos_uid": [
+    "hfalcon",
+    "myalvarezf",
+    "migjaimes"
+   ],
+   "dia": "2026-10-22",
+   "hora": "13:00",
+   "modalidad": "Remota",
+   "encuesta": {
+    "estado": "cerrada",
+    "nota": "Enviada mar 27 oct; 15 respuestas (12 asistentes). Resultados en BITACORA 30 oct."
+   },
+   "publico": 36,
+   "publico_sin_uso": 5,
+   "urgentes": [
+    {
+     "nombre": "Alonso Ixta",
+     "sd": "CN",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Word; 34.8 acciones por semana en otras herramientas"
+    },
+    {
+     "nombre": "Amed Hernández",
+     "sd": "JC",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Word; 16.4 acciones por semana en otras herramientas"
+    },
+    {
+     "nombre": "Ana Lilia Ramírez Barranco",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Word; 13 acciones por semana en otras herramientas"
+    }
+   ],
+   "expertos": [
+    "Heriberto Falcón (PLD, 9.2 por semana)",
+    "María Yesenia Álvarez (GC, 9.6 por semana)",
+    "Miguel Jaimes (ENN, 6.6 por semana)"
+   ]
+  },
+  {
+   "fecha": "2026-10-26",
+   "fecha_txt": "Semana 26-30 oct",
+   "tema": "Vault: repositorios y bases compartidas",
+   "herramienta": "V",
+   "coordina": "Jorge Belloc (CN)",
+   "niveles": [
+    "Gerente",
+    "Subdirector"
+   ],
+   "estado": "Confirmada",
+   "coordina_uid": "jbelloc",
+   "expertos_uid": [
+    "jgsantillan"
+   ],
+   "dia": "2026-10-29",
+   "hora": "13:00",
+   "fijo": true,
+   "nota": "Coordina Jorge Belloc (55% de su uso es Vault), experto Javier García, su Gerente; Tony lo acordó con Javier (20 oct 2026). Borrador: presentaciones/sesion_vault.js.",
+   "encuesta": {
+    "estado": "enviada",
+    "nota": "Enviada mar 3 nov 2026 (Tony), anónima, con evaluación de Jorge Belloc y Javier García."
+   },
+   "publico": 27,
+   "publico_sin_uso": 9,
+   "urgentes": [
+    {
+     "nombre": "Gabriela Cadena",
+     "sd": "PLD",
+     "nivel": "Subdirector",
+     "motivo": "sin uso de Vault; 20.6 acciones por semana en otras herramientas"
+    },
+    {
+     "nombre": "Ana Karen Martínez",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Vault; 18.2 acciones por semana en otras herramientas"
+    },
+    {
+     "nombre": "Gabriela Mejía Guerrero",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "motivo": "sin uso de Vault; 17.8 acciones por semana en otras herramientas"
+    }
+   ],
+   "expertos": [
+    "Javier García (CN, 14.2 por semana)"
+   ]
+  },
+  {
+   "fecha": "2026-11-02",
+   "fecha_txt": "Jue 5 nov",
+   "dia": "2026-11-05",
+   "hora": "13:00",
+   "tema": "Assistant: instrucciones que sí funcionan (3P)",
+   "herramienta": "A",
+   "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+   "coordina_uid": "jbueno",
+   "expertos_uid": [
+    "radimas",
+    "imbecerra",
+    "larrazola"
+   ],
+   "niveles": [
+    "Coordinador",
+    "Gerente",
+    "Líder",
+    "Subdirector",
+    "Analista"
+   ],
+   "estado": "Confirmada",
+   "nota": "La da Tony (30 oct 2026) en lugar de Karime. Expertos propuestos el 20 oct (Raúl Dimas, Israel Márquez, Lucía Arrazola), sin confirmar; Israel quedó en rojo en el corte del 30 oct.",
+   "encuesta": {
+    "estado": "por enviar"
+   },
+   "fijo": true,
+   "publico": 64,
+   "publico_sin_uso": 4,
+   "urgentes": [
+    {
+     "nombre": "Gabriela Mejía Guerrero",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "motivo": "instrucción inicial de 12 palabras en promedio (21 hilos)"
+    },
+    {
+     "nombre": "Valeria Cruz",
+     "sd": "RL",
+     "nivel": "Líder",
+     "motivo": "instrucción inicial de 10.5 palabras en promedio (20 hilos)"
+    },
+    {
+     "nombre": "Diana Laura Mendoza Osorio",
+     "sd": "PLD",
+     "nivel": "Coordinador",
+     "motivo": "instrucción inicial de 4 palabras en promedio (11 hilos)"
+    }
+   ],
+   "expertos": [
+    "Raúl Dimas (PLD, 15.2 por semana)",
+    "Israel Márquez Becerra (PLD, 12.1 por semana)",
+    "Lucía Arrazola (CN, 17.1 por semana)"
+   ]
+  },
+  {
+   "fecha": "2026-11-09",
+   "fecha_txt": "Jue 12 nov",
+   "dia": "2026-11-12",
+   "hora": "13:00",
+   "tema": "Workflow: publicar y compartir",
+   "herramienta": "W",
+   "coordina": "Jean Cub Nájera (RL)",
+   "coordina_uid": "jnajera",
+   "expertos_uid": [
+    "anraya",
+    "lesespinoza"
+   ],
+   "niveles": [
+    "Coordinador",
+    "Líder",
+    "Gerente"
+   ],
+   "estado": "Propuesta",
+   "nota": "Replaneación 20 oct (propuesta de Claude, espera a Tony). Jean: 68% de su uso es Workflow, el Champion con más Workflow; cedió su turno el 15 oct. Seguimiento de la sesión del 15 oct y de la meta de workflows compartidos del 30 oct. Expertos: Aaron Raya (30 en 3 cortes) y Leslie Espinoza (caso estrella CN, regresa el 4 nov).",
+   "encuesta": {
+    "estado": "por enviar"
+   },
+   "publico": 58,
+   "publico_sin_uso": 8,
+   "urgentes": [
+    {
+     "nombre": "Jesús Paúl Pallares",
+     "sd": "PLD",
+     "nivel": "Coordinador",
+     "motivo": "repite la misma tarea en Assistant en 37 de 54 hilos"
+    },
+    {
+     "nombre": "Gustavo Bernal",
+     "sd": "PLD",
+     "nivel": "Líder",
+     "motivo": "repite la misma tarea en Assistant en 31 de 44 hilos"
+    },
+    {
+     "nombre": "Cristian Fernández",
+     "sd": "JC",
+     "nivel": "Coordinador",
+     "motivo": "repite la misma tarea en Assistant en 14 de 22 hilos"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-02",
+   "fecha_txt": "Jue 5 nov",
+   "dia": "2026-11-05",
+   "hora": "09:00",
+   "tema": "Casos de uso de Harvey para RL",
+   "herramienta": "A",
+   "coordina": "Equipo de Harvey",
+   "niveles": [
+    "Líder",
+    "Gerente",
+    "Director"
+   ],
+   "sd": "RL",
+   "estado": "Confirmada",
+   "fijo": true,
+   "nota": "Sesión exclusiva de RL que da directamente el equipo de Harvey: casos de uso alineados al trabajo de RL (Tony, 30 oct 2026).",
+   "encuesta": {
+    "estado": "por enviar"
+   },
+   "externa": true,
+   "publico": 37,
+   "publico_sin_uso": 2,
+   "urgentes": [
+    {
+     "nombre": "Gabriela Mejía Guerrero",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "motivo": "instrucción inicial de 12 palabras en promedio (21 hilos)"
+    },
+    {
+     "nombre": "Valeria Cruz",
+     "sd": "RL",
+     "nivel": "Líder",
+     "motivo": "instrucción inicial de 10.5 palabras en promedio (20 hilos)"
+    }
+   ],
+   "expertos": []
+  }
+ ],
+ "por_sd": {
+  "ENN": {
+   "alerta_sd": null,
+   "alertas": [
+    {
+     "nombre": "Isis Rodríguez",
+     "sd": "ENN",
+     "nivel": "Coordinador",
+     "champion": false,
+     "senales": [
+      {
+       "senal": "Instrucciones mínimas",
+       "detalle": "instrucción inicial de 14 palabras en promedio (6 hilos)",
+       "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+      }
+     ]
+    }
+   ],
+   "sesiones": [
+    {
+     "fecha_txt": "Jue 8 oct",
+     "tema": "Harvey en Outlook",
+     "coordina": "Alejandra Mireles (GC)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 9,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 15 oct",
+     "tema": "Workflow: de la tarea repetida al workflow",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+     "estado": "Propuesta",
+     "sin_uso": 1,
+     "publico": 8,
+     "prioridad": [
+      "Rodolfo Osuna"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 19-23 oct",
+     "tema": "Word",
+     "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 5,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Semana 26-30 oct",
+     "tema": "Vault: repositorios y bases compartidas",
+     "coordina": "Jorge Belloc (CN)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 5,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Assistant: instrucciones que sí funcionan (3P)",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 9,
+     "prioridad": [
+      "Isis Rodríguez"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Casos de uso de Harvey para RL",
+     "coordina": "Equipo de Harvey",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 5,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 12 nov",
+     "tema": "Workflow: publicar y compartir",
+     "coordina": "Jean Cub Nájera (RL)",
+     "estado": "Propuesta",
+     "sin_uso": 1,
+     "publico": 8,
+     "prioridad": [
+      "Rodolfo Osuna"
+     ]
+    }
+   ],
+   "personas": 9
+  },
+  "CN": {
+   "alerta_sd": null,
+   "alertas": [],
+   "sesiones": [
+    {
+     "fecha_txt": "Jue 8 oct",
+     "tema": "Harvey en Outlook",
+     "coordina": "Alejandra Mireles (GC)",
+     "estado": "Confirmada",
+     "sin_uso": 2,
+     "publico": 15,
+     "prioridad": [
+      "Javier García",
+      "César Berelleza"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 15 oct",
+     "tema": "Workflow: de la tarea repetida al workflow",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+     "estado": "Propuesta",
+     "sin_uso": 1,
+     "publico": 14,
+     "prioridad": [
+      "Fernando Yhibran Medina"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 19-23 oct",
+     "tema": "Word",
+     "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 11,
+     "prioridad": [
+      "Alonso Ixta"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 26-30 oct",
+     "tema": "Vault: repositorios y bases compartidas",
+     "coordina": "Jorge Belloc (CN)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 7,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Assistant: instrucciones que sí funcionan (3P)",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 15,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Casos de uso de Harvey para RL",
+     "coordina": "Equipo de Harvey",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 11,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 12 nov",
+     "tema": "Workflow: publicar y compartir",
+     "coordina": "Jean Cub Nájera (RL)",
+     "estado": "Propuesta",
+     "sin_uso": 1,
+     "publico": 14,
+     "prioridad": [
+      "Fernando Yhibran Medina"
+     ]
+    }
+   ],
+   "personas": 15
+  },
+  "PLD": {
+   "alerta_sd": {
+    "sd": "PLD",
+    "personas": 4,
+    "de": 19,
+    "champion": "Gustavo Bernal"
+   },
+   "alertas": [
+    {
+     "nombre": "Gustavo Bernal",
+     "sd": "PLD",
+     "nivel": "Líder",
+     "champion": true,
+     "senales": [
+      {
+       "senal": "Tarea repetida en Assistant",
+       "detalle": "31 de 44 hilos arrancan igual: \"A continuación te comparto una lista de nombres...\"",
+       "follow_up": "Convertir esa tarea en un Workflow con un experto de Workflow."
+      }
+     ]
+    },
+    {
+     "nombre": "Diana Laura Mendoza Osorio",
+     "sd": "PLD",
+     "nivel": "Coordinador",
+     "champion": false,
+     "senales": [
+      {
+       "senal": "Instrucciones mínimas",
+       "detalle": "instrucción inicial de 4 palabras en promedio (11 hilos)",
+       "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+      }
+     ]
+    },
+    {
+     "nombre": "Gabriela Mejía Guerrero",
+     "sd": "PLD",
+     "nivel": "Gerente",
+     "champion": false,
+     "senales": [
+      {
+       "senal": "Instrucciones mínimas",
+       "detalle": "instrucción inicial de 12 palabras en promedio (21 hilos)",
+       "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+      }
+     ]
+    },
+    {
+     "nombre": "Jesús Paúl Pallares",
+     "sd": "PLD",
+     "nivel": "Coordinador",
+     "champion": false,
+     "senales": [
+      {
+       "senal": "Tarea repetida en Assistant",
+       "detalle": "37 de 54 hilos arrancan igual: \"Dame: 1. Tipo de entidad, fecha de constitución,...\"",
+       "follow_up": "Convertir esa tarea en un Workflow con un experto de Workflow."
+      }
+     ]
+    }
+   ],
+   "sesiones": [
+    {
+     "fecha_txt": "Jue 8 oct",
+     "tema": "Harvey en Outlook",
+     "coordina": "Alejandra Mireles (GC)",
+     "estado": "Confirmada",
+     "sin_uso": 4,
+     "publico": 19,
+     "prioridad": [
+      "Ana Karen Martínez",
+      "Mario Manzano",
+      "Néstor Rangel"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 15 oct",
+     "tema": "Workflow: de la tarea repetida al workflow",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+     "estado": "Propuesta",
+     "sin_uso": 3,
+     "publico": 18,
+     "prioridad": [
+      "Jesús Paúl Pallares",
+      "Gustavo Bernal",
+      "Heriberto Falcón"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 19-23 oct",
+     "tema": "Word",
+     "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Ana Lilia Ramírez Barranco"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 26-30 oct",
+     "tema": "Vault: repositorios y bases compartidas",
+     "coordina": "Jorge Belloc (CN)",
+     "estado": "Confirmada",
+     "sin_uso": 4,
+     "publico": 6,
+     "prioridad": [
+      "Gabriela Cadena",
+      "Ana Karen Martínez",
+      "Gabriela Mejía Guerrero"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Assistant: instrucciones que sí funcionan (3P)",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+     "estado": "Confirmada",
+     "sin_uso": 2,
+     "publico": 19,
+     "prioridad": [
+      "Gabriela Mejía Guerrero",
+      "Diana Laura Mendoza Osorio"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Casos de uso de Harvey para RL",
+     "coordina": "Equipo de Harvey",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Gabriela Mejía Guerrero"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 12 nov",
+     "tema": "Workflow: publicar y compartir",
+     "coordina": "Jean Cub Nájera (RL)",
+     "estado": "Propuesta",
+     "sin_uso": 3,
+     "publico": 18,
+     "prioridad": [
+      "Jesús Paúl Pallares",
+      "Gustavo Bernal",
+      "Heriberto Falcón"
+     ]
+    }
+   ],
+   "personas": 19
+  },
+  "GC": {
+   "alerta_sd": null,
+   "alertas": [],
+   "sesiones": [
+    {
+     "fecha_txt": "Jue 8 oct",
+     "tema": "Harvey en Outlook",
+     "coordina": "Alejandra Mireles (GC)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 6,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 15 oct",
+     "tema": "Workflow: de la tarea repetida al workflow",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+     "estado": "Propuesta",
+     "sin_uso": 0,
+     "publico": 5,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Semana 19-23 oct",
+     "tema": "Word",
+     "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 2,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Semana 26-30 oct",
+     "tema": "Vault: repositorios y bases compartidas",
+     "coordina": "Jorge Belloc (CN)",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 3,
+     "prioridad": [
+      "Juan Miguel Gálvez"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Assistant: instrucciones que sí funcionan (3P)",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 7,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Casos de uso de Harvey para RL",
+     "coordina": "Equipo de Harvey",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 2,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 12 nov",
+     "tema": "Workflow: publicar y compartir",
+     "coordina": "Jean Cub Nájera (RL)",
+     "estado": "Propuesta",
+     "sin_uso": 0,
+     "publico": 5,
+     "prioridad": []
+    }
+   ],
+   "personas": 7
+  },
+  "JC": {
+   "alerta_sd": null,
+   "alertas": [
+    {
+     "nombre": "Cristian Fernández",
+     "sd": "JC",
+     "nivel": "Coordinador",
+     "champion": false,
+     "senales": [
+      {
+       "senal": "Tarea repetida en Assistant",
+       "detalle": "14 de 22 hilos arrancan igual: \"Analiza los documentos adjuntos e identifica, con base...\"",
+       "follow_up": "Convertir esa tarea en un Workflow con un experto de Workflow."
+      }
+     ]
+    }
+   ],
+   "sesiones": [
+    {
+     "fecha_txt": "Jue 8 oct",
+     "tema": "Harvey en Outlook",
+     "coordina": "Alejandra Mireles (GC)",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Andrés Quintero"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 15 oct",
+     "tema": "Workflow: de la tarea repetida al workflow",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+     "estado": "Propuesta",
+     "sin_uso": 2,
+     "publico": 6,
+     "prioridad": [
+      "Cristian Fernández",
+      "Adriana Rodríguez",
+      "Amed Hernández"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 19-23 oct",
+     "tema": "Word",
+     "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+     "estado": "Confirmada",
+     "sin_uso": 2,
+     "publico": 4,
+     "prioridad": [
+      "Amed Hernández",
+      "Andrés Quintero"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 26-30 oct",
+     "tema": "Vault: repositorios y bases compartidas",
+     "coordina": "Jorge Belloc (CN)",
+     "estado": "Confirmada",
+     "sin_uso": 2,
+     "publico": 4,
+     "prioridad": [
+      "Marcia Mora",
+      "Oscar Monteverde"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Assistant: instrucciones que sí funcionan (3P)",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 7,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Casos de uso de Harvey para RL",
+     "coordina": "Equipo de Harvey",
+     "estado": "Confirmada",
+     "sin_uso": 0,
+     "publico": 4,
+     "prioridad": []
+    },
+    {
+     "fecha_txt": "Jue 12 nov",
+     "tema": "Workflow: publicar y compartir",
+     "coordina": "Jean Cub Nájera (RL)",
+     "estado": "Propuesta",
+     "sin_uso": 2,
+     "publico": 6,
+     "prioridad": [
+      "Cristian Fernández",
+      "Adriana Rodríguez",
+      "Amed Hernández"
+     ]
+    }
+   ],
+   "personas": 7
+  },
+  "RL": {
+   "alerta_sd": null,
+   "alertas": [
+    {
+     "nombre": "Valeria Cruz",
+     "sd": "RL",
+     "nivel": "Líder",
+     "champion": false,
+     "senales": [
+      {
+       "senal": "Instrucciones mínimas",
+       "detalle": "instrucción inicial de 10.5 palabras en promedio (20 hilos)",
+       "follow_up": "Sesión de Assistant: contexto, documento y resultado esperado en la instrucción."
+      }
+     ]
+    }
+   ],
+   "sesiones": [
+    {
+     "fecha_txt": "Jue 8 oct",
+     "tema": "Harvey en Outlook",
+     "coordina": "Alejandra Mireles (GC)",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Rocío Fernández"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 15 oct",
+     "tema": "Workflow: de la tarea repetida al workflow",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI), con Karime Sotelo (ENN) de apoyo",
+     "estado": "Propuesta",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Christian Ramírez"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 19-23 oct",
+     "tema": "Word",
+     "coordina": "Karime Sotelo (ENN), con Tony de respaldo",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Christian Ramírez"
+     ]
+    },
+    {
+     "fecha_txt": "Semana 26-30 oct",
+     "tema": "Vault: repositorios y bases compartidas",
+     "coordina": "Jorge Belloc (CN)",
+     "estado": "Confirmada",
+     "sin_uso": 2,
+     "publico": 2,
+     "prioridad": [
+      "Christian Ramírez",
+      "Karla Zetina"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Assistant: instrucciones que sí funcionan (3P)",
+     "coordina": "Tony Bueno (Gerente Contratos TI & AI)",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Valeria Cruz"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 5 nov",
+     "tema": "Casos de uso de Harvey para RL",
+     "coordina": "Equipo de Harvey",
+     "estado": "Confirmada",
+     "sin_uso": 1,
+     "publico": 8,
+     "prioridad": [
+      "Valeria Cruz"
+     ]
+    },
+    {
+     "fecha_txt": "Jue 12 nov",
+     "tema": "Workflow: publicar y compartir",
+     "coordina": "Jean Cub Nájera (RL)",
+     "estado": "Propuesta",
+     "sin_uso": 1,
+     "publico": 7,
+     "prioridad": [
+      "Christian Ramírez"
+     ]
+    }
+   ],
+   "personas": 8
+  }
+ }
+}

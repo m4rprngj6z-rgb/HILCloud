@@ -1,0 +1,27 @@
+{
+ "_corte": "16-20 nov 2026",
+ "_redacto": "Claude, sobre out/DJ_2026-11-20.json y out/GL_2026-11-20.json; validado con scripts/validar_narrativa.py",
+ "fibi": {
+  "casos": [
+   "La DJ registró 1122 acciones, 16% menos que la semana anterior, en una semana de 4 días hábiles por el asueto del 16 nov; 59 de 65 personas activas.",
+   "RL fue la Subdirección que más creció: 87 acciones, 61% más que la semana anterior.",
+   "CN se mantuvo en 374 acciones con un día hábil menos."
+  ],
+  "puntos": [
+   "El 19 nov cerró la capacitación con la sesión Harvey II.",
+   "El asueto del 16 nov se tomó en cuenta al comparar a cada persona contra su propio ritmo."
+  ]
+ },
+ "licencias": {
+  "notas": [
+   {
+    "titulo": "Noviembre",
+    "texto": "tercer corte del mes."
+   },
+   {
+    "titulo": "Diana Gabriela Castillo Luna",
+    "texto": "licencia de cortesía solicitada por Karla Méndez; su uso se reporta en el Ejecutivo de ENN."
+   }
+  ]
+ }
+}

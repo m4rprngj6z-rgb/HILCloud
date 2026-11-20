@@ -1,0 +1,8 @@
+{
+ "_corte": "16-20 nov 2026",
+ "_redacto": "Claude, sobre out/<SD>_2026-11-20.json; validado con scripts/validar_narrativa.py",
+ "ejecutivo": {
+  "recomendacion": "RL registró 87 acciones, 61% más que la semana anterior (54), con las 8 personas activas y 4 en verde frente a su propio ritmo, pese al día inhábil. Alan García triplicó su ritmo.",
+  "accion": "Champion Jean Cub Nájera: buscar a Karla Zetina y Rocío Fernández, en atención alta."
+ }
+}

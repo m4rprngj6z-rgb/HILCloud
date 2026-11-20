@@ -365,6 +365,22 @@
    "tipo": "Fuera de oficina",
    "desde": "2026-11-09",
    "hasta": "2026-11-20"
+  },
+  {
+   "personas": [
+    "cjreyes"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-11-19",
+   "hasta": "2026-11-20"
+  },
+  {
+   "personas": [
+    "anlramirez"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-11-20",
+   "hasta": "2026-11-20"
   }
  ]
 }

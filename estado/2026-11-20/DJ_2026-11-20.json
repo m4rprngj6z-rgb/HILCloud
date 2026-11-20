@@ -6,8 +6,8 @@
   "personas": 65,
   "personas_activas": 59,
   "workflows": 138,
-  "atencion_alta": 24,
-  "evaluadas": 61
+  "atencion_alta": 23,
+  "evaluadas": 60
  },
  "delta_pct": -16,
  "wau_pct": 91,
@@ -82,15 +82,15 @@
    "personas": 19,
    "personas_activas": 17,
    "workflows": 25,
-   "atencion_alta": 9,
-   "evaluadas": 18,
+   "atencion_alta": 8,
+   "evaluadas": 17,
    "delta_pct": -22,
    "wau_pct": 89.5,
    "semaforo": {
     "verde": 4,
-    "amarillo": 11,
+    "amarillo": 10,
     "rojo": 3,
-    "excepcion": 1,
+    "excepcion": 2,
     "sin_historial": 0
    },
    "transicion": false,
@@ -8749,9 +8749,15 @@
    },
    "excepcion_actual": {
     "dias_habiles": 4,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 1,
+    "tipos": [
+     "Fuera de oficina"
+    ],
+    "por_tipo": {
+     "Fuera de oficina": [
+      "2026-11-20"
+     ]
+    },
     "feriados": [
      "2026-11-16"
     ],
@@ -8776,9 +8782,6 @@
     },
     {
      "text": "."
-    },
-    {
-     "text": " Ausencia informada por el área después del corte (vie 20 nov); se califica normal."
     }
    ],
    "fortaleza": [
@@ -9052,8 +9055,8 @@
    "total": 3,
    "dias_activos": 3,
    "ultima_actividad": "2026-11-19 07:48:04",
-   "semaforo": "amarillo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
@@ -9074,13 +9077,20 @@
    },
    "excepcion_actual": {
     "dias_habiles": 4,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 2,
+    "tipos": [
+     "Fuera de oficina"
+    ],
+    "por_tipo": {
+     "Fuera de oficina": [
+      "2026-11-19",
+      "2026-11-20"
+     ]
+    },
     "feriados": [
      "2026-11-16"
     ],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
@@ -9090,39 +9100,15 @@
    "naCiclo": false,
    "diversidadWf": 0.0,
    "firma": "Wo>O",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Semana de 4 días hábiles (16 nov inhábil): explica parte de la baja. "
-    },
-    {
-     "text": "Caída pareja entre "
-    },
-    {
-     "text": "Wo",
-     "tool": "Wo"
-    },
-    {
-     "text": " y "
-    },
-    {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": "."
-    },
-    {
-     "text": " Ausencia informada por el área después del corte (jue 19 y vie 20 nov); se califica normal."
+     "text": "Fuera de oficina (19 nov-20 nov 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "Wo",
-     "tool": "Wo"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "Wo",
@@ -9358,13 +9344,13 @@
      "viernes": "2026-11-20",
      "con_datos": true,
      "total": 3,
-     "semaforo": "amarillo",
+     "semaforo": "excepcion",
      "A": 0,
      "Wo": 2,
      "V": 0,
      "W": 0,
      "O": 1,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }
@@ -13357,9 +13343,6 @@
     },
     {
      "text": ", el resto se mantiene cerca de su ritmo habitual."
-    },
-    {
-     "text": " Viernes 20 nov flexible, informado por el área después del corte; se califica normal."
     }
    ],
    "fortaleza": [

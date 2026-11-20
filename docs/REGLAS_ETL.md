@@ -412,6 +412,7 @@ jurídico desde su fecha de alta (antes de su alta no existe la cuenta).
   para la misma semana) y por la diversidad.
 - `SEMILLA=<carpeta>` fuerza otra carpeta; `SIN_SEMILLA=1` la apaga.
 
-### Nota metodológica: ausencias informadas tarde (Tony, 20 nov 2026)
-La DJ no es la autoridad de las ausencias. Una ausencia que el área no informa antes del corte no se registra como excepción
-ni se corrigen los reportes ya emitidos; la persona se califica normal y la ausencia queda como nota en docs/BITACORA.md.
+### Nota metodológica: ausencias informadas por el área (Tony, 20 nov 2026)
+Toda ausencia que informe el área (Champion o Subdirector) se registra en data/excepciones.json y se le aplica la misma regla de
+la sección 4, aunque llegue después del corte; los reportes afectados se regeneran. La DJ no es la autoridad de las ausencias:
+no las decide ni las registra en Notion por su cuenta. Un "viernes flexible" no es ausencia.

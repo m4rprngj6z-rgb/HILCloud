@@ -3172,14 +3172,14 @@
      "viernes": "2026-11-20",
      "total": 3,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 3,
    "total_8s": 53,
-   "excepcion": false,
-   "tipo_excepcion": null,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
    "apariciones_mes": 1,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-20/cjreyes.png"

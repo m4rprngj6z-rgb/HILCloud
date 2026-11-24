@@ -58,3 +58,6 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 ## 20 nov 2026: ausencias avisadas después del corte
 - Amed Hernández (JC): Andrés Quintero ausente del 9 al 20 nov. Gustavo Bernal (PLD): Carlos Reyes jue 19 y vie 20; Ana Lilia Ramírez vie 20; Néstor Rangel vie 20 flexible.
 - Decisión de Tony: se aplican las reglas metodológicas a toda ausencia informada por el área, aunque llegue tarde (REGLAS_ETL, nota del 20 nov). Andrés y Carlos quedan en excepción; Ana Lilia (1 día + inhábil) se califica normal; Néstor (flexible) no es ausencia.
+
+## 24 nov 2026: ausencias CN informadas por Belloc
+- Lucía Arrazola de vacaciones del 17 al 20 nov (Belloc se lo había avisado a Tony antes del corte). Ana Karen Salinas fuera el mar 17 nov. Registradas en data/excepciones.json.

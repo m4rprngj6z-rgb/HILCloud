@@ -381,6 +381,22 @@
    "tipo": "Fuera de oficina",
    "desde": "2026-11-20",
    "hasta": "2026-11-20"
+  },
+  {
+   "personas": [
+    "larrazola"
+   ],
+   "tipo": "Vacaciones",
+   "desde": "2026-11-17",
+   "hasta": "2026-11-20"
+  },
+  {
+   "personas": [
+    "aksalinas"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-11-17",
+   "hasta": "2026-11-17"
   }
  ]
 }

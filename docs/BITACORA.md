@@ -65,3 +65,7 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 ## Seguimiento: Gabriela Mejía Guerrero (PLD), guía 3P del 18 nov
 - Revisar en cada corte sus consultas desde el 18 nov: estructura 3P, uso del workflow de notas negativas, consultas repetidas.
 - Corte 20 nov (2.5 días): 9 consultas, mediana 17 palabras (antes 12); 3 con formato y entregable explícitos; sin consultas repetidas; aún sin workflows.
+
+## 27 nov 2026: transición de Champion PLD (Gustavo Bernal a Israel Márquez)
+- Reunión Tony con Gustavo. Vault "Oficios" eliminado; "Guías PLD" transferido. Pendientes de Gustavo cerrados (Tony).
+- Falta: fecha efectiva para cambiar Champion en roster, HIL y rol de Harvey.

@@ -208,7 +208,7 @@ function buildDocument(d, narr, fecha) {
     children.push(nota(`* ${excluido.gerencia} reporta funcionalmente a ${excluido.responsable} (Gerente Contratos TI & AI). ${excluido.integrantes.join(', ')} se incluye${excluido.integrantes.length > 1 ? 'n' : ''} aquí para visibilidad operativa de línea; las métricas personales de ${excluido.responsable} siguen excluidas de la DJ.`));
   }
   children.push(
-    nota('A = Assistant  |  Wo = Word Add-in  |  V = Vault  |  W = Workflow  |  O = Outlook  |  Verde = igual o arriba de su propio promedio  |  Amarillo = 40% a 99%  |  Rojo = menos de 40%  |  Excepción = ausencia documentada  |  Alta reciente = menos de 5 semanas de historial'),
+    nota('A = Assistant  |  Wo = Word Add-in  |  V = Vault  |  W = Workflow  |  O = Outlook  |  S = Spaces  |  Verde = igual o arriba de su propio promedio  |  Amarillo = 40% a 99%  |  Rojo = menos de 40%  |  Excepción = ausencia documentada  |  Alta reciente = menos de 5 semanas de historial'),
 
     ...cortesias(d),
     ...H.lineasCapacitacionSD(CAP && CAP.por_sd ? CAP.por_sd[d.sd] : null, T(16)),

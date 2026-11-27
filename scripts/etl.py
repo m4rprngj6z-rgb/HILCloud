@@ -33,7 +33,7 @@ COLMAP = {
     'Tiempo (Etc/GMT+6)': 'ts', 'Usuario': 'email', 'Acción': 'accion',
     'Superficie del producto': 'superficie', 'ID de uso único': 'uso_id',
     'Nombre del workflow': 'workflow', 'Nombre del proyecto Vault': 'vault',
-    'Nombre del Playbook': 'playbook', 'ID del hilo de la Matriz': 'hilo',
+    'Nombre del Playbook': 'playbook', 'ID del hilo de la Matriz': 'hilo', 'Nombre del espacio': 'espacio',
     # ingles
     'Time (Etc/GMT+6)': 'ts', 'User': 'email', 'Action': 'accion',
     'Product Surface Area': 'superficie', 'Unique Usage ID': 'uso_id',
@@ -41,7 +41,7 @@ COLMAP = {
     'Parent Thread ID': 'hilo',
 }
 TOKEN_ES = {'ASSISTANT': 'ASISTENTE', 'DRAFT': 'BORRADOR', 'COMMAND_CENTER': 'CENTRO_DE_COMANDO'}
-CANON = ['ts', 'email', 'accion', 'superficie', 'uso_id', 'workflow', 'vault', 'playbook', 'hilo']
+CANON = ['ts', 'email', 'accion', 'superficie', 'uso_id', 'workflow', 'vault', 'playbook', 'hilo', 'espacio']
 
 
 _CACHE = {}
@@ -92,14 +92,14 @@ def load_events(uploads):
 # 2. Clasificacion de herramienta (regla confirmada por Tony, 28 sep 2026)
 #    Precedencia: W > V > Wo (Word o Playbook) > O > A
 # ---------------------------------------------------------------------------
-TOOLS = ['A', 'Wo', 'V', 'W', 'O']   # orden de columnas del reporte aprobado (+ O)
-ORDEN_DESEMPATE = ['A', 'W', 'V', 'Wo', 'O']   # orden de la Nomenclatura del HIL; desempata la Firma
+TOOLS = ['A', 'Wo', 'V', 'W', 'O', 'S']   # orden de columnas del reporte aprobado (+ O)
+ORDEN_DESEMPATE = ['A', 'W', 'V', 'Wo', 'O', 'S']   # orden de la Nomenclatura del HIL; desempata la Firma
 # Nombres de "workflow" que Harvey pone a hilos de Assistant lanzados desde Workflow. Cuentan en W
 # (regla de precedencia), pero no son un workflow real: no se nombran ni cuentan para Diversidad.
 WF_GENERICOS = {'Assist', 'Word Add-In Assistant'}
 
 
-def classify(superficie, o_en_a=False, proyecto_vault=None, vault_solo_superficie=False):
+def classify(superficie, o_en_a=False, proyecto_vault=None, vault_solo_superficie=False, espacio=None):
     """proyecto_vault: nombre del proyecto Vault de la fila. Harvey registra las consultas a un
     Vault hechas desde Assistant o Word con superficie ASISTENTE/WORD y el proyecto en otra
     columna; tambien cuentan como V (regla de Tony: si trae Vault, es V). Hallazgo 28 sep 2026:
@@ -107,6 +107,8 @@ def classify(superficie, o_en_a=False, proyecto_vault=None, vault_solo_superfici
     toks = {t.strip() for t in superficie.split(',') if t.strip()}
     if 'WORKFLOW' in toks:
         return 'W'
+    if isinstance(espacio, str) and espacio.strip():
+        return 'S'   # Spaces (Tony, 27 nov 2026): precedencia W > S > V > Wo > O > A
     tiene_vault = isinstance(proyecto_vault, str) and proyecto_vault.strip() != ''
     if 'VAULT' in toks or (tiene_vault and not vault_solo_superficie):
         return 'V'
@@ -368,7 +370,7 @@ def build(corte_fin, sd, uploads, o_en_a=False, vault_solo_superficie=False):
                 if p['sd'] == sd and not p.get('excluido_metricas') and not p.get('fuera_de_semaforo')}
     ev, meta = load_events(uploads)
     excs = load_excepciones() + pyxis_excepciones(ev)
-    ev['tool'] = [classify(s, o_en_a, v, vault_solo_superficie) for s, v in zip(ev['superficie'], ev['vault'])]
+    ev['tool'] = [classify(s, o_en_a, v, vault_solo_superficie, e) for s, v, e in zip(ev['superficie'], ev['vault'], ev['espacio'] if 'espacio' in ev else [None] * len(ev))]
     data_desde = ev['ts'].min().normalize()
 
     # Hace falta historial para: ciclo de 5 cortes, cada uno con 5 semanas de linea base.
@@ -414,7 +416,7 @@ def build(corte_fin, sd, uploads, o_en_a=False, vault_solo_superficie=False):
             sd_key = (uid, str(s['viernes']))
             if not s['con_datos'] and sd_key in SEM and 'A' in SEM[sd_key]:
                 c = SEM[sd_key]
-                st = {**{t: c[t] for t in TOOLS}, 'total': c['total'], 'dias_activos': 0,
+                st = {**{t: c.get(t, 0) for t in TOOLS}, 'total': c['total'], 'dias_activos': 0,
                       'wf_distintos': None, 'wf_conteo': {}, 'ultima': None, 'semilla': True}
                 semanas_semilla.add(s['label'])
             else:
@@ -745,7 +747,7 @@ def build(corte_fin, sd, uploads, o_en_a=False, vault_solo_superficie=False):
     return out
 
 
-NOMBRE_TOOL = {'A': 'Assistant', 'W': 'Workflow', 'V': 'Vault', 'Wo': 'Word Add-in', 'O': 'Outlook'}
+NOMBRE_TOOL = {'A': 'Assistant', 'W': 'Workflow', 'V': 'Vault', 'Wo': 'Word Add-in', 'O': 'Outlook', 'S': 'Spaces'}
 
 
 def herramienta_esperada(f_esperada):

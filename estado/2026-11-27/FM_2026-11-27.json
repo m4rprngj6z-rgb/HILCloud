@@ -20,11 +20,11 @@
  "personas": 65,
  "dj": {
   "mes": {
-   "persona_semanas": 244,
+   "persona_semanas": 242,
    "acciones": 5172,
    "semanas_utiles": 4,
-   "acc_ppw": 21.2,
-   "activas_pct": 97,
+   "acc_ppw": 21.4,
+   "activas_pct": 98,
    "wf_semana": 137.2
   },
   "anterior": {
@@ -35,8 +35,8 @@
    "activas_pct": 98,
    "wf_semana": 162.6
   },
-  "delta_pct": 0,
-  "delta_activas_pp": -1
+  "delta_pct": 1,
+  "delta_activas_pp": 0
  },
  "sds": [
   {
@@ -44,11 +44,11 @@
    "nombre": "Expansión Nuevos Negocios",
    "personas": 9,
    "mes": {
-    "persona_semanas": 35,
+    "persona_semanas": 34,
     "acciones": 1311,
     "semanas_utiles": 4,
-    "acc_ppw": 37.5,
-    "activas_pct": 97,
+    "acc_ppw": 38.6,
+    "activas_pct": 100,
     "wf_semana": 41.2
    },
    "anterior": {
@@ -60,7 +60,7 @@
     "wf_semana": 45.6
    },
    "comparable": true,
-   "delta_pct": -4,
+   "delta_pct": -1,
    "en_excepcion_ant": false,
    "candidatos_licencia": 0
   },
@@ -94,11 +94,11 @@
    "nombre": "Prevención de Lavado de Dinero",
    "personas": 19,
    "mes": {
-    "persona_semanas": 71,
+    "persona_semanas": 70,
     "acciones": 1124,
     "semanas_utiles": 4,
-    "acc_ppw": 15.8,
-    "activas_pct": 96,
+    "acc_ppw": 16.1,
+    "activas_pct": 97,
     "wf_semana": 35.5
    },
    "anterior": {
@@ -110,7 +110,7 @@
     "wf_semana": 35.8
    },
    "comparable": true,
-   "delta_pct": 8,
+   "delta_pct": 10,
    "en_excepcion_ant": false,
    "candidatos_licencia": 2
   },
@@ -257,7 +257,7 @@
   {
    "corte": "23-27 nov 2026",
    "viernes": "2026-11-27",
-   "total": 24.5,
+   "total": 25.3,
    "excepcion": false,
    "del_mes": true
   }
@@ -375,17 +375,16 @@
  },
  "porcentajes": [
   -30,
-  -4,
   -1,
   0,
-  4,
+  1,
   7,
   8,
+  10,
   30,
   88,
   91,
   94,
-  96,
   97,
   98,
   100

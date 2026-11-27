@@ -87,17 +87,18 @@ function tablaSD(d) {
 
 function tablaLicencias(d) {
   const L = d.licencias;
-  const W = [2300, 700, 4440, 1200, 1600];
-  const cols = ['Persona', 'SD', 'Puesto', 'Apariciones', `Acciones por semana en ${d.mes}`];
+  const W = [2200, 600, 3540, 1000, 1500, 1400];
+  const cols = ['Persona', 'SD', 'Puesto', 'Veces entre los 10 de menor uso', `Acciones por semana en ${d.mes}`, 'Decisión'];
   const grupo = (titulo, filas, base) => [
     new TableRow({
       children: [new TableCell({
-        columnSpan: 5, width: { size: W.reduce((x, y) => x + y, 0), type: WidthType.DXA },
+        columnSpan: 6, width: { size: W.reduce((x, y) => x + y, 0), type: WidthType.DXA },
         shading: { type: ShadingType.CLEAR, fill: 'D6E4F0', color: 'auto' }, margins: { top: 30, bottom: 30, left: 90, right: 90 },
         children: [H.para(H.run(titulo, { bold: true, size: 16, color: H.C.navy }))],
       })],
     }),
     ...filas.map((f, i) => {
+      const mando = L.mandos.includes(f);
       const fill = (base + i) % 2 === 1 ? H.C.filaAlterna : undefined;
       const c = (v, w, o = {}) => H.cell(String(v), { width: w, fill, size: 16, tight: true, ...o });
       return new TableRow({
@@ -106,15 +107,28 @@ function tablaLicencias(d) {
           c(f.nombre, W[0], { bold: true }), c(f.sd, W[1], { align: AlignmentType.CENTER }), c(f.puesto, W[2]),
           c(`${f.apariciones} de ${f.cortes}`, W[3], { align: AlignmentType.CENTER }),
           c(f.serie_mes.join(', '), W[4], { align: AlignmentType.CENTER }),
+          c(mando ? 'Decide Dirección' : 'Liberar', W[5], { align: AlignmentType.CENTER, bold: true, color: mando ? '9C5700' : H.ESTADO.rojo.color }),
         ],
       });
     }),
   ];
   return H.table(W, [
-    H.headerRow(cols, W, new Set([1, 3, 4])),
+    H.headerRow(cols, W, new Set([1, 3, 4, 5])),
     ...(L.mandos.length ? grupo(`Mandos: Director y Subdirección (${L.mandos.length})`, L.mandos, 0) : []),
     ...(L.resto.length ? grupo(`Gerencia y coordinación (${L.resto.length})`, L.resto, 0) : []),
   ]);
+}
+
+function bloqueLicencias(d, nota) {
+  const L = d.licencias;
+  if (!L.candidatos) return [];
+  const fuera = [L.no_candidato ? `${L.no_candidato} ${L.no_candidato > 1 ? 'cuentas fuera de la DJ (cortesías)' : 'cuenta fuera de la DJ (cortesía)'}` : '',
+    L.en_revision ? `${L.en_revision} ${L.en_revision > 1 ? 'personas' : 'persona'} en revisión por trabajo presencial` : ''].filter(Boolean).join(' y ');
+  return [
+    H.h2(`Licencias a liberar en ${d.mes}: ${L.candidatos}`, 110),
+    tablaLicencias(d),
+    nota(`Candidato: 2 o más veces entre los 10 de menor uso de la DJ en los ${L.cortes_contados} cortes del mes, sin contar ausencias documentadas. Mandos (Director y Subdirección): decide Dirección.${fuera ? ` Fuera: ${fuera}.` : ''}`, 80),
+  ];
 }
 
 function buildDocument(d, narr, fecha) {
@@ -129,6 +143,7 @@ function buildDocument(d, narr, fecha) {
     H.para(H.run(`Reporte mensual para Dirección  |  ${d.cortes_mes.length} cortes: ${rango}  |  ${fecha}`, { size: 18, color: H.C.gris }), { after: 120 }),
     cajaMetricas(d),
     nota(`${d.personas} personas de las 6 SD. Promedios por persona en sus semanas útiles (las ausencias documentadas no cuentan como baja).`, 60),
+    ...bloqueLicencias(d, nota),
     H.h2('Tendencia de la DJ', 110),
     grafica(d),
     nota(`Acciones por persona por semana, últimas ${d.serie.length} semanas (viernes de cada corte). En azul, ${d.mes}.`, 60),
@@ -137,16 +152,6 @@ function buildDocument(d, narr, fecha) {
   ];
   if (sinComp.length) {
     children.push(nota(sinComp.map((s) => `* ${s.sd}: sin comparativo; menos de 2 semanas útiles en uno de los dos meses.`).join(' '), 60));
-  }
-  const L = d.licencias;
-  if (L.candidatos) {
-    const fuera = [L.no_candidato ? `${L.no_candidato} ${L.no_candidato > 1 ? 'cuentas de regulador' : 'cuenta de regulador'}` : '',
-      L.en_revision ? `${L.en_revision} ${L.en_revision > 1 ? 'personas' : 'persona'} en revisión por trabajo presencial` : ''].filter(Boolean).join(' y ');
-    children.push(
-      H.h2(`Candidatos a liberar licencia: ${d.mes}`, 110),
-      tablaLicencias(d),
-      nota(`Regla: 2 o más apariciones en el top 10 de menor uso de la DJ en los ${L.cortes_contados} cortes del mes, sin contar ausencias documentadas${L.retroactivo ? ` (vigente desde el 25 sep; aplicada a todo ${d.mes})` : ''}.${fuera ? ` Fuera: ${fuera}.` : ''}`, 80),
-    );
   }
   if ((n.destacados || []).length) {
     children.push(H.h2('Lo que destaca del mes', 110), ...n.destacados.slice(0, 3).map((c, i) => H.para(H.run(`${i + 1}. ${c}`, { size: 17 }), { after: 50 })));

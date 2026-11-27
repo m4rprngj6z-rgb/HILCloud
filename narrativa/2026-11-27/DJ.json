@@ -3,9 +3,9 @@
  "_redacto": "Claude, sobre out/FM_2026-11-27.json, out/DJ_2026-11-27.json y out/GL_2026-11-27.json; validado con scripts/validar_narrativa.py",
  "fibi_mensual": {
   "destacados": [
-   "21.2 acciones por persona por semana, el mismo ritmo de octubre, con 97% de las personas activas cada semana.",
+   "21.4 acciones por persona por semana, ligeramente arriba de octubre (21.1), con 98% de las personas activas cada semana.",
    "Workflow promedió 137 ejecuciones por semana (163 en octubre); ENN, CN y PLD concentran la mayor parte.",
-   "El 19 nov cerró la capacitación con la sesión Harvey II."
+   "Frente a octubre, PLD subió 10% y RL 8%; GC bajó 30%."
   ],
   "decisiones": [
    "Decidir sobre los 7 candidatos a liberar licencia; 3 son mandos.",

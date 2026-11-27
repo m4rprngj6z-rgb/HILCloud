@@ -23,7 +23,7 @@ echo "== ETL por SD"
 for SD in ENN CN PLD GC JC RL; do python3 scripts/etl.py --corte-fin "$FIN" --sd "$SD" --uploads "$UPL" >/dev/null; done
 python3 scripts/dj.py --corte-fin "$FIN"
 python3 scripts/licencias.py --corte-fin "$FIN" --uploads "$UPL"
-python3 scripts/capacitacion.py --corte-fin "$FIN" --uploads "$UPL" >/dev/null
+# capacitacion.py retirado de los reportes (Tony, 27 nov 2026): la capacitacion cerro el 19 nov
 [ "$MENSUAL" = 1 ] && python3 scripts/fibi_mensual.py --corte-fin "$FIN" >/dev/null
 
 echo "== Revisión de narrativa"
@@ -37,10 +37,10 @@ python3 scripts/validar_narrativa.py "out/GL_$FIN.json" "$N/DJ.json" licencias >
 
 echo "== Reportes"
 for SD in ENN CN PLD GC JC RL; do
-  node scripts/generate_champion.js "out/${SD}_$FIN.json" "out/${SD}_Champion_$TAG.docx" "${FARG[@]}" --cap "out/CAP_$FIN.json" >/dev/null
+  node scripts/generate_champion.js "out/${SD}_$FIN.json" "out/${SD}_Champion_$TAG.docx" "${FARG[@]}" >/dev/null
   # El Ejecutivo debe caber en una pagina: si no, se regenera con mas compactacion (hasta nivel 3).
   for C in 0 1 2 3; do
-    node scripts/generate_ejecutivo.js "out/${SD}_$FIN.json" "$N/$SD.json" "out/${SD}_Ejecutivo_$TAG.docx" "${FARG[@]}" --compacto $C --cap "out/CAP_$FIN.json" >/dev/null
+    node scripts/generate_ejecutivo.js "out/${SD}_$FIN.json" "$N/$SD.json" "out/${SD}_Ejecutivo_$TAG.docx" "${FARG[@]}" --compacto $C >/dev/null
     [ "$(python3 scripts/paginas.py "out/${SD}_Ejecutivo_$TAG.docx")" = "1" ] && break
     [ $C = 3 ] && echo "  AVISO: ${SD} Ejecutivo sigue en 2 paginas; acortar la narrativa"
   done
@@ -52,7 +52,7 @@ if [ "$MENSUAL" = 1 ]; then
 else
   node scripts/generate_fibi.js "out/DJ_$FIN.json" "$N/DJ.json" "out/FibiDJ_$TAG.docx" "${FARG[@]}" >/dev/null
 fi
-node scripts/generate_licencias.js "out/GL_$FIN.json" "$N/DJ.json" "out/GobiernoDeLicencias_$TAG.docx" "${FARG[@]}" --cap "out/CAP_$FIN.json" >/dev/null
+node scripts/generate_licencias.js "out/GL_$FIN.json" "$N/DJ.json" "out/GobiernoDeLicencias_$TAG.docx" "${FARG[@]}" >/dev/null
 
 echo "== Validación docx"
 for f in out/*_"$TAG".docx; do python3 "$VAL" "$f" | tail -1 | grep -q PASSED || { echo "INVALIDO: $f"; exit 1; }; echo "  ok $f"; done

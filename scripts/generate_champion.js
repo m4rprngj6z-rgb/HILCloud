@@ -42,10 +42,10 @@ function ultimas5(r, size) {
 }
 
 function usoTable(rows) {
-  const W = [1500, 1100, 850, 400, 400, 400, 400, 400, 900, 1500, 600, 1000, 2000, 2200];   // horizontal: 13650
+  const W = [1450, 1050, 800, 380, 380, 380, 380, 380, 380, 900, 1450, 550, 1000, 1900, 2250];   // horizontal: 13650
   const S = 16;   // 8 pt en el cuerpo de esta tabla (14 columnas; Conversaciones se retiró el 28 sep por decisión de Tony)
-  const cols = ['Persona', 'Nivel', 'Urgencia', 'A', 'Wo', 'V', 'W', 'O', 'Sem.', 'Últimas 5 semanas', 'Div. Wf', 'Firma', 'Motivo del semáforo', 'Fortaleza actual'];
-  const centered = new Set([2, 3, 4, 5, 6, 7, 8, 9, 10]);
+  const cols = ['Persona', 'Nivel', 'Urgencia', 'A', 'Wo', 'V', 'W', 'O', 'S', 'Sem.', 'Últimas 5 semanas', 'Div. Wf', 'Firma', 'Motivo del semáforo', 'Fortaleza actual'];
+  const centered = new Set([2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
   const trs = rows.map((r, i) => {
     const fill = i % 2 === 1 ? H.C.filaAlterna : undefined;
     const num = (v, w) => H.cell(String(v), { width: w, fill, align: AlignmentType.CENTER, tight: true, size: S });
@@ -55,13 +55,13 @@ function usoTable(rows) {
         H.cell(r.champion ? `★ ${r.nombre}` : r.nombre, { width: W[0], fill, bold: r.champion, size: S }),
         H.cell(r.nivel, { width: W[1], fill, size: S, tight: true }),
         H.estadoCell(r.urgencia, W[2], H.URGENCIA, 15),
-        num(r.a, W[3]), num(r.wo, W[4]), num(r.v, W[5]), num(r.w, W[6]), num(r.o, W[7]),
-        H.estadoCell(r.semaforo, W[8], undefined, 14, undefined, r.transicion ? 'en excepción' : (r.comparacion_previa ? 'referencia' : undefined)),
-        H.cell(ultimas5(r, S), { width: W[9], fill, align: AlignmentType.CENTER, tight: true }),
-        num(r.diversidadWf == null ? '-' : r.diversidadWf.toFixed(1), W[10]),
-        H.cell(r.firma, { width: W[11], fill, size: S, tight: true }),
-        H.cell(H.richRuns(r.motivo, { italics: true, size: S }), { width: W[12], fill }),
-        H.cell(H.richRuns(r.fortaleza, { italics: true, size: S }), { width: W[13], fill }),
+        num(r.a, W[3]), num(r.wo, W[4]), num(r.v, W[5]), num(r.w, W[6]), num(r.o, W[7]), num(r.s ?? 0, W[8]),
+        H.estadoCell(r.semaforo, W[9], undefined, 14, undefined, r.transicion ? 'en excepción' : (r.comparacion_previa ? 'referencia' : undefined)),
+        H.cell(ultimas5(r, S), { width: W[10], fill, align: AlignmentType.CENTER, tight: true }),
+        num(r.diversidadWf == null ? '-' : r.diversidadWf.toFixed(1), W[11]),
+        H.cell(r.firma, { width: W[12], fill, size: S, tight: true }),
+        H.cell(H.richRuns(r.motivo, { italics: true, size: S }), { width: W[13], fill }),
+        H.cell(H.richRuns(r.fortaleza, { italics: true, size: S }), { width: W[14], fill }),
       ],
     });
   });
@@ -76,6 +76,7 @@ function codigosTable() {
     [{ code: 'V', color: H.TOOL_COLOR.V }, 'Vault: trabajo sobre repositorios documentales.'],
     [{ code: 'W', color: H.TOOL_COLOR.W }, 'Workflow: procesos repetibles y estandarizables.'],
     [{ code: 'O', color: H.TOOL_COLOR.O }, 'Outlook: uso de Harvey dentro del correo. Se cuenta aparte de A desde el corte del 26 sep 2026.'],
+    [{ code: 'S', color: H.TOOL_COLOR.S }, 'Spaces: trabajo dentro de un espacio de Harvey. Se cuenta desde el corte del 27 nov 2026; un workflow dentro de un espacio sigue contando como W.'],
     [{ estado: 'verde' }, 'La persona igualó o superó su propio promedio de las últimas 5 semanas.'],
     [{ estado: 'amarillo' }, 'Entre 40% y 99% de su propio promedio.'],
     [{ estado: 'rojo' }, 'Menos de 40% de su propio promedio.'],
@@ -140,7 +141,7 @@ function buildDocument(d, fecha) {
     H.h2('Reporte de uso, ordenado por prioridad de atención'),
     H.nota('No es un ranking de desempeño. El orden es de triage: primero quién necesita tu atención esta semana, no quién produjo más.', { size: 15, after: 100 }),
     usoTable(rows),
-    H.nota('A = Assistant  |  Wo = Word Add-in  |  V = Vault  |  W = Workflow  |  O = Outlook  |  ★ Champion: uso contaminado por rol HAI. Significado completo al final.', { after: 160 }),
+    H.nota('A = Assistant  |  Wo = Word Add-in  |  V = Vault  |  W = Workflow  |  O = Outlook  |  S = Spaces  |  ★ Champion: uso contaminado por rol HAI. Significado completo al final.', { after: 160 }),
 
     ...H.seccionCapacitacionSD(CAP && CAP.por_sd ? CAP.por_sd[d.sd] : null),
     H.h2('Antes del próximo corte'),

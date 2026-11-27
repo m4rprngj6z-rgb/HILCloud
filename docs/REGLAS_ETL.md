@@ -416,3 +416,13 @@ jurídico desde su fecha de alta (antes de su alta no existe la cuenta).
 Toda ausencia que informe el área (Champion o Subdirector) se registra en data/excepciones.json y se le aplica la misma regla de
 la sección 4, aunque llegue después del corte; los reportes afectados se regeneran. La DJ no es la autoridad de las ausencias:
 no las decide ni las registra en Notion por su cuenta. Un "viernes flexible" no es ausencia.
+
+### Spaces (S) (Tony, 27 nov 2026)
+Una acción con "Nombre del espacio" en el export de uso cuenta como S. Precedencia: W > S > V > Wo > O > A (un workflow dentro
+de un espacio sigue siendo W). Primer uso registrado en la DJ: 29 oct 2026; se reporta desde el corte del 27 nov 2026.
+Columna S en el reporte de Champion y código S en la Firma.
+
+### Fibi mensual (Tony, 27 nov 2026)
+One-pager: primero "Licencias a liberar en <mes>" con nombre, SD, puesto, veces entre los 10 de menor uso, acciones por semana y
+decisión (Liberar; Decide Dirección para Director y Subdirección). Debajo, el snapshot de la DJ. Aquí sí van nombres: el
+propósito es decidir licencias. Las capacitaciones ya no se muestran en ningún reporte (cerraron el 19 nov).

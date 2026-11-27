@@ -192,7 +192,7 @@ function buildDocument(d, narr, fecha, cap) {
 
     H.h2(`Ránking Jurídico: menor uso de la semana (de ${d.ranking_juridico_universo} personas)`),
     rankingJuridico(d),
-    nota(`Top 10 de menor uso; si hay empate en el lugar 10, entran todos los empatados (esta semana: ${d.ranking_juridico_top.length}). Apariciones este mes: veces en el top 10 en los cortes de ${MESES[Number(d.corte_viernes.slice(5, 7)) - 1]} desde el inicio del sistema. Candidato a reasignación = 2 o más apariciones en el mismo mes calendario.`),
+    nota(`Los 10 de menor uso; si hay empate en el lugar 10, entran todos los empatados (esta semana: ${d.ranking_juridico_top.length}). Apariciones este mes: veces entre los 10 de menor uso en los cortes de ${MESES[Number(d.corte_viernes.slice(5, 7)) - 1]} desde el inicio del sistema. Candidato a reasignación = 2 o más apariciones en el mismo mes calendario.`),
 
     H.h2('Ránking No Jurídico: universo completo'),
     rankingNoJuridico(d),
@@ -207,7 +207,7 @@ function buildDocument(d, narr, fecha, cap) {
   }
   children.push(
     H.h2('Radar: tendencia de 8 semanas'),
-    nota('Quien está en el top 10 de cualquiera de los dos ránkings esta semana, quien ya apareció este mes y cualquier salto al alza. La ventana de 8 semanas evita que un cambio real reciente se lea como ruido de 2 o 3 semanas.', 100),
+    nota('Quien está entre los 10 de menor uso de cualquiera de los dos ránkings esta semana, quien ya apareció este mes y cualquier salto al alza. La ventana de 8 semanas evita que un cambio real reciente se lea como ruido de 2 o 3 semanas.', 100),
     ...radar(d),
   );
   if (notas.length) {

@@ -76,7 +76,7 @@
    ],
    "acciones": 109,
    "w": 9,
-   "firma": "A>O>V>W",
+   "firma": "A>O>V>W>S",
    "semaforo": "amarillo",
    "que_pedir": [
     "Sin pendiente: sostener el ritmo."
@@ -95,7 +95,7 @@
    ],
    "acciones": 116,
    "w": 14,
-   "firma": "A>O>V>W>Wo",
+   "firma": "A>O>W>S>V>Wo",
    "semaforo": "verde",
    "que_pedir": [
     "Proponer un primer uso de Workflow a César Berelleza: su puesto lo espera y no lo usa."
@@ -224,6 +224,7 @@
    "v": 0,
    "w": 0,
    "o": 4,
+   "s": 0,
    "total": 15,
    "dias_activos": 4,
    "ultima_actividad": "2026-11-27 16:50:47",
@@ -245,7 +246,8 @@
     "Wo": 1.0,
     "V": 2.2,
     "W": 3.0,
-    "O": 4.4
+    "O": 4.4,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -306,6 +308,7 @@
      "V": 2,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -321,6 +324,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -336,6 +340,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -351,6 +356,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -366,6 +372,7 @@
      "V": 9,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -381,6 +388,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -396,6 +404,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -411,6 +420,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -426,6 +436,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -441,6 +452,7 @@
      "V": 0,
      "W": 7,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -456,6 +468,7 @@
      "V": 3,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -471,6 +484,7 @@
      "V": 4,
      "W": 6,
      "O": 6,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -486,6 +500,7 @@
      "V": 3,
      "W": 4,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -501,6 +516,7 @@
      "V": 1,
      "W": 1,
      "O": 6,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -516,6 +532,7 @@
      "V": 0,
      "W": 0,
      "O": 6,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -531,6 +548,7 @@
      "V": 0,
      "W": 0,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -550,6 +568,7 @@
    "v": 7,
    "w": 3,
    "o": 13,
+   "s": 0,
    "total": 88,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 15:43:35",
@@ -571,7 +590,8 @@
     "Wo": 27.6,
     "V": 0.0,
     "W": 5.8,
-    "O": 13.4
+    "O": 13.4,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -631,6 +651,7 @@
      "V": 0,
      "W": 10,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -646,6 +667,7 @@
      "V": 0,
      "W": 6,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -661,6 +683,7 @@
      "V": 0,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -676,6 +699,7 @@
      "V": 0,
      "W": 8,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -691,6 +715,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -706,6 +731,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -721,6 +747,7 @@
      "V": 2,
      "W": 13,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -736,6 +763,7 @@
      "V": 0,
      "W": 8,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -751,6 +779,7 @@
      "V": 0,
      "W": 4,
      "O": 12,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -766,6 +795,7 @@
      "V": 0,
      "W": 5,
      "O": 36,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -781,6 +811,7 @@
      "V": 0,
      "W": 8,
      "O": 24,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -796,6 +827,7 @@
      "V": 0,
      "W": 3,
      "O": 9,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -811,6 +843,7 @@
      "V": 0,
      "W": 10,
      "O": 14,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -826,6 +859,7 @@
      "V": 0,
      "W": 6,
      "O": 15,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -841,6 +875,7 @@
      "V": 0,
      "W": 2,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -856,6 +891,7 @@
      "V": 7,
      "W": 3,
      "O": 13,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -872,9 +908,10 @@
    "reporta_a": "farcos",
    "a": 22,
    "wo": 6,
-   "v": 7,
+   "v": 6,
    "w": 0,
    "o": 37,
+   "s": 1,
    "total": 72,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 14:16:20",
@@ -896,7 +933,8 @@
     "Wo": 6.0,
     "V": 1.6,
     "W": 1.2,
-    "O": 21.6
+    "O": 21.6,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -913,7 +951,7 @@
    "racha": 5,
    "naCiclo": false,
    "diversidadWf": 0.4,
-   "firma": "O>A>V>Wo",
+   "firma": "O>A>V>Wo>S",
    "urgencia": "Baja",
    "motivo": [
     {
@@ -950,6 +988,7 @@
      "V": 1,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -965,6 +1004,7 @@
      "V": 0,
      "W": 8,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -980,6 +1020,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -995,6 +1036,7 @@
      "V": 1,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1010,6 +1052,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1025,6 +1068,7 @@
      "V": 1,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1040,6 +1084,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1055,6 +1100,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1070,6 +1116,7 @@
      "V": 0,
      "W": 0,
      "O": 7,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1085,6 +1132,7 @@
      "V": 0,
      "W": 0,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1100,6 +1148,7 @@
      "V": 0,
      "W": 1,
      "O": 12,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1115,6 +1164,7 @@
      "V": 6,
      "W": 0,
      "O": 23,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1130,6 +1180,7 @@
      "V": 0,
      "W": 2,
      "O": 12,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1145,6 +1196,7 @@
      "V": 0,
      "W": 3,
      "O": 21,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1160,6 +1212,7 @@
      "V": 2,
      "W": 0,
      "O": 40,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1172,9 +1225,10 @@
      "semaforo": "verde",
      "A": 22,
      "Wo": 6,
-     "V": 7,
+     "V": 6,
      "W": 0,
      "O": 37,
+     "S": 1,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1194,6 +1248,7 @@
    "v": 3,
    "w": 2,
    "o": 16,
+   "s": 0,
    "total": 24,
    "dias_activos": 3,
    "ultima_actividad": "2026-11-25 13:01:07",
@@ -1215,7 +1270,8 @@
     "Wo": 0.6,
     "V": 2.2,
     "W": 6.0,
-    "O": 15.4
+    "O": 15.4,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -1268,6 +1324,7 @@
      "V": 3,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1283,6 +1340,7 @@
      "V": 5,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1298,6 +1356,7 @@
      "V": 1,
      "W": 5,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1313,6 +1372,7 @@
      "V": 0,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1328,6 +1388,7 @@
      "V": 2,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1343,6 +1404,7 @@
      "V": 0,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1358,6 +1420,7 @@
      "V": 0,
      "W": 5,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1373,6 +1436,7 @@
      "V": 0,
      "W": 16,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1388,6 +1452,7 @@
      "V": 2,
      "W": 12,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1403,6 +1468,7 @@
      "V": 1,
      "W": 2,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1418,6 +1484,7 @@
      "V": 4,
      "W": 5,
      "O": 21,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1433,6 +1500,7 @@
      "V": 3,
      "W": 7,
      "O": 9,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1448,6 +1516,7 @@
      "V": 2,
      "W": 9,
      "O": 25,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1463,6 +1532,7 @@
      "V": 2,
      "W": 5,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1478,6 +1548,7 @@
      "V": 0,
      "W": 4,
      "O": 20,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1493,6 +1564,7 @@
      "V": 3,
      "W": 2,
      "O": 16,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1512,6 +1584,7 @@
    "v": 0,
    "w": 0,
    "o": 0,
+   "s": 0,
    "total": 12,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 11:09:35",
@@ -1533,7 +1606,8 @@
     "Wo": 1.8,
     "V": 0.0,
     "W": 0.4,
-    "O": 0.0
+    "O": 0.0,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -1580,6 +1654,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1595,6 +1670,7 @@
      "V": 0,
      "W": 19,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1610,6 +1686,7 @@
      "V": 0,
      "W": 10,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1625,6 +1702,7 @@
      "V": 0,
      "W": 9,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1640,6 +1718,7 @@
      "V": 0,
      "W": 9,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1655,6 +1734,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1670,6 +1750,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1685,6 +1766,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1700,6 +1782,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1715,6 +1798,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1730,6 +1814,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1745,6 +1830,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1760,6 +1846,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1775,6 +1862,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1790,6 +1878,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1805,6 +1894,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -1824,6 +1914,7 @@
    "v": 0,
    "w": 1,
    "o": 9,
+   "s": 0,
    "total": 20,
    "dias_activos": 4,
    "ultima_actividad": "2026-11-26 18:21:57",
@@ -1845,7 +1936,8 @@
     "Wo": 0.6,
     "V": 1.8,
     "W": 1.8,
-    "O": 2.8
+    "O": 2.8,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -1898,6 +1990,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1913,6 +2006,7 @@
      "V": 1,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1928,6 +2022,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1943,6 +2038,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1958,6 +2054,7 @@
      "V": 2,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1973,6 +2070,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -1988,6 +2086,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2003,6 +2102,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2018,6 +2118,7 @@
      "V": 1,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2033,6 +2134,7 @@
      "V": 4,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2048,6 +2150,7 @@
      "V": 1,
      "W": 0,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2063,6 +2166,7 @@
      "V": 5,
      "W": 2,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2078,6 +2182,7 @@
      "V": 0,
      "W": 2,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2093,6 +2198,7 @@
      "V": 1,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2108,6 +2214,7 @@
      "V": 2,
      "W": 5,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2123,6 +2230,7 @@
      "V": 0,
      "W": 1,
      "O": 9,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2142,6 +2250,7 @@
    "v": 0,
    "w": 0,
    "o": 0,
+   "s": 0,
    "total": 0,
    "dias_activos": 0,
    "ultima_actividad": null,
@@ -2161,9 +2270,10 @@
    "baseline_tool": {
     "A": 12.3,
     "Wo": 0.0,
-    "V": 6.3,
+    "V": 5.7,
     "W": 0.0,
-    "O": 4.7
+    "O": 4.7,
+    "S": 0.7
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -2215,6 +2325,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2230,6 +2341,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2245,6 +2357,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2260,6 +2373,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2275,6 +2389,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2290,6 +2405,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2305,6 +2421,7 @@
      "V": 4,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2320,6 +2437,7 @@
      "V": 1,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2335,6 +2453,7 @@
      "V": 0,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -2350,6 +2469,7 @@
      "V": 10,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2362,9 +2482,10 @@
      "semaforo": "amarillo",
      "A": 0,
      "Wo": 0,
-     "V": 2,
+     "V": 0,
      "W": 0,
      "O": 7,
+     "S": 2,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2380,6 +2501,7 @@
      "V": 8,
      "W": 0,
      "O": 3,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2395,6 +2517,7 @@
      "V": 9,
      "W": 0,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2410,6 +2533,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -2425,6 +2549,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -2440,6 +2565,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -2459,6 +2585,7 @@
    "v": 1,
    "w": 0,
    "o": 1,
+   "s": 0,
    "total": 4,
    "dias_activos": 2,
    "ultima_actividad": "2026-11-27 11:38:40",
@@ -2480,7 +2607,8 @@
     "Wo": 0.4,
     "V": 0.2,
     "W": 0.0,
-    "O": 2.4
+    "O": 2.4,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -2534,6 +2662,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2549,6 +2678,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2564,6 +2694,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2579,6 +2710,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2594,6 +2726,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2609,6 +2742,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2624,6 +2758,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2639,6 +2774,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2654,6 +2790,7 @@
      "V": 0,
      "W": 0,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2669,6 +2806,7 @@
      "V": 0,
      "W": 0,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2684,6 +2822,7 @@
      "V": 0,
      "W": 0,
      "O": 3,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2699,6 +2838,7 @@
      "V": 0,
      "W": 0,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2714,6 +2854,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2729,6 +2870,7 @@
      "V": 0,
      "W": 0,
      "O": 6,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2744,6 +2886,7 @@
      "V": 1,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2759,6 +2902,7 @@
      "V": 1,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2775,9 +2919,10 @@
    "reporta_a": "amaqueda",
    "a": 6,
    "wo": 0,
-   "v": 11,
+   "v": 0,
    "w": 14,
    "o": 1,
+   "s": 11,
    "total": 32,
    "dias_activos": 4,
    "ultima_actividad": "2026-11-27 12:28:02",
@@ -2799,7 +2944,8 @@
     "Wo": 0.6,
     "V": 1.6,
     "W": 8.8,
-    "O": 0.8
+    "O": 0.8,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -2816,22 +2962,15 @@
    "racha": 5,
    "naCiclo": false,
    "diversidadWf": 0.2,
-   "firma": "W>V>A>O",
+   "firma": "W>S>A>O",
    "urgencia": "Baja",
    "motivo": [
     {
-     "text": "Aumento parejo entre "
+     "text": "Aumento concentrado en "
     },
     {
-     "text": "V",
-     "tool": "V"
-    },
-    {
-     "text": " y "
-    },
-    {
-     "text": "W",
-     "tool": "W"
+     "text": "S",
+     "tool": "S"
     },
     {
      "text": "."
@@ -2859,6 +2998,7 @@
      "V": 3,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2874,6 +3014,7 @@
      "V": 0,
      "W": 6,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2889,6 +3030,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2904,6 +3046,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2919,6 +3062,7 @@
      "V": 2,
      "W": 18,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2934,6 +3078,7 @@
      "V": 0,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2949,6 +3094,7 @@
      "V": 1,
      "W": 12,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -2964,6 +3110,7 @@
      "V": 0,
      "W": 17,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2979,6 +3126,7 @@
      "V": 1,
      "W": 5,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -2994,6 +3142,7 @@
      "V": 1,
      "W": 8,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3009,6 +3158,7 @@
      "V": 0,
      "W": 7,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3024,6 +3174,7 @@
      "V": 1,
      "W": 15,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3039,6 +3190,7 @@
      "V": 0,
      "W": 6,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3054,6 +3206,7 @@
      "V": 3,
      "W": 8,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3069,6 +3222,7 @@
      "V": 4,
      "W": 8,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3081,9 +3235,10 @@
      "semaforo": "verde",
      "A": 6,
      "Wo": 0,
-     "V": 11,
+     "V": 0,
      "W": 14,
      "O": 1,
+     "S": 11,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3100,9 +3255,10 @@
    "reporta_a": "jgsantillan",
    "a": 5,
    "wo": 0,
-   "v": 6,
+   "v": 5,
    "w": 5,
    "o": 12,
+   "s": 1,
    "total": 28,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 16:45:59",
@@ -3124,7 +3280,8 @@
     "Wo": 0.5,
     "V": 17.0,
     "W": 2.0,
-    "O": 3.2
+    "O": 3.2,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -3141,7 +3298,7 @@
    "racha": 5,
    "naCiclo": false,
    "diversidadWf": 0.2,
-   "firma": "O>V>A>W",
+   "firma": "O>A>W>V>S",
    "urgencia": "Media",
    "motivo": [
     {
@@ -3178,6 +3335,7 @@
      "V": 4,
      "W": 6,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3193,6 +3351,7 @@
      "V": 18,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3208,6 +3367,7 @@
      "V": 11,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3223,6 +3383,7 @@
      "V": 18,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3238,6 +3399,7 @@
      "V": 22,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3253,6 +3415,7 @@
      "V": 7,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3268,6 +3431,7 @@
      "V": 19,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3283,6 +3447,7 @@
      "V": 6,
      "W": 9,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3298,6 +3463,7 @@
      "V": 13,
      "W": 8,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3313,6 +3479,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -3328,6 +3495,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -3343,6 +3511,7 @@
      "V": 17,
      "W": 1,
      "O": 9,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3358,6 +3527,7 @@
      "V": 23,
      "W": 7,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3373,6 +3543,7 @@
      "V": 9,
      "W": 0,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3388,6 +3559,7 @@
      "V": 19,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3400,9 +3572,10 @@
      "semaforo": "verde",
      "A": 5,
      "Wo": 0,
-     "V": 6,
+     "V": 5,
      "W": 5,
      "O": 12,
+     "S": 1,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3422,6 +3595,7 @@
    "v": 15,
    "w": 2,
    "o": 0,
+   "s": 0,
    "total": 57,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 15:38:16",
@@ -3443,7 +3617,8 @@
     "Wo": 0.2,
     "V": 17.2,
     "W": 5.8,
-    "O": 0.0
+    "O": 0.0,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -3496,6 +3671,7 @@
      "V": 5,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3511,6 +3687,7 @@
      "V": 52,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3526,6 +3703,7 @@
      "V": 30,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3541,6 +3719,7 @@
      "V": 12,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3556,6 +3735,7 @@
      "V": 3,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3571,6 +3751,7 @@
      "V": 31,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3586,6 +3767,7 @@
      "V": 15,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3601,6 +3783,7 @@
      "V": 5,
      "W": 5,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3616,6 +3799,7 @@
      "V": 14,
      "W": 5,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3631,6 +3815,7 @@
      "V": 9,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3646,6 +3831,7 @@
      "V": 13,
      "W": 7,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3661,6 +3847,7 @@
      "V": 9,
      "W": 11,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3676,6 +3863,7 @@
      "V": 14,
      "W": 8,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3691,6 +3879,7 @@
      "V": 35,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3706,6 +3895,7 @@
      "V": 15,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3721,6 +3911,7 @@
      "V": 15,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3740,6 +3931,7 @@
    "v": 0,
    "w": 0,
    "o": 29,
+   "s": 0,
    "total": 59,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 12:14:06",
@@ -3761,7 +3953,8 @@
     "Wo": 0.0,
     "V": 0.8,
     "W": 0.0,
-    "O": 16.5
+    "O": 16.5,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -3822,6 +4015,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3837,6 +4031,7 @@
      "V": 0,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3852,6 +4047,7 @@
      "V": 0,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3867,6 +4063,7 @@
      "V": 0,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3882,6 +4079,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3897,6 +4095,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3912,6 +4111,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -3927,6 +4127,7 @@
      "V": 0,
      "W": 0,
      "O": 14,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3942,6 +4143,7 @@
      "V": 0,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3957,6 +4159,7 @@
      "V": 9,
      "W": 6,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3972,6 +4175,7 @@
      "V": 2,
      "W": 0,
      "O": 12,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -3987,6 +4191,7 @@
      "V": 1,
      "W": 0,
      "O": 24,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4002,6 +4207,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -4017,6 +4223,7 @@
      "V": 0,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4032,6 +4239,7 @@
      "V": 0,
      "W": 0,
      "O": 25,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4047,6 +4255,7 @@
      "V": 0,
      "W": 0,
      "O": 29,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4066,6 +4275,7 @@
    "v": 0,
    "w": 1,
    "o": 9,
+   "s": 0,
    "total": 11,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 12:46:47",
@@ -4087,7 +4297,8 @@
     "Wo": 1.6,
     "V": 0.0,
     "W": 0.8,
-    "O": 6.0
+    "O": 6.0,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -4141,6 +4352,7 @@
      "V": 8,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4156,6 +4368,7 @@
      "V": 2,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4171,6 +4384,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4186,6 +4400,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4201,6 +4416,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4216,6 +4432,7 @@
      "V": 2,
      "W": 0,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4231,6 +4448,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4246,6 +4464,7 @@
      "V": 2,
      "W": 3,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4261,6 +4480,7 @@
      "V": 0,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4276,6 +4496,7 @@
      "V": 0,
      "W": 3,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4291,6 +4512,7 @@
      "V": 0,
      "W": 2,
      "O": 7,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4306,6 +4528,7 @@
      "V": 0,
      "W": 2,
      "O": 8,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4321,6 +4544,7 @@
      "V": 0,
      "W": 0,
      "O": 8,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4336,6 +4560,7 @@
      "V": 0,
      "W": 0,
      "O": 4,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4351,6 +4576,7 @@
      "V": 0,
      "W": 0,
      "O": 3,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4366,6 +4592,7 @@
      "V": 0,
      "W": 1,
      "O": 9,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4385,6 +4612,7 @@
    "v": 33,
    "w": 0,
    "o": 5,
+   "s": 0,
    "total": 51,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 16:59:12",
@@ -4406,7 +4634,8 @@
     "Wo": 1.5,
     "V": 15.2,
     "W": 0.0,
-    "O": 15.8
+    "O": 15.8,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -4463,6 +4692,7 @@
      "V": 0,
      "W": 0,
      "O": 9,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4478,6 +4708,7 @@
      "V": 8,
      "W": 1,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4493,6 +4724,7 @@
      "V": 0,
      "W": 0,
      "O": 6,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4508,6 +4740,7 @@
      "V": 0,
      "W": 0,
      "O": 2,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4523,6 +4756,7 @@
      "V": 0,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4538,6 +4772,7 @@
      "V": 0,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4553,6 +4788,7 @@
      "V": 0,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4568,6 +4804,7 @@
      "V": 0,
      "W": 0,
      "O": 8,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4583,6 +4820,7 @@
      "V": 2,
      "W": 2,
      "O": 13,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4598,6 +4836,7 @@
      "V": 25,
      "W": 2,
      "O": 6,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4613,6 +4852,7 @@
      "V": 24,
      "W": 0,
      "O": 17,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4628,6 +4868,7 @@
      "V": 11,
      "W": 0,
      "O": 24,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4643,6 +4884,7 @@
      "V": 12,
      "W": 0,
      "O": 14,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4658,6 +4900,7 @@
      "V": 14,
      "W": 0,
      "O": 8,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4673,6 +4916,7 @@
      "V": 7,
      "W": 0,
      "O": 1,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -4688,6 +4932,7 @@
      "V": 33,
      "W": 0,
      "O": 5,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4707,6 +4952,7 @@
    "v": 0,
    "w": 13,
    "o": 17,
+   "s": 0,
    "total": 67,
    "dias_activos": 5,
    "ultima_actividad": "2026-11-27 16:37:01",
@@ -4728,7 +4974,8 @@
     "Wo": 3.2,
     "V": 0.2,
     "W": 8.5,
-    "O": 17.2
+    "O": 17.2,
+    "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
@@ -4781,6 +5028,7 @@
      "V": 0,
      "W": 5,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4796,6 +5044,7 @@
      "V": 0,
      "W": 1,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4811,6 +5060,7 @@
      "V": 0,
      "W": 2,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4826,6 +5076,7 @@
      "V": 9,
      "W": 15,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4841,6 +5092,7 @@
      "V": 0,
      "W": 7,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4856,6 +5108,7 @@
      "V": 0,
      "W": 6,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4871,6 +5124,7 @@
      "V": 0,
      "W": 4,
      "O": 0,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": true
@@ -4886,6 +5140,7 @@
      "V": 0,
      "W": 11,
      "O": 1,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4901,6 +5156,7 @@
      "V": 0,
      "W": 4,
      "O": 14,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4916,6 +5172,7 @@
      "V": 0,
      "W": 15,
      "O": 16,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4931,6 +5188,7 @@
      "V": 0,
      "W": 22,
      "O": 32,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4946,6 +5204,7 @@
      "V": 0,
      "W": 0,
      "O": 0,
+     "S": 0,
      "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
@@ -4961,6 +5220,7 @@
      "V": 1,
      "W": 8,
      "O": 13,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4976,6 +5236,7 @@
      "V": 0,
      "W": 3,
      "O": 14,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -4991,6 +5252,7 @@
      "V": 0,
      "W": 1,
      "O": 10,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false
@@ -5006,6 +5268,7 @@
      "V": 0,
      "W": 13,
      "O": 17,
+     "S": 0,
      "excepcion": false,
      "cuenta_en_base": false,
      "semilla": false

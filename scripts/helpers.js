@@ -47,7 +47,7 @@ const URGENCIA = {
 // Color de los codigos de herramienta dentro del texto (A, Wo, W de los aprobados; V y O
 // no aparecieron en ningun aprobado: V toma el verde de la paleta; O usa morado estandar de Office
 // para no confundirse con el texto gris).
-const TOOL_COLOR = { A: '1F3864', Wo: '9C5700', W: '9C0006', V: '375623', O: '7030A0' };
+const TOOL_COLOR = { A: '1F3864', Wo: '9C5700', W: '9C0006', V: '375623', O: '7030A0', S: '00727A' };
 
 function run(text, o = {}) {
   if (/—/.test(text)) throw new Error(`Raya larga (em dash) prohibida en: ${text}`);

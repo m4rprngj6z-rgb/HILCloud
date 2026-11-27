@@ -65,3 +65,6 @@ Cosas que necesitan una decisión de Tony (o de quien se indica) antes de poder 
 | 9 nov | Idea "francotiradores" archivada | Tony | BITACORA |
 | 3 nov | Fines de semana descartados del corte | Tony | REGLAS_ETL 4 |
 | 3 nov | Formato estándar de encuesta de sesión (3 secciones, sale el martes siguiente) | Tony | HANDOFF_2026-10-20 |
+
+## Diciembre 2026 (Tony, 27 nov)
+- Agregar la nueva skill de Spaces a los reportes de Champion; código de Firma "S". Falta definir su lugar en la precedencia (W > V > Wo > O > A) antes de tocar etl.py y REGLAS_ETL.

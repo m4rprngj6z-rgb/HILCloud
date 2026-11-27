@@ -6,8 +6,8 @@
   "personas": 65,
   "personas_activas": 59,
   "workflows": 159,
-  "atencion_alta": 11,
-  "evaluadas": 63
+  "atencion_alta": 9,
+  "evaluadas": 61
  },
  "delta_pct": 33,
  "wau_pct": 91,
@@ -20,15 +20,15 @@
    "personas": 9,
    "personas_activas": 8,
    "workflows": 32,
-   "atencion_alta": 1,
-   "evaluadas": 9,
+   "atencion_alta": 0,
+   "evaluadas": 8,
    "delta_pct": 22,
    "wau_pct": 88.9,
    "semaforo": {
     "verde": 6,
     "amarillo": 2,
-    "rojo": 1,
-    "excepcion": 0,
+    "rojo": 0,
+    "excepcion": 1,
     "sin_historial": 0
    },
    "transicion": false,
@@ -82,15 +82,15 @@
    "personas": 19,
    "personas_activas": 17,
    "workflows": 56,
-   "atencion_alta": 3,
-   "evaluadas": 18,
+   "atencion_alta": 2,
+   "evaluadas": 17,
    "delta_pct": 52,
    "wau_pct": 89.5,
    "semaforo": {
     "verde": 13,
     "amarillo": 2,
-    "rojo": 3,
-    "excepcion": 1,
+    "rojo": 2,
+    "excepcion": 2,
     "sin_historial": 0
    },
    "transicion": false,
@@ -1849,8 +1849,8 @@
    "total": 0,
    "dias_activos": 0,
    "ultima_actividad": null,
-   "semaforo": "rojo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
@@ -1871,40 +1871,39 @@
    },
    "excepcion_actual": {
     "dias_habiles": 5,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 5,
+    "tipos": [
+     "Vacaciones"
+    ],
+    "por_tipo": {
+     "Vacaciones": [
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
+     ]
+    },
     "feriados": [],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
    "post_excepcion": false,
    "total_anterior": 83,
-   "racha": 0,
+   "racha": 4,
    "naCiclo": false,
-   "diversidadWf": 1.0,
+   "diversidadWf": 1.2,
    "firma": "Sin actividad",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Sin actividad esta semana; su herramienta principal es "
-    },
-    {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": "."
+     "text": "Vacaciones (23 nov-27 nov 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "A",
@@ -2140,13 +2139,13 @@
      "viernes": "2026-11-27",
      "con_datos": true,
      "total": 0,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 0,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }
@@ -10547,8 +10546,8 @@
    "total": 0,
    "dias_activos": 0,
    "ultima_actividad": null,
-   "semaforo": "rojo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
@@ -10569,40 +10568,39 @@
    },
    "excepcion_actual": {
     "dias_habiles": 5,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 5,
+    "tipos": [
+     "Fuera de oficina"
+    ],
+    "por_tipo": {
+     "Fuera de oficina": [
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
+     ]
+    },
     "feriados": [],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
    "post_excepcion": false,
    "total_anterior": 13,
-   "racha": 0,
+   "racha": 3,
    "naCiclo": false,
    "diversidadWf": 0.0,
    "firma": "Sin actividad",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Sin actividad esta semana; su herramienta principal es "
-    },
-    {
-     "text": "V",
-     "tool": "V"
-    },
-    {
-     "text": "."
+     "text": "Fuera de oficina (23 nov-27 nov 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "V",
-     "tool": "V"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "V",
@@ -10838,13 +10836,13 @@
      "viernes": "2026-11-27",
      "con_datos": true,
      "total": 0,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 0,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }

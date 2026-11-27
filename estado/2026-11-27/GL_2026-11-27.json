@@ -250,15 +250,15 @@
      "viernes": "2026-11-27",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 0,
    "total_8s": 94,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/gubernal.png"
   },
@@ -412,15 +412,15 @@
      "viernes": "2026-11-27",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
     }
    ],
    "total": 0,
    "total_8s": 332,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Vacaciones",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/nsotelo.png"
   },
@@ -2201,15 +2201,15 @@
      "viernes": "2026-11-27",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 0,
    "total_8s": 94,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/gubernal.png"
   },
@@ -2363,15 +2363,15 @@
      "viernes": "2026-11-27",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Vacaciones"
     }
    ],
    "total": 0,
    "total_8s": 332,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Vacaciones",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/nsotelo.png"
   },

@@ -1,0 +1,393 @@
+{
+ "mes": "noviembre",
+ "anio": 2026,
+ "mes_anterior": "octubre",
+ "corte_viernes": "2026-11-27",
+ "corte": "23-27 nov 2026",
+ "cortes_mes": [
+  "2-6 nov 2026",
+  "9-13 nov 2026",
+  "16-20 nov 2026",
+  "23-27 nov 2026"
+ ],
+ "cortes_mes_anterior": [
+  "28 sep-2 oct 2026",
+  "5-9 oct 2026",
+  "12-16 oct 2026",
+  "19-23 oct 2026",
+  "26-30 oct 2026"
+ ],
+ "personas": 65,
+ "dj": {
+  "mes": {
+   "persona_semanas": 244,
+   "acciones": 5172,
+   "semanas_utiles": 4,
+   "acc_ppw": 21.2,
+   "activas_pct": 97,
+   "wf_semana": 137.2
+  },
+  "anterior": {
+   "persona_semanas": 302,
+   "acciones": 6387,
+   "semanas_utiles": 5,
+   "acc_ppw": 21.1,
+   "activas_pct": 98,
+   "wf_semana": 162.6
+  },
+  "delta_pct": 0,
+  "delta_activas_pp": -1
+ },
+ "sds": [
+  {
+   "sd": "ENN",
+   "nombre": "Expansión Nuevos Negocios",
+   "personas": 9,
+   "mes": {
+    "persona_semanas": 35,
+    "acciones": 1311,
+    "semanas_utiles": 4,
+    "acc_ppw": 37.5,
+    "activas_pct": 97,
+    "wf_semana": 41.2
+   },
+   "anterior": {
+    "persona_semanas": 44,
+    "acciones": 1711,
+    "semanas_utiles": 5,
+    "acc_ppw": 38.9,
+    "activas_pct": 100,
+    "wf_semana": 45.6
+   },
+   "comparable": true,
+   "delta_pct": -4,
+   "en_excepcion_ant": false,
+   "candidatos_licencia": 0
+  },
+  {
+   "sd": "CN",
+   "nombre": "Cumplimiento Normativo",
+   "personas": 15,
+   "mes": {
+    "persona_semanas": 55,
+    "acciones": 1750,
+    "semanas_utiles": 4,
+    "acc_ppw": 31.8,
+    "activas_pct": 100,
+    "wf_semana": 36.8
+   },
+   "anterior": {
+    "persona_semanas": 71,
+    "acciones": 2106,
+    "semanas_utiles": 5,
+    "acc_ppw": 29.7,
+    "activas_pct": 100,
+    "wf_semana": 52.8
+   },
+   "comparable": true,
+   "delta_pct": 7,
+   "en_excepcion_ant": false,
+   "candidatos_licencia": 0
+  },
+  {
+   "sd": "PLD",
+   "nombre": "Prevención de Lavado de Dinero",
+   "personas": 19,
+   "mes": {
+    "persona_semanas": 71,
+    "acciones": 1124,
+    "semanas_utiles": 4,
+    "acc_ppw": 15.8,
+    "activas_pct": 96,
+    "wf_semana": 35.5
+   },
+   "anterior": {
+    "persona_semanas": 88,
+    "acciones": 1283,
+    "semanas_utiles": 5,
+    "acc_ppw": 14.6,
+    "activas_pct": 98,
+    "wf_semana": 35.8
+   },
+   "comparable": true,
+   "delta_pct": 8,
+   "en_excepcion_ant": false,
+   "candidatos_licencia": 2
+  },
+  {
+   "sd": "GC",
+   "nombre": "Gobierno Corporativo",
+   "personas": 7,
+   "mes": {
+    "persona_semanas": 25,
+    "acciones": 264,
+    "semanas_utiles": 4,
+    "acc_ppw": 10.6,
+    "activas_pct": 88,
+    "wf_semana": 5.8
+   },
+   "anterior": {
+    "persona_semanas": 34,
+    "acciones": 515,
+    "semanas_utiles": 5,
+    "acc_ppw": 15.1,
+    "activas_pct": 100,
+    "wf_semana": 9.4
+   },
+   "comparable": true,
+   "delta_pct": -30,
+   "en_excepcion_ant": false,
+   "candidatos_licencia": 2
+  },
+  {
+   "sd": "JC",
+   "nombre": "Jurídico Contencioso",
+   "personas": 7,
+   "mes": {
+    "persona_semanas": 26,
+    "acciones": 424,
+    "semanas_utiles": 4,
+    "acc_ppw": 16.3,
+    "activas_pct": 100,
+    "wf_semana": 9.0
+   },
+   "anterior": {
+    "persona_semanas": 32,
+    "acciones": 487,
+    "semanas_utiles": 5,
+    "acc_ppw": 15.2,
+    "activas_pct": 94,
+    "wf_semana": 5.6
+   },
+   "comparable": true,
+   "delta_pct": 7,
+   "en_excepcion_ant": false,
+   "candidatos_licencia": 2
+  },
+  {
+   "sd": "RL",
+   "nombre": "Relaciones Laborales",
+   "personas": 8,
+   "mes": {
+    "persona_semanas": 32,
+    "acciones": 299,
+    "semanas_utiles": 4,
+    "acc_ppw": 9.3,
+    "activas_pct": 97,
+    "wf_semana": 9.0
+   },
+   "anterior": {
+    "persona_semanas": 33,
+    "acciones": 285,
+    "semanas_utiles": 5,
+    "acc_ppw": 8.6,
+    "activas_pct": 91,
+    "wf_semana": 13.4
+   },
+   "comparable": true,
+   "delta_pct": 8,
+   "en_excepcion_ant": false,
+   "candidatos_licencia": 1
+  }
+ ],
+ "serie": [
+  {
+   "corte": "21-25 sep 2026",
+   "viernes": "2026-09-25",
+   "total": 18.7,
+   "excepcion": false,
+   "del_mes": false
+  },
+  {
+   "corte": "28 sep-2 oct 2026",
+   "viernes": "2026-10-02",
+   "total": 16.4,
+   "excepcion": false,
+   "del_mes": false
+  },
+  {
+   "corte": "5-9 oct 2026",
+   "viernes": "2026-10-09",
+   "total": 19.5,
+   "excepcion": false,
+   "del_mes": false
+  },
+  {
+   "corte": "12-16 oct 2026",
+   "viernes": "2026-10-16",
+   "total": 24.7,
+   "excepcion": false,
+   "del_mes": false
+  },
+  {
+   "corte": "19-23 oct 2026",
+   "viernes": "2026-10-23",
+   "total": 22.2,
+   "excepcion": false,
+   "del_mes": false
+  },
+  {
+   "corte": "26-30 oct 2026",
+   "viernes": "2026-10-30",
+   "total": 23.0,
+   "excepcion": false,
+   "del_mes": false
+  },
+  {
+   "corte": "2-6 nov 2026",
+   "viernes": "2026-11-06",
+   "total": 19.2,
+   "excepcion": false,
+   "del_mes": true
+  },
+  {
+   "corte": "9-13 nov 2026",
+   "viernes": "2026-11-13",
+   "total": 21.5,
+   "excepcion": false,
+   "del_mes": true
+  },
+  {
+   "corte": "16-20 nov 2026",
+   "viernes": "2026-11-20",
+   "total": 19.3,
+   "excepcion": false,
+   "del_mes": true
+  },
+  {
+   "corte": "23-27 nov 2026",
+   "viernes": "2026-11-27",
+   "total": 24.5,
+   "excepcion": false,
+   "del_mes": true
+  }
+ ],
+ "grafica": "/home/claude/hilcloud/out/fm_graficas_2026-11-27/dj.png",
+ "licencias": {
+  "candidatos": 7,
+  "mandos": [
+   {
+    "nombre": "Julián Centeno",
+    "sd": "RL",
+    "nivel": "Director",
+    "puesto": "Director (Funcional) RL",
+    "apariciones": 4,
+    "cortes": 4,
+    "serie_mes": [
+     2,
+     2,
+     1,
+     0
+    ]
+   },
+   {
+    "nombre": "Luis Ricardo Robert",
+    "sd": "GC",
+    "nivel": "Subdirector",
+    "puesto": "Subdirector GC",
+    "apariciones": 2,
+    "cortes": 4,
+    "serie_mes": [
+     23,
+     17,
+     0,
+     0
+    ]
+   },
+   {
+    "nombre": "Marcia Mora",
+    "sd": "JC",
+    "nivel": "Subdirector",
+    "puesto": "Subdirector Asuntos Legales Contencioso Normativo",
+    "apariciones": 2,
+    "cortes": 4,
+    "serie_mes": [
+     6,
+     2,
+     2,
+     8
+    ]
+   }
+  ],
+  "resto": [
+   {
+    "nombre": "Kelly Hernández",
+    "sd": "PLD",
+    "nivel": "Coordinador",
+    "puesto": "Coordinador PLD",
+    "apariciones": 3,
+    "cortes": 4,
+    "serie_mes": [
+     2,
+     0,
+     0,
+     7
+    ]
+   },
+   {
+    "nombre": "Oscar Monteverde",
+    "sd": "JC",
+    "nivel": "Gerente",
+    "puesto": "Gerente Jurídico Contencioso",
+    "apariciones": 3,
+    "cortes": 4,
+    "serie_mes": [
+     5,
+     3,
+     6,
+     2
+    ]
+   },
+   {
+    "nombre": "Mario Manzano",
+    "sd": "PLD",
+    "nivel": "Coordinador",
+    "puesto": "Coordinador PLD",
+    "apariciones": 2,
+    "cortes": 4,
+    "serie_mes": [
+     4,
+     8,
+     3,
+     3
+    ]
+   },
+   {
+    "nombre": "Zuleycka García",
+    "sd": "GC",
+    "nivel": "Coordinador",
+    "puesto": "Coordinador GC",
+    "apariciones": 2,
+    "cortes": 4,
+    "serie_mes": [
+     7,
+     13,
+     2,
+     4
+    ]
+   }
+  ],
+  "mandos_n": 3,
+  "en_revision": 0,
+  "no_candidato": 2,
+  "cortes_contados": 4,
+  "retroactivo": false
+ },
+ "porcentajes": [
+  -30,
+  -4,
+  -1,
+  0,
+  4,
+  7,
+  8,
+  30,
+  88,
+  91,
+  94,
+  96,
+  97,
+  98,
+  100
+ ]
+}

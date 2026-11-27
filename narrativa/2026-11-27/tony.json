@@ -1,0 +1,26 @@
+{
+ "_nota": "Pendientes de Tony para la infografía del corte de caja.",
+ "contexto": "Cierre de noviembre: sale el Fibi mensual.",
+ "pendientes": [
+  {
+   "cuando": "Hoy",
+   "que": "Enviar los 14 reportes del corte (Fibi mensual)",
+   "urgente": true
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Fecha efectiva del cambio de Champion en PLD (Gustavo Bernal a Israel Márquez)"
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Confirmar en Wave si #49875 es la reportería contenciosa de RL"
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Decidir sobre los candidatos a liberar licencia de noviembre"
+  }
+ ],
+ "fuera": [
+  "Ana Karen Martínez (PLD), incapacidad hasta el 31 ene"
+ ]
+}

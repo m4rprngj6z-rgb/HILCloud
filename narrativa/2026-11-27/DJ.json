@@ -1,0 +1,27 @@
+{
+ "_corte": "23-27 nov 2026",
+ "_redacto": "Claude, sobre out/FM_2026-11-27.json, out/DJ_2026-11-27.json y out/GL_2026-11-27.json; validado con scripts/validar_narrativa.py",
+ "fibi_mensual": {
+  "destacados": [
+   "21.2 acciones por persona por semana, el mismo ritmo de octubre, con 97% de las personas activas cada semana.",
+   "Workflow promedió 137 ejecuciones por semana (163 en octubre); ENN, CN y PLD concentran la mayor parte.",
+   "El 19 nov cerró la capacitación con la sesión Harvey II."
+  ],
+  "decisiones": [
+   "Decidir sobre los 7 candidatos a liberar licencia; 3 son mandos.",
+   "Formalizar el cambio de Champion en PLD."
+  ]
+ },
+ "licencias": {
+  "notas": [
+   {
+    "titulo": "Noviembre",
+    "texto": "cierre de mes: 4 cortes contados."
+   },
+   {
+    "titulo": "Cortesías",
+    "texto": "George Chirinos, Diana Gabriela Castillo Luna y Oscar Martínez no son de la DJ y no suman a los candidatos."
+   }
+  ]
+ }
+}

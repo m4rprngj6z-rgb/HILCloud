@@ -69,3 +69,9 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 ## 27 nov 2026: transición de Champion PLD (Gustavo Bernal a Israel Márquez)
 - Reunión Tony con Gustavo. Vault "Oficios" eliminado; "Guías PLD" transferido. Pendientes de Gustavo cerrados (Tony).
 - Falta: fecha efectiva para cambiar Champion en roster, HIL y rol de Harvey.
+
+## 27 nov 2026: cierre de corte
+- Karime Sotelo (ENN) de vacaciones la semana del 23 al 27 nov; Tony la cubrió como Champion. Gustavo Bernal (PLD) no entró esa semana (se lo dijo a Tony en la reunión con Israel). Registradas como excepción.
+- Sesión de Assistant (3P) del 5 nov: no se dio y no habrá encuesta; no había necesidad (Tony).
+- Fibi mensual de diciembre: incluir la nueva skill de Spaces (Tony).
+- Gabriela Mejía (PLD) en verde tras la guía 3P: si se sostiene, reconocerlo (Tony).

@@ -125,10 +125,11 @@
     "Subdirector",
     "Analista"
    ],
-   "estado": "Confirmada",
+   "estado": "No realizada",
    "nota": "La da Tony (30 oct 2026) en lugar de Karime. Expertos propuestos el 20 oct (Raúl Dimas, Israel Márquez, Lucía Arrazola), sin confirmar; Israel quedó en rojo en el corte del 30 oct.",
    "encuesta": {
-    "estado": "por enviar"
+    "estado": "cerrada",
+    "nota": "No hubo sesión ni encuesta: no había necesidad (Tony, 27 nov 2026)."
    },
    "fijo": true
   },
@@ -170,11 +171,12 @@
     "Director"
    ],
    "sd": "RL",
-   "estado": "Confirmada",
+   "estado": "No realizada",
    "fijo": true,
    "nota": "Sesión exclusiva de RL que da directamente el equipo de Harvey: casos de uso alineados al trabajo de RL (Tony, 30 oct 2026).",
    "encuesta": {
-    "estado": "por enviar"
+    "estado": "cerrada",
+    "nota": "No hubo sesión ni encuesta: no había necesidad (Tony, 27 nov 2026)."
    },
    "externa": true
   }

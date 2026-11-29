@@ -65,6 +65,9 @@ sincroniza aqui.
 4. Pasar a PDF y revisarlo visualmente (Estandar): al menos 1 Champion, 1 Ejecutivo, Fibi y Licencias.
 5. El corte de caja sale al final de `correr_corte.sh` (`HIL=<fetch> scripts/correr_corte.sh ...` para
    incluir el diff contra Notion); tambien en out/CorteDeCaja_<viernes>.md.
+5b. Actualizar en Notion, página KPIs de Negocio (384f66a17162814c9244e5c15cb28bf2), la tabla "Adopción de la DJ": una fila por
+   corte (personas activas, % de 65, acciones de la DJ, nota) desde estado/<viernes>/DJ_<viernes>.json; el último viernes del mes,
+   también el resumen mensual desde FM_<viernes>.json. Es la fuente trazable de adopción para cualquier chat o persona (Tony, 29 nov).
 6. Si tocaste el ETL: `python3 tests/test_regresion_26sep.py`, `..._ejecutivo_25sep.py`,
    `..._fibi_25sep.py`, `..._licencias_25sep.py` y `tests/test_decisiones.py`. Todas deben dar 0 fallas.
 

@@ -75,3 +75,6 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - Sesión de Assistant (3P) del 5 nov: no se dio y no habrá encuesta; no había necesidad (Tony).
 - Fibi mensual de diciembre: incluir la nueva skill de Spaces (Tony).
 - Gabriela Mejía (PLD) en verde tras la guía 3P: si se sostiene, reconocerlo (Tony).
+
+## 29 nov 2026: adopción trazable en Notion
+- Tabla "Adopción de la DJ" agregada a KPIs de Negocio (cortes 2 oct a 27 nov y resumen mensual). Se actualiza cada corte (CLAUDE.md, paso 5b). Motivo: que no dependa de Tony ni de un chat (Tony).

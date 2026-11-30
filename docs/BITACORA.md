@@ -81,3 +81,6 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 
 ## 30 nov 2026: Luis Ricardo Robert fuera de oficina 11 al 30 nov
 - Informado por Tony. Registrado en local y en Notion. Regenerados del corte 27 nov: GC Champion, GC Ejecutivo, Licencias y Fibi mensual (candidatos 7 a 6, mandos 3 a 2). Cortes del 13 y 20 nov no se tocaron.
+
+## 30 nov 2026: Aaron Raya (CN) de vacaciones jue 26 y vie 27 nov
+- Informado por Tony. 2 días: no alcanza excepción; se queda en amarillo (24 contra ritmo de 35.4). Sin regenerar reportes (Tony).

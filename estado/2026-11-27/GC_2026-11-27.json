@@ -14,8 +14,8 @@
   "personas": 7,
   "personas_activas": 6,
   "workflows": 16,
-  "atencion_alta": 3,
-  "evaluadas": 7
+  "atencion_alta": 2,
+  "evaluadas": 6
  },
  "calidad_datos": {
   "archivos": [
@@ -60,7 +60,7 @@
    "acciones": 29,
    "w": 9,
    "firma": "A>W>Wo",
-   "semaforo": "amarillo",
+   "semaforo": "verde",
    "que_pedir": [
     "Proponer un primer uso de Workflow a Diego Alvarado: su puesto lo espera y no lo usa."
    ],
@@ -1503,63 +1503,62 @@
    "total": 0,
    "dias_activos": 0,
    "ultima_actividad": null,
-   "semaforo": "rojo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
-    "sin_conteo": 0,
-    "usadas": 5,
-    "rango_usado": "19 oct-20 nov",
+    "sin_conteo": 2,
+    "usadas": 3,
+    "rango_usado": "19 oct-6 nov",
     "nuevas": null
    },
-   "baseline": 13.0,
-   "baseline_semanas": 5,
+   "baseline": 16.0,
+   "baseline_semanas": 3,
    "ratio": 0.0,
    "baseline_tool": {
-    "A": 9.2,
-    "Wo": 2.6,
-    "V": 0.8,
+    "A": 9.7,
+    "Wo": 4.3,
+    "V": 1.3,
     "W": 0.0,
-    "O": 0.4,
+    "O": 0.7,
     "S": 0.0
    },
    "excepcion_actual": {
     "dias_habiles": 5,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 5,
+    "tipos": [
+     "Fuera de oficina"
+    ],
+    "por_tipo": {
+     "Fuera de oficina": [
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27"
+     ]
+    },
     "feriados": [],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
    "post_excepcion": false,
    "total_anterior": 0,
-   "racha": 0,
+   "racha": 2,
    "naCiclo": false,
    "diversidadWf": 0.0,
    "firma": "Sin actividad",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Sin actividad esta semana; su herramienta principal es "
-    },
-    {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": "."
+     "text": "Fuera de oficina (11 nov-30 nov 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "A",
@@ -1778,14 +1777,14 @@
      "viernes": "2026-11-13",
      "con_datos": true,
      "total": 17,
-     "semaforo": "verde",
+     "semaforo": "excepcion",
      "A": 17,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
      "S": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     },
@@ -1794,14 +1793,14 @@
      "viernes": "2026-11-20",
      "con_datos": true,
      "total": 0,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 0,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
      "S": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     },
@@ -1810,14 +1809,14 @@
      "viernes": "2026-11-27",
      "con_datos": true,
      "total": 0,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 0,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
      "S": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }

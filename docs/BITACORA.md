@@ -78,3 +78,6 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 
 ## 29 nov 2026: adopción trazable en Notion
 - Tabla "Adopción de la DJ" agregada a KPIs de Negocio (cortes 2 oct a 27 nov y resumen mensual). Se actualiza cada corte (CLAUDE.md, paso 5b). Motivo: que no dependa de Tony ni de un chat (Tony).
+
+## 30 nov 2026: Luis Ricardo Robert fuera de oficina 11 al 30 nov
+- Informado por Tony. Registrado en local y en Notion. Regenerados del corte 27 nov: GC Champion, GC Ejecutivo, Licencias y Fibi mensual (candidatos 7 a 6, mandos 3 a 2). Cortes del 13 y 20 nov no se tocaron.

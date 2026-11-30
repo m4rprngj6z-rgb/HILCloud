@@ -3,12 +3,12 @@
  "_redacto": "Claude, sobre out/FM_2026-11-27.json, out/DJ_2026-11-27.json y out/GL_2026-11-27.json; validado con scripts/validar_narrativa.py",
  "fibi_mensual": {
   "destacados": [
-   "21.4 acciones por persona por semana, ligeramente arriba de octubre (21.1), con 98% de las personas activas cada semana.",
+   "21.6 acciones por persona por semana, ligeramente arriba de octubre (21.1), con 98% de las personas activas cada semana.",
    "Workflow promedió 137 ejecuciones por semana (163 en octubre); ENN, CN y PLD concentran la mayor parte.",
-   "Frente a octubre, PLD subió 10% y RL 8%; GC bajó 30%."
+   "Frente a octubre, PLD subió 10% y RL 8%; GC bajó 26%."
   ],
   "decisiones": [
-   "Decidir sobre los 7 candidatos a liberar licencia; 3 son mandos.",
+   "Decidir sobre los 6 candidatos a liberar licencia; 2 son mandos.",
    "Formalizar el cambio de Champion en PLD."
   ]
  },

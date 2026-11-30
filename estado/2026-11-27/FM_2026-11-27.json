@@ -20,10 +20,10 @@
  "personas": 65,
  "dj": {
   "mes": {
-   "persona_semanas": 242,
-   "acciones": 5172,
+   "persona_semanas": 239,
+   "acciones": 5155,
    "semanas_utiles": 4,
-   "acc_ppw": 21.4,
+   "acc_ppw": 21.6,
    "activas_pct": 98,
    "wf_semana": 137.2
   },
@@ -35,7 +35,7 @@
    "activas_pct": 98,
    "wf_semana": 162.6
   },
-  "delta_pct": 1,
+  "delta_pct": 2,
   "delta_activas_pp": 0
  },
  "sds": [
@@ -119,11 +119,11 @@
    "nombre": "Gobierno Corporativo",
    "personas": 7,
    "mes": {
-    "persona_semanas": 25,
-    "acciones": 264,
+    "persona_semanas": 22,
+    "acciones": 247,
     "semanas_utiles": 4,
-    "acc_ppw": 10.6,
-    "activas_pct": 88,
+    "acc_ppw": 11.2,
+    "activas_pct": 95,
     "wf_semana": 5.8
    },
    "anterior": {
@@ -135,9 +135,9 @@
     "wf_semana": 9.4
    },
    "comparable": true,
-   "delta_pct": -30,
+   "delta_pct": -26,
    "en_excepcion_ant": false,
-   "candidatos_licencia": 2
+   "candidatos_licencia": 1
   },
   {
    "sd": "JC",
@@ -243,28 +243,28 @@
   {
    "corte": "9-13 nov 2026",
    "viernes": "2026-11-13",
-   "total": 21.5,
+   "total": 21.6,
    "excepcion": false,
    "del_mes": true
   },
   {
    "corte": "16-20 nov 2026",
    "viernes": "2026-11-20",
-   "total": 19.3,
+   "total": 19.7,
    "excepcion": false,
    "del_mes": true
   },
   {
    "corte": "23-27 nov 2026",
    "viernes": "2026-11-27",
-   "total": 25.3,
+   "total": 25.7,
    "excepcion": false,
    "del_mes": true
   }
  ],
  "grafica": "/home/claude/hilcloud/out/fm_graficas_2026-11-27/dj.png",
  "licencias": {
-  "candidatos": 7,
+  "candidatos": 6,
   "mandos": [
    {
     "nombre": "Julián Centeno",
@@ -277,20 +277,6 @@
      2,
      2,
      1,
-     0
-    ]
-   },
-   {
-    "nombre": "Luis Ricardo Robert",
-    "sd": "GC",
-    "nivel": "Subdirector",
-    "puesto": "Subdirector GC",
-    "apariciones": 2,
-    "cortes": 4,
-    "serie_mes": [
-     23,
-     17,
-     0,
      0
     ]
    },
@@ -367,24 +353,25 @@
     ]
    }
   ],
-  "mandos_n": 3,
+  "mandos_n": 2,
   "en_revision": 0,
   "no_candidato": 2,
   "cortes_contados": 4,
   "retroactivo": false
  },
  "porcentajes": [
-  -30,
+  -26,
   -1,
   0,
   1,
+  2,
   7,
   8,
   10,
-  30,
-  88,
+  26,
   91,
   94,
+  95,
   97,
   98,
   100

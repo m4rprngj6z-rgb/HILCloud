@@ -477,31 +477,31 @@
      "viernes": "2026-11-13",
      "total": 17,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     },
     {
      "corte": "16-20 nov 2026",
      "viernes": "2026-11-20",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     },
     {
      "corte": "23-27 nov 2026",
      "viernes": "2026-11-27",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 0,
    "total_8s": 82,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 2,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/lrobert.png"
   },
@@ -1239,87 +1239,6 @@
   }
  ],
  "candidatos": [
-  {
-   "usuario": "lrobert",
-   "nombre": "Luis Ricardo Robert",
-   "sd": "GC",
-   "nivel": "Subdirector",
-   "area": null,
-   "nota_licencia": null,
-   "serie": [
-    {
-     "corte": "5-9 oct 2026",
-     "viernes": "2026-10-09",
-     "total": 5,
-     "con_datos": true,
-     "excepcion": true,
-     "tipo_excepcion": "Juntas presenciales y fuera de oficina"
-    },
-    {
-     "corte": "12-16 oct 2026",
-     "viernes": "2026-10-16",
-     "total": 12,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "19-23 oct 2026",
-     "viernes": "2026-10-23",
-     "total": 15,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "26-30 oct 2026",
-     "viernes": "2026-10-30",
-     "total": 10,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "2-6 nov 2026",
-     "viernes": "2026-11-06",
-     "total": 23,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "9-13 nov 2026",
-     "viernes": "2026-11-13",
-     "total": 17,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
-    },
-    {
-     "corte": "16-20 nov 2026",
-     "viernes": "2026-11-20",
-     "total": 0,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "23-27 nov 2026",
-     "viernes": "2026-11-27",
-     "total": 0,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    }
-   ],
-   "total": 0,
-   "total_8s": 82,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 2,
-   "salto_atipico": false,
-   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/lrobert.png"
-  },
   {
    "usuario": "zulgarcia",
    "nombre": "Zuleycka García",
@@ -2428,31 +2347,31 @@
      "viernes": "2026-11-13",
      "total": 17,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     },
     {
      "corte": "16-20 nov 2026",
      "viernes": "2026-11-20",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     },
     {
      "corte": "23-27 nov 2026",
      "viernes": "2026-11-27",
      "total": 0,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 0,
    "total_8s": 82,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 2,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-11-27/lrobert.png"
   },

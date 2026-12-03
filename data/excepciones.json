@@ -429,6 +429,14 @@
    "tipo": "Vacaciones",
    "desde": "2026-11-26",
    "hasta": "2026-11-27"
+  },
+  {
+   "personas": [
+    "anraya"
+   ],
+   "tipo": "Vacaciones",
+   "desde": "2026-12-04",
+   "hasta": "2026-12-07"
   }
  ]
 }

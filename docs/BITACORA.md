@@ -84,3 +84,6 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 
 ## 30 nov 2026: Aaron Raya (CN) de vacaciones jue 26 y vie 27 nov
 - Informado por Tony. 2 días: no alcanza excepción; se queda en amarillo (24 contra ritmo de 35.4). Sin regenerar reportes (Tony).
+
+## 3 dic 2026: Aaron Raya (CN) de vacaciones vie 4 a lun 7 dic
+- Informado por Jorge Belloc a Tony. 1 día en cada corte (4 dic y 11 dic): no alcanza excepción; queda anotado.

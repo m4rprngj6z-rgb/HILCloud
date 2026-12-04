@@ -1,0 +1,8 @@
+{
+ "_corte": "30 nov-4 dic 2026",
+ "_redacto": "Claude, sobre out/<SD>_2026-12-04.json; validado con scripts/validar_narrativa.py",
+ "ejecutivo": {
+  "recomendacion": "RL registró 106 acciones, 38% más que la semana anterior (77), con 7 de 8 personas activas. Alan García casi triplicó su ritmo.",
+  "accion": "Buscar a Julián Centeno y Patsy Godínez, en atención alta."
+ }
+}

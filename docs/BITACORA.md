@@ -87,3 +87,14 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 
 ## 3 dic 2026: Aaron Raya (CN) de vacaciones vie 4 a lun 7 dic
 - Informado por Jorge Belloc a Tony. 1 día en cada corte (4 dic y 11 dic): no alcanza excepción; queda anotado.
+
+## 3 dic 2026: calendario PLD 7 al 13 dic (Israel Márquez)
+- Enviado por Israel Márquez (nuevo Champion PLD) a Tony; primer calendario de ausencias que manda PLD por iniciativa propia.
+- Martha Sotomayor: vacaciones vie 11 dic. 1 día: no alcanza excepción; queda anotado.
+- Ana Karen Martínez: semana completa marcada; ya está cubierta por su excepción vigente hasta 31 ene 2027. Sin cambio.
+- Mié 9 dic (desconexión 15:00) y jue 10 dic (desconexión 10:30 a 11:30): casi todo PLD. Son medias jornadas, no ausencias (mismo criterio que "viernes flexible"); no generan excepción. Anotar en la narrativa de PLD del corte 11 dic si el uso baja.
+
+## 4 dic 2026: corte 30 nov a 4 dic
+- 14 docx generados y validados. DJ: 1,720 acciones (+8%), 63 de 65 activas. Tabla "Adopción de la DJ" de Notion KPIs actualizada (fila 4 dic).
+- Export de usuarios del 4 dic: George Chirinos, Diana Castillo y Oscar Martínez (cortesías) siguen con licencia activa.
+- Nota: el ETL recalcula la semana del 27 nov en 1,590 acciones (en Notion quedó 1,544 con el export de ese día); el export nuevo trae registros tardíos de esa semana.

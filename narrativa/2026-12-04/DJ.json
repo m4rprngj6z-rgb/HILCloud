@@ -1,0 +1,23 @@
+{
+ "_corte": "30 nov-4 dic 2026",
+ "_redacto": "Claude, sobre out/DJ_2026-12-04.json y out/GL_2026-12-04.json; validado con scripts/validar_narrativa.py",
+ "fibi": {
+  "casos": [
+   "La DJ registró 1720 acciones, 8% más que la semana anterior; 63 de 65 personas activas.",
+   "CN fue la Subdirección con más acciones: 733, 35% más que la semana anterior.",
+   "GC y RL crecieron 41% y 38% frente a la semana anterior."
+  ],
+  "puntos": [
+   "Primer corte de diciembre: arranca el conteo de candidatos a liberar licencia del mes.",
+   "Israel Márquez, en transición como Champion de PLD, envió por iniciativa propia el calendario de ausencias de su equipo."
+  ]
+ },
+ "licencias": {
+  "notas": [
+   {
+    "titulo": "Diciembre",
+    "texto": "primer corte del mes."
+   }
+  ]
+ }
+}

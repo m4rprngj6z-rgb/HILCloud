@@ -41,3 +41,76 @@ card('dfuentes.html','#1FA2FF','#1DB954','#F72585','Harvey Wrapped 2026','Diana<
  dict(k='Tu workflow',v='Minuta desde transcripción',m=True,s='20 corridas desde el 24 sep: tu primer workflow.',bg='#F72585'),
  dict(k='Tu día Harvey',v='Jueves',s='A las 5 de la tarde.',bg='#7B2FF7'),
  dict(k='Tu tipo',v='Todoterreno',m=True,s='Usaste las 6 herramientas de Harvey, de Word a Spaces, sin depender de una sola.',bg='rgba(255,255,255,.12)',wide=True)],'Solo tú recibes esta tarjeta')
+card('soochoa.html','#00C2A8','#7B2FF7','#FF8C42','Harvey Wrapped 2026','Sofía<br>Ochoa','Simulacro · datos del 24 ago al 27 nov 2026','649','acciones en 14 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='343 acciones: tu mejor mes, con 69 por semana.',bg='#FF8C42',fg='#0E1230'),
+ dict(k='Tu dupla',v='Outlook y Word',m=True,s='350 de tus 649 acciones, casi mitad y mitad: 177 y 173.',bg='#1DB954',fg='#0E1230'),
+ dict(k='Tu workflow',v='Validador de Expedientes Legales',m=True,s='56 corridas desde el 24 sep.',bg='#7B2FF7'),
+ dict(k='Tu día Harvey',v='Jueves',s='A la 1 de la tarde.',bg='#1FA2FF'),
+ dict(k='Tu semana récord',v='100 acciones',m=True,s='del 12 al 16 oct; 40 de ellas en workflows.',bg='rgba(255,255,255,.12)',wide=True)],'Solo tú recibes esta tarjeta')
+
+# Arquetipos (Tony, 3 dic 2026): salen de la herramienta principal del periodo.
+# O: Mago/Maga del correo | W: Arquitecto/a | Wo: Alquimista | V: Guardián/a del archivo
+# A: Estratega | S: Solidario/a (comparte espacios) | 5+ herramientas sin una >35%: Todoterreno
+def arq(v,s): return dict(k='Tu arquetipo',v=v,m=True,s=s,bg='rgba(255,255,255,.12)',wide=True)
+F='Solo tú recibes esta tarjeta'
+card('rrcubillo.html','#FFD23F','#1FA2FF','#7B2FF7','Harvey Wrapped 2026','Raquel<br>Reyes',P,'296','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='99 acciones: tu mejor mes.',bg='#FFD23F',fg='#0E1230'),
+ dict(k='Tu workflow',v='Validador de Expedientes Legales',m=True,s='17 corridas desde el 24 sep.',bg='#7B2FF7'),
+ dict(k='Tu hora Harvey',v='Mediodía',s='Entre las 12 y la 1 es cuando más lo usas.',bg='#1FA2FF'),
+ dict(k='Tu semana récord',v='35',s='acciones del 24 al 28 ago; 20 de ellas en Word.',bg='#1DB954',fg='#0E1230'),
+ arq('La Guardiana del archivo','Tu fuerte es consultar tus expedientes: 84 acciones en Vault, más que en cualquier otra herramienta.')],F)
+card('farcos.html','#F72585','#7B2FF7','#00C2A8','Harvey Wrapped 2026','Fehebell<br>Arcos',P,'156','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='89 acciones: tu mejor mes.',bg='#F72585'),
+ dict(k='Tu día Harvey',v='Viernes',s='A las 10 de la mañana.',bg='#00C2A8',fg='#0E1230'),
+ dict(k='Tu semana récord',v='32',s='acciones del 12 al 16 oct; 21 de ellas en Assistant.',bg='#FFD23F',fg='#0E1230'),
+ dict(k='Tu día récord',v='20',s='acciones el 6 de noviembre.',bg='#7B2FF7'),
+ arq('La Estratega','Piensas en voz alta con Harvey: 2 de cada 3 de tus acciones fueron en Assistant.')],F)
+card('amireles.html','#1DB954','#FF8C42','#1FA2FF','Harvey Wrapped 2026','Alejandra<br>Mireles',P,'297','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='94 acciones: tu mejor mes.',bg='#FF8C42',fg='#0E1230'),
+ dict(k='Tu workflow',v='Clasificación de Productos y Servicios Niza',m=True,s='18 corridas desde el 24 sep.',bg='#1DB954',fg='#0E1230'),
+ dict(k='Tu día Harvey',v='Jueves',s='A las 11 de la mañana.',bg='#1FA2FF'),
+ dict(k='Tu semana récord',v='41',s='acciones del 10 al 14 ago; 28 de ellas en Assistant.',bg='#7B2FF7'),
+ arq('La Arquitecta','Construyes con procesos: 106 corridas de workflows, tu herramienta número uno.')],F)
+card('juagalvez.html','#1FA2FF','#FFD23F','#F72585','Harvey Wrapped 2026','Juan Miguel<br>Gálvez',P,'159','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='62 acciones: tu mejor mes.',bg='#1FA2FF'),
+ dict(k='Creciste',v='De 17 a 62',m=True,s='acciones al mes, de septiembre a octubre.',bg='#1DB954',fg='#0E1230'),
+ dict(k='Tu día Harvey',v='Miércoles',s='A las 2 de la tarde.',bg='#F72585'),
+ dict(k='Tu semana récord',v='36',s='acciones del 10 al 14 ago; 28 de ellas en Word.',bg='#FFD23F',fg='#0E1230'),
+ arq('El Alquimista','Conviertes borradores en documentos: 89 de tus 159 acciones fueron dentro de Word.')],F)
+card('zmanzur.html','#7B2FF7','#00C2A8','#FFD23F','Harvey Wrapped 2026','Zurihe<br>Manzur',P,'170','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='58 acciones: tu mejor mes.',bg='#00C2A8',fg='#0E1230'),
+ dict(k='Tu constancia',v='16 de 16',s='semanas con Harvey, sin faltar una.',bg='#FFD23F',fg='#0E1230'),
+ dict(k='Tu día Harvey',v='Martes',s='A las 5 de la tarde.',bg='#7B2FF7'),
+ dict(k='Tu semana récord',v='21',s='acciones, y la repetiste 3 veces: en agosto, octubre y noviembre.',bg='#F72585'),
+ arq('La Estratega','Piensas en voz alta con Harvey: Assistant es tu herramienta número uno (46 acciones desde el 24 sep), seguida de cerca por Vault (41).')],F)
+# Champions (3 dic 2026)
+card('jbelloc.html','#1FA2FF','#00C2A8','#7B2FF7','Harvey Wrapped 2026 · Champion','Jorge<br>Belloc',P,'352','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Septiembre',s='101 acciones: tu mejor mes.',bg='#1FA2FF'),
+ dict(k='Tu workflow',v='Generar Alegatos en Respuesta a Oficio',m=True,s='10 corridas desde el 24 sep.',bg='#FFD23F',fg='#0E1230'),
+ dict(k='Tu día Harvey',v='Jueves',s='Al mediodía.',bg='#7B2FF7'),
+ dict(k='Tu semana récord',v='38',s='acciones del 21 al 25 sep; 19 de ellas en Vault.',bg='#00C2A8',fg='#0E1230'),
+ arq('El Guardián del archivo','Tu fuerte es consultar tus expedientes: 191 acciones en Vault, más de la mitad de todo lo que hiciste.')],F)
+card('nsotelo.html','#F72585','#FFD23F','#1DB954','Harvey Wrapped 2026 · Champion','Karime<br>Sotelo',P,'582','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Noviembre',s='187 acciones: tu mejor mes.',bg='#F72585'),
+ dict(k='Tu workflow',v='Contrato de Donación',m=True,s='28 corridas desde el 24 sep.',bg='#1DB954',fg='#0E1230'),
+ dict(k='Tu día Harvey',v='Miércoles',s='A las 9 de la mañana.',bg='#1FA2FF'),
+ dict(k='Tu semana récord',v='83',s='acciones del 16 al 20 nov; 35 de ellas en workflows.',bg='#FFD23F',fg='#0E1230'),
+ arq('La Estratega','Assistant es tu base, con 210 acciones, y a su alrededor usaste 4 herramientas más.')],F)
+card('amhernandez.html','#7B2FF7','#FF8C42','#1FA2FF','Harvey Wrapped 2026 · Champion','Amed<br>Hernández',P,'240','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Noviembre',s='88 acciones: tu mejor mes.',bg='#7B2FF7'),
+ dict(k='Creciste',v='De 29 a 88',m=True,s='acciones al mes, de septiembre a noviembre.',bg='#1DB954',fg='#0E1230'),
+ dict(k='Tu día Harvey',v='Jueves',s='A las 10 de la mañana.',bg='#FF8C42',fg='#0E1230'),
+ dict(k='Tu semana récord',v='42',s='acciones del 23 al 27 nov; 33 de ellas en Assistant.',bg='#1FA2FF'),
+ arq('El Estratega','Piensas en voz alta con Harvey: 3 de cada 4 de tus acciones fueron en Assistant.')],F)
+card('gubernal.html','#00C2A8','#F72585','#FFD23F','Harvey Wrapped 2026 · Champion','Gustavo<br>Bernal',P,'386','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Septiembre',s='154 acciones: tu mejor mes.',bg='#00C2A8',fg='#0E1230'),
+ dict(k='Tu revelación',v='Vault',s='48 de tus 103 acciones desde el 24 sep.',bg='#F72585'),
+ dict(k='Tu día Harvey',v='Jueves',s='A las 2 de la tarde.',bg='#7B2FF7'),
+ dict(k='Tu semana récord',v='87',s='acciones del 14 al 18 sep; 85 de ellas en Assistant.',bg='#FFD23F',fg='#0E1230'),
+ arq('El Estratega','Piensas en voz alta con Harvey: 327 acciones en Assistant, tu herramienta número uno.')],F)
+card('jnajera.html','#FF8C42','#7B2FF7','#1DB954','Harvey Wrapped 2026 · Champion','Jean Cub<br>Nájera',P,'168','acciones en 16 semanas',[
+ dict(k='Tu mes pico',v='Octubre',s='58 acciones: tu mejor mes.',bg='#FF8C42',fg='#0E1230'),
+ dict(k='Tu workflow',v='Extraer Datos Laborales Banca',m=True,s='39 corridas desde el 24 sep.',bg='#7B2FF7'),
+ dict(k='Tu día Harvey',v='Viernes',s='A las 5 de la tarde.',bg='#1FA2FF'),
+ dict(k='Tu constancia',v='16 de 16',s='semanas con Harvey, sin faltar una.',bg='#1DB954',fg='#0E1230'),
+ arq('El Arquitecto','Construyes con procesos: 113 corridas de workflows, 2 de cada 3 de tus acciones.')],F)

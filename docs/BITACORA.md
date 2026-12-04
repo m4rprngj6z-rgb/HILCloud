@@ -98,3 +98,4 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - 14 docx generados y validados. DJ: 1,720 acciones (+8%), 63 de 65 activas. Tabla "Adopción de la DJ" de Notion KPIs actualizada (fila 4 dic).
 - Export de usuarios del 4 dic: George Chirinos, Diana Castillo y Oscar Martínez (cortesías) siguen con licencia activa.
 - Nota: el ETL recalcula la semana del 27 nov en 1,590 acciones (en Notion quedó 1,544 con el export de ese día); el export nuevo trae registros tardíos de esa semana.
+- 4 dic: último día de Gustavo Bernal como Champion de PLD (Tony). Agradecimiento en la Acción del Ejecutivo de PLD; regenerado solo ese docx.

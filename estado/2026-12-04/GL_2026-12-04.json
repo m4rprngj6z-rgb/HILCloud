@@ -733,15 +733,15 @@
      "viernes": "2026-12-04",
      "total": 5,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Transición funcional"
     }
    ],
    "total": 5,
    "total_8s": 80,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Transición funcional",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/gubernal.png"
   },
@@ -1792,15 +1792,15 @@
      "viernes": "2026-12-04",
      "total": 5,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Transición funcional"
     }
    ],
    "total": 5,
    "total_8s": 80,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Transición funcional",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/gubernal.png"
   },

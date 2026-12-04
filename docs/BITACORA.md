@@ -99,3 +99,4 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - Export de usuarios del 4 dic: George Chirinos, Diana Castillo y Oscar Martínez (cortesías) siguen con licencia activa.
 - Nota: el ETL recalcula la semana del 27 nov en 1,590 acciones (en Notion quedó 1,544 con el export de ese día); el export nuevo trae registros tardíos de esa semana.
 - 4 dic: último día de Gustavo Bernal como Champion de PLD (Tony). Agradecimiento en la Acción del Ejecutivo de PLD; regenerado solo ese docx.
+- 4 dic: Gustavo Bernal registrado como Transición funcional 30 nov a 4 dic (última semana); sale de atención alta y no cuenta en Licencias. Corte regenerado (atención alta DJ 10 a 9). Fila agregada en Notion HIL.

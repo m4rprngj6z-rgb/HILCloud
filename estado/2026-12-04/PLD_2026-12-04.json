@@ -14,8 +14,8 @@
   "personas": 19,
   "personas_activas": 18,
   "workflows": 39,
-  "atencion_alta": 4,
-  "evaluadas": 18
+  "atencion_alta": 3,
+  "evaluadas": 17
  },
  "calidad_datos": {
   "archivos": [
@@ -79,9 +79,9 @@
    "acciones": 52,
    "w": 5,
    "firma": "A>Wo>W>V>O",
-   "semaforo": "amarillo",
+   "semaforo": "verde",
    "que_pedir": [
-    "Buscar a Mario Manzano (18% de su ritmo), Gustavo Bernal (34% de su ritmo).",
+    "Buscar a Mario Manzano (18% de su ritmo).",
     "Proponer un primer uso de Workflow a Israel Márquez Becerra y Kelly Hernández: su puesto lo espera y no lo usa."
    ],
    "en_transicion": false
@@ -2935,8 +2935,8 @@
    "total": 5,
    "dias_activos": 3,
    "ultima_actividad": "2026-12-04 00:39:29",
-   "semaforo": "rojo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
@@ -2958,43 +2958,39 @@
    },
    "excepcion_actual": {
     "dias_habiles": 5,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 5,
+    "tipos": [
+     "Transición funcional"
+    ],
+    "por_tipo": {
+     "Transición funcional": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04"
+     ]
+    },
     "feriados": [],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
-   "post_excepcion": true,
+   "post_excepcion": false,
    "total_anterior": 0,
-   "racha": 0,
+   "racha": 3,
    "naCiclo": false,
    "diversidadWf": 0.0,
    "firma": "V>A",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Primera semana completa tras una excepción: la cifra todavía no se lee como ritmo sostenido. "
-    },
-    {
-     "text": "Caída concentrada en "
-    },
-    {
-     "text": "V",
-     "tool": "V"
-    },
-    {
-     "text": "."
+     "text": "Transición funcional (30 nov-4 dic 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "V",
-     "tool": "V"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "V",
@@ -3245,14 +3241,14 @@
      "viernes": "2026-12-04",
      "con_datos": true,
      "total": 5,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 2,
      "Wo": 0,
      "V": 3,
      "W": 0,
      "O": 0,
      "S": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }

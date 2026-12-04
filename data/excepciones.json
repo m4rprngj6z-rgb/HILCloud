@@ -437,6 +437,15 @@
    "tipo": "Vacaciones",
    "desde": "2026-12-04",
    "hasta": "2026-12-07"
+  },
+  {
+   "personas": [
+    "gubernal"
+   ],
+   "tipo": "Transición funcional",
+   "desde": "2026-11-30",
+   "hasta": "2026-12-04",
+   "nota": "Última semana en Gentera; entrega de Champion a Israel Márquez (Tony, 4 dic 2026)"
   }
  ]
 }

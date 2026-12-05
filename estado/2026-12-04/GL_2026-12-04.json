@@ -665,87 +665,6 @@
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/acasillas.png"
   },
   {
-   "usuario": "gubernal",
-   "nombre": "Gustavo Bernal",
-   "sd": "PLD",
-   "nivel": "Líder",
-   "area": null,
-   "nota_licencia": null,
-   "serie": [
-    {
-     "corte": "12-16 oct 2026",
-     "viernes": "2026-10-16",
-     "total": 10,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "19-23 oct 2026",
-     "viernes": "2026-10-23",
-     "total": 7,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "26-30 oct 2026",
-     "viernes": "2026-10-30",
-     "total": 7,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "2-6 nov 2026",
-     "viernes": "2026-11-06",
-     "total": 28,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "9-13 nov 2026",
-     "viernes": "2026-11-13",
-     "total": 10,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
-    },
-    {
-     "corte": "16-20 nov 2026",
-     "viernes": "2026-11-20",
-     "total": 13,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "23-27 nov 2026",
-     "viernes": "2026-11-27",
-     "total": 0,
-     "con_datos": true,
-     "excepcion": true,
-     "tipo_excepcion": "Fuera de oficina"
-    },
-    {
-     "corte": "30 nov-4 dic 2026",
-     "viernes": "2026-12-04",
-     "total": 5,
-     "con_datos": true,
-     "excepcion": true,
-     "tipo_excepcion": "Transición funcional"
-    }
-   ],
-   "total": 5,
-   "total_8s": 80,
-   "excepcion": true,
-   "tipo_excepcion": "Transición funcional",
-   "apariciones_mes": 0,
-   "salto_atipico": false,
-   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/gubernal.png"
-  },
-  {
    "usuario": "juagalvez",
    "nombre": "Juan Miguel Gálvez",
    "sd": "GC",
@@ -825,9 +744,171 @@
    "apariciones_mes": 1,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/juagalvez.png"
+  },
+  {
+   "usuario": "ealvarez",
+   "nombre": "Elisa Álvarez",
+   "sd": "CN",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 14,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "23-27 nov 2026",
+     "viernes": "2026-11-27",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "30 nov-4 dic 2026",
+     "viernes": "2026-12-04",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 8,
+   "total_8s": 100,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/ealvarez.png"
+  },
+  {
+   "usuario": "jnajera",
+   "nombre": "Jean Cub Nájera",
+   "sd": "RL",
+   "nivel": "Líder",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 18,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "23-27 nov 2026",
+     "viernes": "2026-11-27",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "30 nov-4 dic 2026",
+     "viernes": "2026-12-04",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 8,
+   "total_8s": 82,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/jnajera.png"
   }
  ],
- "ranking_juridico_universo": 65,
+ "ranking_juridico_universo": 64,
  "ranking_no_juridico": [
   {
    "usuario": "digcastillo",
@@ -1724,87 +1805,6 @@
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/acasillas.png"
   },
   {
-   "usuario": "gubernal",
-   "nombre": "Gustavo Bernal",
-   "sd": "PLD",
-   "nivel": "Líder",
-   "area": null,
-   "nota_licencia": null,
-   "serie": [
-    {
-     "corte": "12-16 oct 2026",
-     "viernes": "2026-10-16",
-     "total": 10,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "19-23 oct 2026",
-     "viernes": "2026-10-23",
-     "total": 7,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "26-30 oct 2026",
-     "viernes": "2026-10-30",
-     "total": 7,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "2-6 nov 2026",
-     "viernes": "2026-11-06",
-     "total": 28,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "9-13 nov 2026",
-     "viernes": "2026-11-13",
-     "total": 10,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": "Pyxis (presunto)"
-    },
-    {
-     "corte": "16-20 nov 2026",
-     "viernes": "2026-11-20",
-     "total": 13,
-     "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
-    },
-    {
-     "corte": "23-27 nov 2026",
-     "viernes": "2026-11-27",
-     "total": 0,
-     "con_datos": true,
-     "excepcion": true,
-     "tipo_excepcion": "Fuera de oficina"
-    },
-    {
-     "corte": "30 nov-4 dic 2026",
-     "viernes": "2026-12-04",
-     "total": 5,
-     "con_datos": true,
-     "excepcion": true,
-     "tipo_excepcion": "Transición funcional"
-    }
-   ],
-   "total": 5,
-   "total_8s": 80,
-   "excepcion": true,
-   "tipo_excepcion": "Transición funcional",
-   "apariciones_mes": 0,
-   "salto_atipico": false,
-   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/gubernal.png"
-  },
-  {
    "usuario": "juagalvez",
    "nombre": "Juan Miguel Gálvez",
    "sd": "GC",
@@ -1884,6 +1884,168 @@
    "apariciones_mes": 1,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/juagalvez.png"
+  },
+  {
+   "usuario": "ealvarez",
+   "nombre": "Elisa Álvarez",
+   "sd": "CN",
+   "nivel": "Gerente",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 11,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 14,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "23-27 nov 2026",
+     "viernes": "2026-11-27",
+     "total": 21,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "30 nov-4 dic 2026",
+     "viernes": "2026-12-04",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 8,
+   "total_8s": 100,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/ealvarez.png"
+  },
+  {
+   "usuario": "jnajera",
+   "nombre": "Jean Cub Nájera",
+   "sd": "RL",
+   "nivel": "Líder",
+   "area": null,
+   "nota_licencia": null,
+   "serie": [
+    {
+     "corte": "12-16 oct 2026",
+     "viernes": "2026-10-16",
+     "total": 13,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "19-23 oct 2026",
+     "viernes": "2026-10-23",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Vacaciones"
+    },
+    {
+     "corte": "26-30 oct 2026",
+     "viernes": "2026-10-30",
+     "total": 18,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "2-6 nov 2026",
+     "viernes": "2026-11-06",
+     "total": 12,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "9-13 nov 2026",
+     "viernes": "2026-11-13",
+     "total": 5,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": "Pyxis (presunto)"
+    },
+    {
+     "corte": "16-20 nov 2026",
+     "viernes": "2026-11-20",
+     "total": 10,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "23-27 nov 2026",
+     "viernes": "2026-11-27",
+     "total": 6,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    },
+    {
+     "corte": "30 nov-4 dic 2026",
+     "viernes": "2026-12-04",
+     "total": 8,
+     "con_datos": true,
+     "excepcion": false,
+     "tipo_excepcion": null
+    }
+   ],
+   "total": 8,
+   "total_8s": 82,
+   "excepcion": false,
+   "tipo_excepcion": null,
+   "apariciones_mes": 1,
+   "salto_atipico": false,
+   "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-04/jnajera.png"
   },
   {
    "usuario": "digcastillo",

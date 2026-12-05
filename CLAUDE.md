@@ -123,7 +123,7 @@ Decisiones abiertas y pendientes: docs/OPEN_DECISIONS.md (leer al iniciar; actua
   tratamiento politico. Nunca comparar Subdirectores con semaforo (pidio Karla Mendez; ver 8f).
 - Fibi mensual (idea de Tony, 2 oct): sustituye al Fibi semanal del ultimo viernes de cada mes. Primero: 30 oct.
 - Acciones = cada pregunta y cada follow-up. "Conversaciones" se probo y se retiro.
-- Universo de los reportes semanales: 65 personas de las 6 SD. En la junta mensual con la DJ se
+- Universo de los reportes semanales: 64 personas de las 6 SD (65 hasta el 4 dic 2026; salió Gustavo Bernal, PLD). En la junta mensual con la DJ se
   usa toda la DJ (67: + Fibi y Tony).
 - Cortesias a cargo de Karla Mendez (George Chirinos, Control Interno; Diana Gabriela Castillo,
   Compras): una linea informativa en el Ejecutivo de ENN, sin sumar a nada (REGLAS 8g).

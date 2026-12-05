@@ -116,7 +116,7 @@ def gerencias_genericas(ref):
 def universo_65(ref):
     n = sum(1 for p in _j('data/roster.json')['personas'].values()
             if p['sd'] in SDS and not p.get('excluido_metricas') and not p.get('baja_ejecutada'))
-    return ('ok', '65 personas en las 6 SD') if n == 65 else ('pendiente', f'{n} personas en las 6 SD (decisión: 65); revisar altas o bajas')
+    return ('ok', '64 personas en las 6 SD') if n == 64 else ('pendiente', f'{n} personas en las 6 SD (decisión: 64 desde la salida de Gustavo Bernal, 4 dic 2026); revisar altas o bajas')
 
 
 def firma(ref):
@@ -172,7 +172,7 @@ DECISIONES = [
     ('Sofía Ochoa no presenta', sofia_no_presenta),
     ('Fijados a mano sin choques de ausencia', fijos_sin_choques),
     ('Nombres de gerencia genéricos se quedan', gerencias_genericas),
-    ('Universo semanal: 65 personas de las 6 SD', universo_65),
+    ('Universo semanal: 64 personas de las 6 SD', universo_65),
     ('Firma: Gerente Contratos TI & AI', firma),
     ('Nunca raya larga', sin_raya_larga),
     ('3P en español', tres_p_en_espanol),

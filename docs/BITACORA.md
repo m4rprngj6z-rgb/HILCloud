@@ -106,3 +106,4 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - Decisión de Tony del 20 nov ("se bajan las cortesías"; recordatorio lunes 23 nov) y mensajes de aviso del 30 nov a George Chirinos y Diana Castillo: no se habían registrado en el repo, y el Ejecutivo de ENN del 4 dic los siguió mostrando.
 - Registrado: roster con baja_decidida 2026-11-20 para gchirinos, digcastillo y omartinez; el ETL ya no los pone en el recuadro de cortesías (desde el corte 11 dic). tests/test_decisiones.py los marca PENDIENTE hasta que la baja se ejecute en Harvey (sale en cada corte de caja).
 - Pendiente de Tony: ejecutar la baja en Harvey. Al confirmarla: baja_ejecutada true. Notion (tabla DJ y cortesías del HIL) sin tocar.
+- 7 dic: Alejandra Mireles (Teams) informa vacaciones de Diego Alvarado (GC), vie 11 a vie 18 dic. Corte 11 dic: 1 día, no alcanza excepción. Corte 14 a 18 dic: semana completa en excepción. Registrado en local y en Notion HIL.

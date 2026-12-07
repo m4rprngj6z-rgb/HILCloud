@@ -1,6 +1,6 @@
 {
  "_fuente": "Notion HIL, tabla 'Excepciones activas' (notion.so/37df66a17162812a9f53e15cb031792d). La mantiene unicamente Tony.",
- "_sincronizado": "2026-11-06",
+ "_sincronizado": "2026-12-04",
  "_regla": "Notion gana. Cada fila: a quien aplica (personas, sd o 'TODA_DJ'), rango de fechas inclusivo, tipo. El ETL decide que semanas quedan cubiertas con la regla documentada en docs/REGLAS_ETL.md.",
  "excepciones": [
   {
@@ -446,6 +446,14 @@
    "desde": "2026-11-30",
    "hasta": "2026-12-04",
    "nota": "Última semana en Gentera; entrega de Champion a Israel Márquez (Tony, 4 dic 2026)"
+  },
+  {
+   "personas": [
+    "dialvarado"
+   ],
+   "tipo": "Vacaciones",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-18"
   }
  ]
 }

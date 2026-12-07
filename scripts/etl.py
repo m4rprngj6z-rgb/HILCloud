@@ -673,7 +673,7 @@ def build(corte_fin, sd, uploads, o_en_a=False, vault_solo_superficie=False):
     # a totales, semaforo, urgencia ni gerencias. Sin cuenta antes de su alta.
     cortesias = []
     for u, p in roster['personas'].items():
-        if p.get('seguimiento_sd') != sd or p.get('baja_ejecutada'):
+        if p.get('seguimiento_sd') != sd or p.get('baja_ejecutada') or p.get('baja_decidida'):   # Tony, 7 dic 2026
             continue
         alta = date.fromisoformat(p['alta']) if p.get('alta') else None
         if alta and alta > cur_fri:

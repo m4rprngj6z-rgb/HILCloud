@@ -346,7 +346,9 @@
    "area": "Control Interno",
    "seguimiento_sd": "ENN",
    "solicito": "Karla Méndez",
-   "nota_licencia": "Cortesía otorgada por Karla Méndez; su uso aparece en el Ejecutivo de ENN"
+   "nota_licencia": "Cortesía otorgada por Karla Méndez; su uso aparece en el Ejecutivo de ENN",
+   "baja_decidida": "2026-11-20",
+   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic)."
   },
   "jcajuarez": {
    "sd": "EXTERNO",
@@ -820,7 +822,9 @@
    "alta": "2026-09-30",
    "seguimiento_sd": "ENN",
    "solicito": "Karla Méndez",
-   "nota_licencia": "Cortesía solicitada por Karla Méndez (30 sep 2026); su uso aparece en el Ejecutivo de ENN"
+   "nota_licencia": "Cortesía solicitada por Karla Méndez (30 sep 2026); su uso aparece en el Ejecutivo de ENN",
+   "baja_decidida": "2026-11-20",
+   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic)."
   },
   "omartinez": {
    "sd": "EXTERNO",
@@ -836,7 +840,9 @@
    "area": "Control Interno, Gestión GRC",
    "alta": "2026-10-15",
    "nota": "Oscar Alejandro Martínez Contreras. Licencia decidida por Tony (15 oct 2026); recibe la de Bryan Trujillo (Tony con Fibi, 22 oct 2026; antes se había previsto la de César Berelleza). Acceso confirmado el 29 oct 2026 (Tony).",
-   "nota_licencia": "Alta reciente: acceso confirmado el 29 oct 2026 (Tony). No se evalúa como candidato en octubre; entra al Gobierno de Licencias desde noviembre."
+   "nota_licencia": "Alta reciente: acceso confirmado el 29 oct 2026 (Tony). No se evalúa como candidato en octubre; entra al Gobierno de Licencias desde noviembre.",
+   "baja_decidida": "2026-11-20",
+   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic)."
   },
   "gubernal": {
    "sd": "SALIDA",

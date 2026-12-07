@@ -16,7 +16,6 @@ Cosas que necesitan una decisión de Tony (o de quien se indica) antes de poder 
 | D2 | ¿Se dio la sesión de Assistant del 5 nov? | De eso depende si sale su encuesta | Si no se dio, solo sale la encuesta de RL | Tony | Hoy |
 | D3 | Champion suplente de GC | Alejandra Mireles fuera del 3 al 24 nov | Gabriel Juárez | Tony | Corte del 13 nov |
 | D4 | Fecha límite de los paquetes de sustento 2027 por Champion | El "viernes 13 nov" lo puso Claude, no Tony. Además, ¿a quién se le manda el de GC? | Vie 13 nov; GC a Gabriel Juárez | Tony | Ya |
-| D5 | Cortesías de Karla (George Chirinos, Diana Castillo) | Fibi escribió a TO que las licencias prestadas se recuperarían. Diana con uso bajo; George con uso alto por ráfagas (232 acciones, 24 sep-27 nov; corregido 30 nov) | Decidir cuándo y quién se lo dice a Karla | Tony / Fibi | Antes de la renovación |
 | D6 | ¿Se usa la lista de candidatos de licencias de octubre? | 11 candidatos (3 cortesías). Va contra el argumento de inequidad del correo de Fibi. César Berelleza va en ascenso (1 a 20) | Guardarla como último recurso; si se usa, empezar por las cortesías | Tony / Fibi | Sesión de KPIs de noviembre |
 | D7 | KPI 2 de ENN en Notion (7 a 2 abogados externos) | Tony: "no tiene sentido". Sigue en Notion como real de sep 2026 | Corregir la nota en Notion (decir a Tony el cambio exacto antes) | Tony | Sin fecha |
 | D8 | Línea base del KPI 8 de PLD | Wave dice 8 h; la medición de sep dice 67 min sin Harvey. El sustento ya usa 67 min | Anotar en Notion que la base medida es 67 min | Tony | Sin fecha |
@@ -26,6 +25,12 @@ Cosas que necesitan una decisión de Tony (o de quien se indica) antes de poder 
 | D12 | Cápsulas exprés de 10 min por área | Propuesta de Claude (30 oct), sin decisión | Empezar con Champions | Tony | Sin fecha |
 | D13 | Dirección visual de las insignias | Karla agregó algo (30 oct) | Pendiente | Tony | Sin fecha |
 | D14 | Excepción de Juan Miguel Gálvez (GC), trabajo presencial | No se registra hasta que Tony dé fechas; Alejandra lo resuelve | Esperar fechas | Tony | Sin fecha |
+
+## 1b. Decididas recientes
+
+| # | Decisión | Decidió | Dónde vive |
+|---|---|---|---|
+| D5 | Cortesías de Karla (George Chirinos, Diana Castillo, Oscar Martínez): se retiran las licencias | Tony, 20 nov 2026 (avisos 30 nov) | data/roster.json (baja_decidida), tests/test_decisiones.py; ejecución en Harvey pendiente |
 
 ## 2. Pendientes con fecha
 

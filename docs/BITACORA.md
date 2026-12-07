@@ -101,3 +101,8 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - 4 dic: último día de Gustavo Bernal como Champion de PLD (Tony). Agradecimiento en la Acción del Ejecutivo de PLD; regenerado solo ese docx.
 - 4 dic: Gustavo Bernal registrado como Transición funcional 30 nov a 4 dic (última semana); sale de atención alta y no cuenta en Licencias. Corte regenerado (atención alta DJ 10 a 9). Fila agregada en Notion HIL.
 - 4 dic: Gustavo Bernal dejó Gentera (Tony). Fuera del roster (Notion HIL: sin fila en PLD, Champion = Israel Márquez desde 4 dic; repo: gubernal con sd SALIDA y baja_ejecutada). Universo semanal 64 (CLAUDE.md y tests/test_decisiones.py). Corte regenerado: DJ 1,715 acciones, 62 de 64; PLD 315, 17 de 18. Fila de Notion KPIs corregida. Pendiente: quitar su licencia y pasar el rol Champion a Israel en Harvey.
+
+## 7 dic 2026: cortesías de Karla, registro tardío
+- Decisión de Tony del 20 nov ("se bajan las cortesías"; recordatorio lunes 23 nov) y mensajes de aviso del 30 nov a George Chirinos y Diana Castillo: no se habían registrado en el repo, y el Ejecutivo de ENN del 4 dic los siguió mostrando.
+- Registrado: roster con baja_decidida 2026-11-20 para gchirinos, digcastillo y omartinez; el ETL ya no los pone en el recuadro de cortesías (desde el corte 11 dic). tests/test_decisiones.py los marca PENDIENTE hasta que la baja se ejecute en Harvey (sale en cada corte de caja).
+- Pendiente de Tony: ejecutar la baja en Harvey. Al confirmarla: baja_ejecutada true. Notion (tabla DJ y cortesías del HIL) sin tocar.

@@ -164,6 +164,17 @@ def inhabil_cuenta_como_fuera(ref):
     return 'falla', f'2 días + inhábil -> {a}; inhábil solo -> {b}'
 
 
+def cortesias_retiradas(ref):
+    P = _j('data/roster.json')['personas']
+    us = ['gchirinos', 'digcastillo', 'omartinez']
+    if any(not P.get(u, {}).get('baja_decidida') for u in us):
+        return 'falla', 'falta baja_decidida en alguna cortesía (decisión de Tony, 20 nov 2026)'
+    pend = [P[u]['nombre'] for u in us if not P[u].get('baja_ejecutada')]
+    if pend:
+        return 'pendiente', 'baja decidida, falta ejecutarla en Harvey: ' + ', '.join(pend) + ' (al ejecutarla: baja_ejecutada true)'
+    return 'ok', 'las 3 licencias de cortesía retiradas'
+
+
 DECISIONES = [
     ('Workflow 15 oct: Tony coordina, Karime apoya, 3 guías de mesa fijas', workflow_15oct),
     ('Word: Karime coordina sola, Tony de respaldo', word_playbook_karime),
@@ -173,6 +184,7 @@ DECISIONES = [
     ('Fijados a mano sin choques de ausencia', fijos_sin_choques),
     ('Nombres de gerencia genéricos se quedan', gerencias_genericas),
     ('Universo semanal: 64 personas de las 6 SD', universo_65),
+    ('Cortesías de Karla retiradas (Tony, 20 nov)', cortesias_retiradas),
     ('Firma: Gerente Contratos TI & AI', firma),
     ('Nunca raya larga', sin_raya_larga),
     ('3P en español', tres_p_en_espanol),

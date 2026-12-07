@@ -454,6 +454,21 @@
    "tipo": "Vacaciones",
    "desde": "2026-12-11",
    "hasta": "2026-12-18"
+  },
+  {
+   "sd": "TODA_DJ",
+   "tipo": "Día inhábil",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-10",
+   "nota": "Fiestas corporativas"
+  },
+  {
+   "personas": [
+    "msotomayor"
+   ],
+   "tipo": "Vacaciones",
+   "desde": "2026-12-11",
+   "hasta": "2026-12-11"
   }
  ]
 }

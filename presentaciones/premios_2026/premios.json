@@ -26,14 +26,14 @@
  {
   "sec": "Menciones",
   "tag": "Mención",
-  "icon": "FaMugHot",
-  "premio": "Ponche con piquete",
-  "frase": "La semana que se le pasó la mano",
+  "icon": "FaCalendarWeek",
+  "premio": "Las Nueve Posadas",
+  "frase": "La semana que fue de posada en posada",
   "stat": "88",
   "label": "acciones en la semana del 23 al 27 de noviembre",
   "quien": "Alfredo Duarte",
   "sd": "Expansión de Nuevos Negocios",
-  "mc": "Hay ponches y hay ponches con piquete. Esta es la semana en que a alguien se le pasó la mano: 88 acciones del 23 al 27 de noviembre. El ponche con piquete es para... Alfredo Duarte."
+  "mc": "Son nueve posadas, una tras otra, y hay que aguantarlas todas. Esta persona tuvo su semana de posadas: 88 acciones del 23 al 27 de noviembre. Las Nueve Posadas son para... Alfredo Duarte."
  },
  {
   "sec": "Menciones",
@@ -74,7 +74,7 @@
  {
   "sec": "Las Figuras del Nacimiento",
   "tag": "Figura del Nacimiento",
-  "icon": "FaProjectDiagram",
+  "icon": "GiShepherdsCrook",
   "premio": "La Pastora",
   "frase": "Arrea al rebaño por el mismo camino, cada vez",
   "stat": "135",

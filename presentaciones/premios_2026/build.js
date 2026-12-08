@@ -1,6 +1,6 @@
 const pptxgen = require('pptxgenjs');
 const React = require('react'); const RDS = require('react-dom/server'); const sharp = require('sharp');
-const fa = require('react-icons/fa');
+const fa = { ...require('react-icons/fa'), ...require('react-icons/gi') };
 const { applyTheme } = require('/root/.claude/skills/synced/e2bbeef2-bbae-4d47-8a5a-3cd933e34300_d7a65d70-982d-45b7-bcd4-21a0e58ba499/pptx/scripts/apply_theme.js');
 const P = require('./premios.json');
 const THEME = { name: 'Pastorela DJ', headFontFace: 'Cambria', bodyFontFace: 'Calibri',
@@ -32,16 +32,16 @@ async function icon(name, color='14213D') {
   s.addText('Premios Harvey 2026', { x: 0.6, y: 2.9, w: 8.8, h: 0.6, fontSize: 24, color: GOLD, align: 'center', isTextBox: true });
   s.addText('Dirección Jurídica  |  9 de diciembre de 2026', { x: 0.6, y: 3.6, w: 8.8, h: 0.4, fontSize: 14, color: MUTED, align: 'center', isTextBox: true });
   s.addNotes('Bienvenida. Este año la DJ empezó a trabajar todos los días con inteligencia artificial. Hoy lo celebramos al estilo de una pastorela. Hay 24 trofeos, y ninguno es de adorno: todos salen de cómo cada quien usó Harvey de verdad.');
-  // 2 cómo se eligieron
+  // 2 lo que logró la DJ
   s = pres.addSlide({ masterName: 'NOCHE', sectionTitle: 'Apertura' });
-  s.addText('Cómo se eligieron', { x: 0.6, y: 0.5, w: 8.8, h: 0.7, fontFace: 'Cambria', fontSize: 36, bold: true, color: 'FFFFFF', isTextBox: true, margin: 0 });
-  const st = [['24','trofeos, 24 personas distintas'],['25','semanas de uso real de Harvey, de junio a diciembre'],['6 de 6','Subdirecciones con trofeo']];
+  s.addText('Antes de los premios: lo que logró la DJ', { x: 0.6, y: 0.5, w: 8.8, h: 0.7, fontFace: 'Cambria', fontSize: 32, bold: true, color: 'FFFFFF', isTextBox: true, margin: 0 });
+  const st = [['27,567','acciones con Harvey desde junio'],['9 de cada 10','personas de la DJ lo usan cada semana'],['48 → 6.5 min','para revisar un expediente en ENN']];
   st.forEach((t, i) => { const x = 0.6 + i * 3.0;
-    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.6, w: 2.7, h: 2.6, rectRadius: 0.12, fill: { color: CARD }, line: { color: CARD }, objectName: 'tarjeta' + i });
-    s.addText(t[0], { x: x + 0.2, y: 1.85, w: 2.3, h: 1.0, fontFace: 'Cambria', fontSize: 48, bold: true, color: GOLD, isTextBox: true, margin: 0 });
-    s.addText(t[1], { x: x + 0.2, y: 2.9, w: 2.3, h: 1.1, fontSize: 15, color: 'FFFFFF', valign: 'top', isTextBox: true, margin: 0 }); });
-  s.addText('Cada dato sale del registro de uso de Harvey. Las ausencias documentadas no le quitaron el premio a nadie.', { x: 0.6, y: 4.4, w: 8.8, h: 0.5, fontSize: 14, italic: true, color: MUTED, isTextBox: true, margin: 0 });
-  s.addNotes('Las reglas, rápido: cada premio sale de datos de uso real, de junio a la fecha. Nadie se lleva dos. Todas las Subdirecciones tienen trofeo. Y nadie lo perdió por vacaciones o incapacidad. Empezamos con las menciones.');
+    s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.55, w: 2.7, h: 2.4, rectRadius: 0.12, fill: { color: CARD }, line: { color: CARD }, objectName: 'tarjeta' + i });
+    s.addText(t[0], { x: x + 0.15, y: 1.85, w: 2.4, h: 0.7, fontFace: 'Cambria', fontSize: 24, bold: true, color: GOLD, isTextBox: true, margin: 0, fit: 'shrink' });
+    s.addText(t[1], { x: x + 0.2, y: 2.75, w: 2.3, h: 1.0, fontSize: 15, color: 'FFFFFF', valign: 'top', isTextBox: true, margin: 0 }); });
+  s.addText('Los premios reconocen los casos más icónicos. El logro es de toda la DJ.', { x: 0.6, y: 4.2, w: 8.8, h: 0.5, fontSize: 18, italic: true, color: GOLD, isTextBox: true, margin: 0 });
+  s.addNotes('Antes de abrir los sobres, una cosa: esto no es solo de quienes van a pasar al frente. Desde junio, la DJ ha hecho más de 27 mil acciones con Harvey; nueve de cada diez personas lo usan cada semana; y en ENN, revisar un expediente pasó de 48 minutos a 6 y medio. Los premios reconocen los casos más icónicos, pero el logro es de toda la DJ. Cada trofeo sale de datos reales, nadie se lleva dos, y todas las Subdirecciones tienen el suyo. Empezamos con las menciones.');
   // premios
   let sec = null;
   for (const a of P) {
@@ -54,9 +54,9 @@ async function icon(name, color='14213D') {
     s.addText(a.stat, { x: 0.6, y: 2.55, w: 4.3, h: 1.1, fontFace: 'Cambria', fontSize: a.stat.length > 5 ? 48 : 60, bold: true, color: GOLD, isTextBox: true, margin: 0 });
     s.addText(a.label, { x: 0.6, y: 3.7, w: 4.3, h: 1.0, fontSize: 15, color: 'FFFFFF', valign: 'top', isTextBox: true, margin: 0 });
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x: 5.3, y: 2.55, w: 4.1, h: 2.1, rectRadius: 0.12, fill: { color: CARD }, line: { color: CARD }, objectName: 'ganador' });
-    s.addText('Se lo lleva', { x: 5.6, y: 2.8, w: 3.5, h: 0.35, fontSize: 12, bold: true, color: GOLD, isTextBox: true, margin: 0 });
-    s.addText(a.quien, { x: 5.6, y: 3.15, w: 3.5, h: 0.9, fontFace: 'Cambria', fontSize: 26, bold: true, color: 'FFFFFF', valign: 'top', isTextBox: true, margin: 0, fit: 'shrink' });
-    s.addText(a.sd, { x: 5.6, y: 4.05, w: 3.5, h: 0.4, fontSize: 14, color: MUTED, isTextBox: true, margin: 0 });
+    s.addText('Y el trofeo es para...', { x: 5.6, y: 2.8, w: 3.5, h: 0.35, fontSize: 13, bold: true, italic: true, color: GOLD, isTextBox: true, margin: 0 });
+    s.addText(a.quien, { x: 5.6, y: 3.2, w: 3.5, h: 0.85, fontFace: 'Cambria', fontSize: 26, bold: true, color: 'FFFFFF', valign: 'top', isTextBox: true, margin: 0, fit: 'shrink', objectName: 'revela_nombre' });
+    s.addText(a.sd, { x: 5.6, y: 4.05, w: 3.5, h: 0.4, fontSize: 14, color: MUTED, isTextBox: true, margin: 0, objectName: 'revela_sd' });
     s.addNotes(a.mc);
   }
   // Reyes Magos
@@ -77,7 +77,7 @@ async function icon(name, color='14213D') {
   badge(s, star, 4.45, 0.6, 1.1);
   s.addText('La Estrella de Belén', { x: 0.6, y: 1.9, w: 8.8, h: 0.8, fontFace: 'Cambria', fontSize: 40, bold: true, color: 'FFFFFF', align: 'center', isTextBox: true });
   s.addText('La que guía el camino', { x: 0.6, y: 2.7, w: 8.8, h: 0.5, fontSize: 20, italic: true, color: MUTED, align: 'center', isTextBox: true });
-  s.addText('Zurihe Manzur', { x: 0.6, y: 3.45, w: 8.8, h: 0.7, fontFace: 'Cambria', fontSize: 32, bold: true, color: GOLD, align: 'center', isTextBox: true });
+  s.addText('Zurihe Manzur', { x: 0.6, y: 3.45, w: 8.8, h: 0.7, fontFace: 'Cambria', fontSize: 32, bold: true, color: GOLD, align: 'center', isTextBox: true, objectName: 'revela_nombre' });
 
   s.addNotes('Y no hay pastorela sin estrella. La que nos puso en este camino, la que creyó que la DJ podía trabajar distinto, y que además usó Harvey todas las semanas desde agosto. La Estrella de Belén es para... Zurihe Manzur.');
   // Cierre

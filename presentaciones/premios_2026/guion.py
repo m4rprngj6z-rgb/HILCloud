@@ -9,7 +9,7 @@ s.left_margin=s.right_margin=Inches(0.5); s.top_margin=s.bottom_margin=Inches(0.
 st=d.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(8.5)
 h=d.add_paragraph(); r=h.add_run('Premios Harvey 2026: guion del M.C.'); r.bold=True; r.font.size=Pt(15); r.font.color.rgb=RGBColor(0x14,0x21,0x3D)
 p=d.add_paragraph('Fiesta de la DJ, miércoles 9 de diciembre. 24 trofeos, 24 personas. En cada premio: lees la entrada y el dato, dices "y el trofeo es para..." y das clic: aparece el nombre. El texto completo está en las notas de cada lámina.'); p.runs[0].italic=True
-rows=[('1-2','Apertura','','Bienvenida y "lo que logró la DJ": 27,567 acciones desde junio, 9 de cada 10 lo usan cada semana, expedientes ENN de 48 a 6.5 min. Los premios reconocen los casos más icónicos; el logro es de toda la DJ.')]
+rows=[('1-2','Apertura','','Bienvenida y "lo que logró la DJ": 27,567 acciones desde junio, 9 de cada 10 lo usan cada semana, 6 de 6 Subdirecciones. Los premios reconocen los casos más icónicos; el logro es de toda la DJ.')]
 for i,a in enumerate(P): rows.append((str(i+3),a['premio'],f"{a['quien']} ({a['sd']})",a['stat']+' '+a['label']))
 rows.append(('20','Los Reyes Magos (6 trofeos)','Karime Sotelo, Jorge Belloc, Israel Márquez, Alejandra Mireles, Amed Hernández, Jean Cub Nájera','Pasan al frente los 6 Champions.'))
 rows.append(('21','La Estrella de Belén','Zurihe Manzur (clic para revelar)','La que guía el camino. Cierre de premios.'))

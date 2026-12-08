@@ -35,13 +35,13 @@ async function icon(name, color='14213D') {
   // 2 lo que logró la DJ
   s = pres.addSlide({ masterName: 'NOCHE', sectionTitle: 'Apertura' });
   s.addText('Antes de los premios: lo que logró la DJ', { x: 0.6, y: 0.5, w: 8.8, h: 0.7, fontFace: 'Cambria', fontSize: 32, bold: true, color: 'FFFFFF', isTextBox: true, margin: 0 });
-  const st = [['27,567','acciones con Harvey desde junio'],['9 de cada 10','personas de la DJ lo usan cada semana'],['48 → 6.5 min','para revisar un expediente en ENN']];
+  const st = [['27,567','acciones con Harvey desde junio'],['9 de cada 10','personas de la DJ lo usan cada semana'],['6 de 6','Subdirecciones trabajando con Harvey']];
   st.forEach((t, i) => { const x = 0.6 + i * 3.0;
     s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y: 1.55, w: 2.7, h: 2.4, rectRadius: 0.12, fill: { color: CARD }, line: { color: CARD }, objectName: 'tarjeta' + i });
     s.addText(t[0], { x: x + 0.15, y: 1.85, w: 2.4, h: 0.7, fontFace: 'Cambria', fontSize: 24, bold: true, color: GOLD, isTextBox: true, margin: 0, fit: 'shrink' });
     s.addText(t[1], { x: x + 0.2, y: 2.75, w: 2.3, h: 1.0, fontSize: 15, color: 'FFFFFF', valign: 'top', isTextBox: true, margin: 0 }); });
   s.addText('Los premios reconocen los casos más icónicos. El logro es de toda la DJ.', { x: 0.6, y: 4.2, w: 8.8, h: 0.5, fontSize: 18, italic: true, color: GOLD, isTextBox: true, margin: 0 });
-  s.addNotes('Antes de abrir los sobres, una cosa: esto no es solo de quienes van a pasar al frente. Desde junio, la DJ ha hecho más de 27 mil acciones con Harvey; nueve de cada diez personas lo usan cada semana; y en ENN, revisar un expediente pasó de 48 minutos a 6 y medio. Los premios reconocen los casos más icónicos, pero el logro es de toda la DJ. Cada trofeo sale de datos reales, nadie se lleva dos, y todas las Subdirecciones tienen el suyo. Empezamos con las menciones.');
+  s.addNotes('Antes de abrir los sobres, una cosa: esto no es solo de quienes van a pasar al frente. Desde junio, la DJ ha hecho más de 27 mil acciones con Harvey; nueve de cada diez personas lo usan cada semana, en las seis Subdirecciones. Los premios reconocen los casos más icónicos, pero el logro es de toda la DJ. Cada trofeo sale de datos reales, nadie se lleva dos, y todas las Subdirecciones tienen el suyo. Empezamos con las menciones.');
   // premios
   let sec = null;
   for (const a of P) {

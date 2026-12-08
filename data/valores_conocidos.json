@@ -1,0 +1,6 @@
+{
+ "_nota": "Valores ya vistos en el export de uso. scripts/vigilar_valores.py avisa en cada corte si aparece uno nuevo (Tony, 8 dic 2026: detectar el uso de Harvey desde Microsoft 365 Copilot). Al aparecer uno: decidir con Tony su código y agregarlo aquí.",
+ "Superficie del producto": ["ASISTENTE", "OUTLOOK", "WORD", "WORKFLOW", "VAULT", "PLAYBOOK", "CENTRO_DE_COMANDO"],
+ "Punto de acceso": ["WEB", "APLICACIÓN MÓVIL", "CORREO ELECTRÓNICO"],
+ "Subsuperficie": ["ASSISTANT_THREAD", "ASSISTANT_THREAD_FOLLOWUP", "WORKFLOW_PUBLISHED", "WORKFLOW_TEST", "TABLA_DE_REVISIÓN"]
+}

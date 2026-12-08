@@ -63,3 +63,6 @@ echo "== Corte de caja"
 # HIL=<fetch del HIL fuera del repo> para incluir el diff contra Notion.
 HARG=(); [ -n "${HIL:-}" ] && HARG=(--hil "$HIL")
 python3 scripts/corte_de_caja.py --corte-fin "$FIN" "${HARG[@]}"
+
+echo "== Valores nuevos en el export (Copilot u otra superficie)"
+python3 scripts/vigilar_valores.py "$UPL" --salida "out/CorteDeCaja_${FIN}.md"

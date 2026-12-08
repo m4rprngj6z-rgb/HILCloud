@@ -426,3 +426,7 @@ Columna S en el reporte de Champion y código S en la Firma.
 One-pager: primero "Licencias a liberar en <mes>" con nombre, SD, puesto, veces entre los 10 de menor uso, acciones por semana y
 decisión (Liberar; Decide Dirección para Director y Subdirección). Debajo, el snapshot de la DJ. Aquí sí van nombres: el
 propósito es decidir licencias. Las capacitaciones ya no se muestran en ningún reporte (cerraron el 19 nov).
+
+## Valores nuevos en el export (Tony, 8 dic 2026)
+- `scripts/vigilar_valores.py` corre al final de `correr_corte.sh` y avisa (en pantalla y al final del corte de caja) si el export de uso trae un valor nunca visto en Superficie del producto, Punto de acceso o Subsuperficie. Los valores conocidos viven en `data/valores_conocidos.json`.
+- Motivo: Harvey funciona como agente dentro de Microsoft 365 Copilot (incluido Outlook). Jorge Belloc lo usó el lun 7 dic, 12:00 (Tony). Hasta el export del 4 dic no existe etiqueta de Copilot. Cuando aparezca: se decide con Tony su código de herramienta y su precedencia, se agrega al ETL y aquí.

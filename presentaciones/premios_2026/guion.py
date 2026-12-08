@@ -8,12 +8,12 @@ d=Document(); s=d.sections[0]; s.orientation=WD_ORIENT.LANDSCAPE; s.page_width,s
 s.left_margin=s.right_margin=Inches(0.5); s.top_margin=s.bottom_margin=Inches(0.45)
 st=d.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(8.5)
 h=d.add_paragraph(); r=h.add_run('Premios Harvey 2026: guion del M.C.'); r.bold=True; r.font.size=Pt(15); r.font.color.rgb=RGBColor(0x14,0x21,0x3D)
-p=d.add_paragraph('Fiesta de la DJ, miércoles 9 de diciembre. 24 trofeos, 24 personas. En cada premio: lees la entrada y el dato, dices "y el trofeo es para..." y das clic: aparece el nombre. El texto completo está en las notas de cada lámina.'); p.runs[0].italic=True
-rows=[('1-2','Apertura','','Bienvenida y "lo que logró la DJ": 27,567 acciones desde junio, 9 de cada 10 lo usan cada semana, 6 de 6 Subdirecciones. Los premios reconocen los casos más icónicos; el logro es de toda la DJ.')]
+p=d.add_paragraph('Fiesta de la DJ, miércoles 9 de diciembre. Hilo conductor: el camino de la pastorela (el camino, los personajes, los que llegaron más lejos, los que guiaron, la invitación). 24 trofeos, 24 personas. En cada premio: lees la entrada y el dato, dices "y el trofeo es para..." y das clic: aparece el nombre. El texto completo está en las notas de cada lámina.'); p.runs[0].italic=True
+rows=[('1','Apertura','','Bienvenida.'),('2','El camino','','Lo que antes tomaba días, hoy toma minutos: tres días de posada / romper la piñata (PLD); casi un Guadalupe-Reyes / semana y media (CN); del recalentado al recalentado / antes de que acabe la posada (RL). El logro es de toda la DJ.')]
 for i,a in enumerate(P): rows.append((str(i+3),a['premio'],f"{a['quien']} ({a['sd']})",a['stat']+' '+a['label']))
 rows.append(('20','Los Reyes Magos (6 trofeos)','Karime Sotelo, Jorge Belloc, Israel Márquez, Alejandra Mireles, Amed Hernández, Jean Cub Nájera','Pasan al frente los 6 Champions.'))
 rows.append(('21','La Estrella de Belén','Zurihe Manzur (clic para revelar)','La que guía el camino. Cierre de premios.'))
-rows.append(('22','Cierre','','Feliz Navidad.'))
+rows.append(('22','Cierre','','Llegamos a Belén. El nacimiento no está completo: en 2027, más figuras. Feliz Navidad, DJ.'))
 t=d.add_table(rows=1,cols=4); t.style='Light Grid Accent 1'; t.autofit=False
 for c,txt in zip(t.rows[0].cells,['Lámina','Premio','Se lo lleva','El dato']): c.text=txt; c.paragraphs[0].runs[0].bold=True
 for r_ in rows:

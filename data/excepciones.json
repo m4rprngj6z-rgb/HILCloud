@@ -469,6 +469,22 @@
    "tipo": "Vacaciones",
    "desde": "2026-12-11",
    "hasta": "2026-12-11"
+  },
+  {
+   "personas": [
+    "kmendez"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-12-07",
+   "hasta": "2026-12-08"
+  },
+  {
+   "personas": [
+    "dfuentes"
+   ],
+   "tipo": "Fuera de oficina",
+   "desde": "2026-12-08",
+   "hasta": "2026-12-08"
   }
  ]
 }

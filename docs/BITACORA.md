@@ -119,3 +119,4 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - 14 docx. Semana de 3 días hábiles (9 y 10 dic inhábiles). DJ: 1,254 acciones (-28%), 62 de 64 activas. PLD 12 de 18 en verde. Fila de Notion KPIs agregada.
 - Cortesías: Tony solicitó la baja de George Chirinos y Diana Castillo (Solicitud_Accesos_Harvey); ya no aparecen en el export de usuarios del 11 dic: baja_ejecutada. Oscar Martínez sigue activo (pendiente).
 - Copilot: el export del 11 dic no trae registros de Jorge Belloc el lun 7 dic entre 10:36 y 15:20 (Tony reportó uso vía Copilot a las 12:00). Sin valor nuevo en el export: el uso vía Copilot no aparece en el export de Harvey. Medirlo requiere los reportes de Microsoft 365 o confirmar con el CSM.
+- 11 dic: Alejandra Mireles reporta a Zuleycka García (GC) fuera de oficina 7 y 8 dic. Con el inhábil del 9 y 10: excepción en el corte 11 dic. Registrado en local y Notion HIL.

@@ -329,15 +329,15 @@
      "viernes": "2026-12-11",
      "total": 1,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 1,
    "total_8s": 74,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-11/zulgarcia.png"
   },
@@ -1713,15 +1713,15 @@
      "viernes": "2026-12-11",
      "total": 1,
      "con_datos": true,
-     "excepcion": false,
-     "tipo_excepcion": null
+     "excepcion": true,
+     "tipo_excepcion": "Fuera de oficina"
     }
    ],
    "total": 1,
    "total_8s": 74,
-   "excepcion": false,
-   "tipo_excepcion": null,
-   "apariciones_mes": 1,
+   "excepcion": true,
+   "tipo_excepcion": "Fuera de oficina",
+   "apariciones_mes": 0,
    "salto_atipico": false,
    "grafica": "/home/claude/hilcloud/out/gl_graficas_2026-12-11/zulgarcia.png"
   },

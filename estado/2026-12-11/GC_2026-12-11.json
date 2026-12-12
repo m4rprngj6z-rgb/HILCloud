@@ -14,8 +14,8 @@
   "personas": 7,
   "personas_activas": 7,
   "workflows": 6,
-  "atencion_alta": 2,
-  "evaluadas": 6
+  "atencion_alta": 1,
+  "evaluadas": 5
  },
  "calidad_datos": {
   "archivos": [
@@ -80,7 +80,7 @@
    "firma": "V>A>O",
    "semaforo": "amarillo",
    "que_pedir": [
-    "Buscar a Zuleycka García (11% de su ritmo)."
+    "Sin pendiente: sostener el ritmo."
    ],
    "en_transicion": false
   },
@@ -2184,8 +2184,8 @@
    "total": 1,
    "dias_activos": 1,
    "ultima_actividad": "2026-12-07 23:04:00",
-   "semaforo": "rojo",
-   "en_excepcion": false,
+   "semaforo": "excepcion",
+   "en_excepcion": true,
    "transicion": false,
    "baseline_previa": false,
    "base_detalle": {
@@ -2207,46 +2207,39 @@
    },
    "excepcion_actual": {
     "dias_habiles": 3,
-    "dias_ausente": 0,
-    "tipos": [],
-    "por_tipo": {},
+    "dias_ausente": 2,
+    "tipos": [
+     "Fuera de oficina"
+    ],
+    "por_tipo": {
+     "Fuera de oficina": [
+      "2026-12-07",
+      "2026-12-08"
+     ]
+    },
     "feriados": [
      "2026-12-09",
      "2026-12-10"
     ],
-    "es_excepcion": false,
+    "es_excepcion": true,
     "transicion": false,
     "de_sd": false
    },
    "post_excepcion": false,
    "total_anterior": 20,
-   "racha": 0,
+   "racha": 1,
    "naCiclo": false,
    "diversidadWf": 0.0,
    "firma": "A",
-   "urgencia": "Alta",
+   "urgencia": "Sin acción",
    "motivo": [
     {
-     "text": "Semana de 3 días hábiles (9-10 dic inhábil): explica parte de la baja. "
-    },
-    {
-     "text": "Caída concentrada en "
-    },
-    {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": ", el resto se mantiene cerca de su ritmo habitual."
+     "text": "Fuera de oficina (7 dic-8 dic 2026)"
     }
    ],
    "fortaleza": [
     {
-     "text": "A",
-     "tool": "A"
-    },
-    {
-     "text": " es su herramienta más consistente históricamente."
+     "text": "Sin datos esta semana (excepción)."
     }
    ],
    "fortaleza_tool": "A",
@@ -2497,14 +2490,14 @@
      "viernes": "2026-12-11",
      "con_datos": true,
      "total": 1,
-     "semaforo": "rojo",
+     "semaforo": "excepcion",
      "A": 1,
      "Wo": 0,
      "V": 0,
      "W": 0,
      "O": 0,
      "S": 0,
-     "excepcion": false,
+     "excepcion": true,
      "cuenta_en_base": false,
      "semilla": false
     }

@@ -114,3 +114,8 @@ Correos con Ilham posteriores a junio: no hay registro en el repo ni en los chat
 - 8 dic (ajustes de Tony): lámina 2 con el logro de toda la DJ; Ponche con piquete pasa a Las Nueve Posadas (Alfredo); ícono de La Pastora; el nombre del ganador aparece con un clic.
 - 8 dic: hilo conductor de los premios = el camino de la pastorela (el camino, los personajes, los que llegaron más lejos, los que guiaron, la invitación a 2027). Lámina 2: antes y hoy en tiempo navideño (PLD, CN, RL). Pitch y cierre del M.C. en notas (Tony: 'Love it').
 - 8 dic: Tony: Harvey (Ilham) comunicó de palabra que Gentera tiene el uso más alto de México entre equipos in-house, y también en LatAm. Sin documento que lo respalde: mencionarlo siempre atribuido y sin cifra.
+
+## 11 dic 2026: corte 7 a 11 dic
+- 14 docx. Semana de 3 días hábiles (9 y 10 dic inhábiles). DJ: 1,254 acciones (-28%), 62 de 64 activas. PLD 12 de 18 en verde. Fila de Notion KPIs agregada.
+- Cortesías: Tony solicitó la baja de George Chirinos y Diana Castillo (Solicitud_Accesos_Harvey); ya no aparecen en el export de usuarios del 11 dic: baja_ejecutada. Oscar Martínez sigue activo (pendiente).
+- Copilot: el export del 11 dic no trae registros de Jorge Belloc el lun 7 dic entre 10:36 y 15:20 (Tony reportó uso vía Copilot a las 12:00). Sin valor nuevo en el export: el uso vía Copilot no aparece en el export de Harvey. Medirlo requiere los reportes de Microsoft 365 o confirmar con el CSM.

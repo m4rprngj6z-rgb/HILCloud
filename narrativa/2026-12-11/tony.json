@@ -1,0 +1,31 @@
+{
+ "_nota": "Pendientes de Tony para la infografía del corte de caja.",
+ "contexto": "Segundo corte de diciembre; semana de 3 días hábiles.",
+ "pendientes": [
+  {
+   "cuando": "Hoy",
+   "que": "Enviar los 14 reportes del corte",
+   "urgente": true
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Baja de la licencia de Oscar Martínez (cortesía) en Harvey; George Chirinos y Diana Castillo ya ejecutadas"
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Liberar licencia de Gustavo Bernal y dar rol Champion a Israel Márquez en Harvey"
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Fecha efectiva del cambio de Champion en PLD (Gustavo Bernal a Israel Márquez)"
+  },
+  {
+   "cuando": "Sin fecha",
+   "que": "Confirmar en Wave si #49875 es la reportería contenciosa de RL"
+  }
+ ],
+ "fuera": [
+  "Ana Karen Martínez (PLD), incapacidad hasta el 31 ene",
+  "Diego Alvarado (GC), vacaciones hasta el 18 dic"
+ ]
+}

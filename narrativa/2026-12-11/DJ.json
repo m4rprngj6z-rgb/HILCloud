@@ -1,0 +1,22 @@
+{
+ "_corte": "7-11 dic 2026",
+ "_redacto": "Claude, sobre out/DJ_2026-12-11.json y out/GL_2026-12-11.json; validado con scripts/validar_narrativa.py",
+ "fibi": {
+  "casos": [
+   "Semana de 3 días hábiles (9 y 10 dic inhábiles): la DJ registró 1254 acciones, 28% menos que la semana anterior; 62 de 64 personas activas.",
+   "PLD sostuvo su volumen pese a la semana corta: 310 acciones y 12 personas en verde."
+  ],
+  "puntos": [
+   "Se ejecutó la baja de 2 de las 3 licencias de cortesía.",
+   "Segundo corte de diciembre del conteo de candidatos a liberar licencia."
+  ]
+ },
+ "licencias": {
+  "notas": [
+   {
+    "titulo": "Diciembre",
+    "texto": "segundo corte del mes; semana de 3 días hábiles."
+   }
+  ]
+ }
+}

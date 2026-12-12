@@ -342,13 +342,13 @@
    "champion": false,
    "reporta_a": null,
    "fuera_de_semaforo": true,
-   "baja_ejecutada": false,
+   "baja_ejecutada": true,
    "area": "Control Interno",
    "seguimiento_sd": "ENN",
    "solicito": "Karla Méndez",
    "nota_licencia": "Cortesía otorgada por Karla Méndez; su uso aparece en el Ejecutivo de ENN",
    "baja_decidida": "2026-11-20",
-   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic)."
+   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic). Baja solicitada por Tony (Solicitud_Accesos_Harvey) y ejecutada: ya no aparecen en el export de usuarios del 11 dic 2026."
   },
   "jcajuarez": {
    "sd": "EXTERNO",
@@ -817,14 +817,14 @@
    "champion": false,
    "reporta_a": null,
    "fuera_de_semaforo": true,
-   "baja_ejecutada": false,
+   "baja_ejecutada": true,
    "area": "Compras",
    "alta": "2026-09-30",
    "seguimiento_sd": "ENN",
    "solicito": "Karla Méndez",
    "nota_licencia": "Cortesía solicitada por Karla Méndez (30 sep 2026); su uso aparece en el Ejecutivo de ENN",
    "baja_decidida": "2026-11-20",
-   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic)."
+   "nota_baja": "Tony decidió retirar la licencia (20 nov 2026; mensajes de aviso 30 nov). Sale del recuadro de cortesías desde el corte 11 dic. Pendiente: ejecutar la baja en Harvey (siguen en el export de usuarios del 4 dic). Baja solicitada por Tony (Solicitud_Accesos_Harvey) y ejecutada: ya no aparecen en el export de usuarios del 11 dic 2026."
   },
   "omartinez": {
    "sd": "EXTERNO",
